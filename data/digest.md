@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-11-28 17:28 UTC · NFL week 12 (regular)
+Pulled: 2026-11-28 21:48 UTC · NFL week 12 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -11,7 +11,7 @@ Pulled: 2026-11-28 17:28 UTC · NFL week 12 (regular)
 - Makai Lemon (WR-PHI)
 - Caleb Douglas (WR-MIA) (STARTER)
 - Ted Hurst III (WR-TB)
-- Darren Waller (TE-CAR) [Questionable] (STARTER)
+- Darren Waller (TE-CAR) (STARTER)
 - Tyler Higbee (TE-LAR) [Out]
 - CeeDee Lamb (WR-DAL) (STARTER)
 - Tyler Bass (K-BUF) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-11-28 17:28 UTC · NFL week 12 (regular)
 - TheTroubles 131.61 — Lost in the Land of Love 122.71
 
 ## Trending adds (24h, all Sleeper)
-- Chris Rodriguez Jr. (RB-JAX) — 450,576 adds
-- Brian Thomas Jr. (WR-JAX) — 339,610 adds
-- DJ Uiagalelei (QB-LAC) — 290,736 adds
-- Deshaun Watson (QB-CLE) — 259,816 adds
-- Sam Roush (TE-CHI) — 246,932 adds
-- Josh Cameron (WR-JAX) — 243,842 adds
-- Jakobi Meyers (WR-JAX) — 177,342 adds
-- Geno Smith (QB-NYJ) — 160,544 adds
-- Joe Milton (QB-PHI) — 83,640 adds
-- Brenton Strange (TE-JAX) — 81,099 adds
-- J.J. McCarthy (QB-NYG) — 80,448 adds
-- Fernando Mendoza (QB-LV) — 61,712 adds
-- Tyler Shough (QB-NO) — 57,104 adds
-- New England Patriots (DEF-NE) — 53,928 adds
-- Kirk Cousins (QB-MIN) — 50,528 adds
-- Chimere Dike (WR-TEN) — 50,427 adds
-- Mac Jones (QB-SF) — 46,299 adds
-- Samaje Perine (RB-CIN) — 44,008 adds
-- Tai Felton (WR-MIN) — 43,146 adds
-- Jacory Croskey-Merritt (RB-WAS) — 35,766 adds
-- Justice Hill (RB-BAL) — 33,570 adds
-- Darren Waller (TE-CAR) [Questionable] — 33,093 adds
-- Sam Darnold (QB-SEA) — 32,958 adds
-- C.J. Stroud (QB-HOU) — 30,093 adds
-- Dylan Sampson (RB-CLE) — 28,755 adds
+- Chris Rodriguez Jr. (RB-JAX) — 418,563 adds
+- DJ Uiagalelei (QB-LAC) — 322,155 adds
+- Deshaun Watson (QB-CLE) — 257,192 adds
+- Brian Thomas Jr. (WR-JAX) — 210,575 adds
+- Geno Smith (QB-NYJ) — 160,692 adds
+- Sam Roush (TE-CHI) — 151,942 adds
+- Josh Cameron (WR-JAX) — 147,674 adds
+- Jakobi Meyers (WR-JAX) — 114,414 adds
+- J.J. McCarthy (QB-NYG) — 81,372 adds
+- Joe Milton (QB-PHI) — 63,284 adds
+- Fernando Mendoza (QB-LV) — 60,056 adds
+- Tyler Shough (QB-NO) — 57,376 adds
+- Brenton Strange (TE-JAX) — 55,368 adds
+- New England Patriots (DEF-NE) — 53,907 adds
+- Kirk Cousins (QB-MIN) — 50,744 adds
+- Mac Jones (QB-SF) — 48,212 adds
+- Tai Felton (WR-MIN) — 37,182 adds
+- Chimere Dike (WR-TEN) — 35,073 adds
+- Sam Darnold (QB-SEA) — 33,540 adds
+- Samaje Perine (RB-CIN) — 33,024 adds
+- C.J. Stroud (QB-HOU) — 30,331 adds
+- Darren Waller (TE-CAR) — 29,772 adds
+- Jacory Croskey-Merritt (RB-WAS) — 28,377 adds
+- Justice Hill (RB-BAL) — 22,446 adds
+- Mack Hollins (WR-NE) — 21,621 adds
 
 ## League transactions this week
 - free_agent (complete) Two Dumb Jaylens : +[Dylan Sampson (RB-CLE)] -[New England Patriots (DEF-NE)]

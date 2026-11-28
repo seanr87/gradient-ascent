@@ -9364,8 +9364,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "8656": {
   "name": "Tyshaun James",
@@ -11516,7 +11516,7 @@
   "pos": "WR",
   "team": "CIN",
   "status": "Inactive",
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "injury_note": "Thumb"
  },
  "4285": {
@@ -12020,7 +12020,7 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Hamstring"
  },
  "374": {
@@ -14028,8 +14028,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Achilles"
+  "injury_status": null,
+  "injury_note": null
  },
  "8428": {
   "name": "Zander Horvath",
@@ -15162,7 +15162,7 @@
  "6268": {
   "name": "Matthew Wright",
   "pos": "K",
-  "team": null,
+  "team": "TEN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -16764,7 +16764,7 @@
   "pos": "TE",
   "team": "LAR",
   "status": "Inactive",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "8153": {
@@ -20708,8 +20708,8 @@
   "pos": "WR",
   "team": "CAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Foot"
+  "injury_status": null,
+  "injury_note": null
  },
  "2528": {
   "name": "Ben Koyack",
@@ -23067,9 +23067,9 @@
   "name": "Raheim Sanders",
   "pos": "RB",
   "team": "CLE",
-  "status": "Inactive",
-  "injury_status": "IR",
-  "injury_note": "Hip"
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "1665": {
   "name": "Tobais Palmer",
@@ -30460,8 +30460,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "2422": {
   "name": "Blake Bell",
