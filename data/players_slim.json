@@ -6946,7 +6946,7 @@
  "13744": {
   "name": "Cameron Ross",
   "pos": "WR",
-  "team": null,
+  "team": "KC",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -11515,7 +11515,7 @@
   "name": "Andrei Iosivas",
   "pos": "WR",
   "team": "CIN",
-  "status": "Inactive",
+  "status": "Active",
   "injury_status": "Questionable",
   "injury_note": "Thumb"
  },
@@ -12019,7 +12019,7 @@
   "name": "A.J. Brown",
   "pos": "WR",
   "team": "NE",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "IR",
   "injury_note": "Hamstring"
  },
