@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-11-29 16:12 UTC · NFL week 12 (regular)
+Pulled: 2026-11-29 20:29 UTC · NFL week 12 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -35,12 +35,12 @@ Pulled: 2026-11-29 16:12 UTC · NFL week 12 (regular)
 12. What can Brown do for u? — 2-9, 1197.04 PF, waiver #1
 
 ## This week's matchups (week 12)
-- Two Dumb Jaylens  39.27 — Princess Donut's Court 29.20
-- CorneliusJones 65.50 — Umojan Protectorate 31.50
-- Sea Squirts 49.20 — The Butker Jihad 20.90
-- Playful Secrets 124.22 — What can Brown do for u? 25.15
-- Gradient Ascent 42.90 — Lost in the Land of Love 11.50
-- The Wizard’s Apprentice 97.14 — TheTroubles 10.64
+- Princess Donut's Court 65.50 — Two Dumb Jaylens  63.77
+- CorneliusJones 121.14 — Umojan Protectorate 45.52
+- Sea Squirts 111.14 — The Butker Jihad 92.76
+- Playful Secrets 124.22 — What can Brown do for u? 49.55
+- Gradient Ascent 58.90 — Lost in the Land of Love 55.03
+- The Wizard’s Apprentice 113.29 — TheTroubles 28.24
 
 ## Last week's results (week 11)
 - Princess Donut's Court 104.74 — CorneliusJones 103.30
@@ -51,31 +51,31 @@ Pulled: 2026-11-29 16:12 UTC · NFL week 12 (regular)
 - TheTroubles 131.61 — Lost in the Land of Love 122.71
 
 ## Trending adds (24h, all Sleeper)
-- Chris Rodriguez Jr. (RB-JAX) — 241,596 adds
-- DJ Uiagalelei (QB-LAC) — 162,054 adds
-- Sam Roush (TE-CHI) — 111,069 adds
-- Josh Cameron (WR-JAX) — 104,380 adds
-- Deshaun Watson (QB-CLE) — 98,912 adds
-- Brian Thomas Jr. (WR-JAX) — 94,390 adds
-- Jakobi Meyers (WR-JAX) — 85,644 adds
-- Darren Waller (TE-CAR) — 65,304 adds
-- Geno Smith (QB-NYJ) — 58,168 adds
-- Brenton Strange (TE-JAX) — 57,474 adds
-- New England Patriots (DEF-NE) — 45,283 adds
-- Tai Felton (WR-MIN) — 42,006 adds
-- Michael Mayer (TE-LV) — 41,220 adds
-- Joe Milton (QB-PHI) — 40,576 adds
-- J.J. McCarthy (QB-NYG) — 33,969 adds
-- Chimere Dike (WR-TEN) — 33,480 adds
-- Mack Hollins (WR-NE) — 30,678 adds
-- Samaje Perine (RB-CIN) — 29,640 adds
-- Jacory Croskey-Merritt (RB-WAS) — 27,765 adds
-- Fernando Mendoza (QB-LV) — 23,984 adds
-- Tyler Shough (QB-NO) — 21,112 adds
-- Dylan Sampson (RB-CLE) — 21,005 adds
-- Kimani Vidal (RB-LAC) — 19,745 adds
-- Xavier Hutchinson (WR-HOU) — 19,530 adds
-- Sam Darnold (QB-SEA) — 19,494 adds
+- Chris Rodriguez Jr. (RB-JAX) — 356,589 adds
+- Darren Waller (TE-CAR) — 235,431 adds
+- DJ Uiagalelei (QB-LAC) — 215,730 adds
+- Deshaun Watson (QB-CLE) — 184,600 adds
+- Michael Mayer (TE-LV) — 179,181 adds
+- Josh Cameron (WR-JAX) — 179,086 adds
+- Jakobi Meyers (WR-JAX) — 167,814 adds
+- Brian Thomas Jr. (WR-JAX) — 129,920 adds
+- Sam Roush (TE-CHI) — 127,673 adds
+- Brenton Strange (TE-JAX) — 122,715 adds
+- Geno Smith (QB-NYJ) — 79,696 adds
+- New England Patriots (DEF-NE) — 79,114 adds
+- Tai Felton (WR-MIN) — 76,758 adds
+- Mack Hollins (WR-NE) — 73,416 adds
+- Andrei Iosivas (WR-CIN) — 64,836 adds
+- Chimere Dike (WR-TEN) — 57,744 adds
+- Dohnte Meyers (WR-CIN) — 57,069 adds
+- Joe Milton (QB-PHI) — 55,000 adds
+- Hunter Henry (TE-NE) — 54,612 adds
+- Samaje Perine (RB-CIN) — 52,540 adds
+- AJ Barner (TE-SEA) — 51,222 adds
+- Adonai Mitchell (WR-NYJ) — 49,400 adds
+- J.J. McCarthy (QB-NYG) — 49,002 adds
+- Jacory Croskey-Merritt (RB-WAS) — 47,727 adds
+- Mike Gesicki (TE-CIN) — 41,816 adds
 
 ## League transactions this week
 - free_agent (complete) Two Dumb Jaylens : +[Dylan Sampson (RB-CLE)] -[New England Patriots (DEF-NE)]
