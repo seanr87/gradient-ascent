@@ -1,12 +1,12 @@
 # Sleeper digest — The Climb
-Pulled: 2026-11-29 20:29 UTC · NFL week 12 (regular)
+Pulled: 2026-11-30 13:16 UTC · NFL week 12 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
 - Jayden Daniels (QB-WAS) (STARTER)
 - Braelon Allen (RB-NYJ)
 - Bucky Irving (RB-TB) (STARTER)
-- Ollie Gordon II (RB-MIA) (STARTER)
+- Ollie Gordon II (RB-MIA) [Questionable] (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Makai Lemon (WR-PHI)
 - Caleb Douglas (WR-MIA) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-11-29 20:29 UTC · NFL week 12 (regular)
 12. What can Brown do for u? — 2-9, 1197.04 PF, waiver #1
 
 ## This week's matchups (week 12)
-- Princess Donut's Court 65.50 — Two Dumb Jaylens  63.77
-- CorneliusJones 121.14 — Umojan Protectorate 45.52
-- Sea Squirts 111.14 — The Butker Jihad 92.76
-- Playful Secrets 124.22 — What can Brown do for u? 49.55
-- Gradient Ascent 58.90 — Lost in the Land of Love 55.03
-- The Wizard’s Apprentice 113.29 — TheTroubles 28.24
+- Princess Donut's Court 117.35 — Two Dumb Jaylens  73.47
+- Umojan Protectorate 149.52 — CorneliusJones 145.82
+- Sea Squirts 142.64 — The Butker Jihad 107.02
+- Playful Secrets 144.32 — What can Brown do for u? 80.79
+- Lost in the Land of Love 108.37 — Gradient Ascent 75.70
+- The Wizard’s Apprentice 139.94 — TheTroubles 55.59
 
 ## Last week's results (week 11)
 - Princess Donut's Court 104.74 — CorneliusJones 103.30
@@ -51,31 +51,31 @@ Pulled: 2026-11-29 20:29 UTC · NFL week 12 (regular)
 - TheTroubles 131.61 — Lost in the Land of Love 122.71
 
 ## Trending adds (24h, all Sleeper)
-- Chris Rodriguez Jr. (RB-JAX) — 356,589 adds
-- Darren Waller (TE-CAR) — 235,431 adds
-- DJ Uiagalelei (QB-LAC) — 215,730 adds
-- Deshaun Watson (QB-CLE) — 184,600 adds
-- Michael Mayer (TE-LV) — 179,181 adds
-- Josh Cameron (WR-JAX) — 179,086 adds
-- Jakobi Meyers (WR-JAX) — 167,814 adds
-- Brian Thomas Jr. (WR-JAX) — 129,920 adds
-- Sam Roush (TE-CHI) — 127,673 adds
-- Brenton Strange (TE-JAX) — 122,715 adds
-- Geno Smith (QB-NYJ) — 79,696 adds
-- New England Patriots (DEF-NE) — 79,114 adds
-- Tai Felton (WR-MIN) — 76,758 adds
-- Mack Hollins (WR-NE) — 73,416 adds
-- Andrei Iosivas (WR-CIN) — 64,836 adds
-- Chimere Dike (WR-TEN) — 57,744 adds
-- Dohnte Meyers (WR-CIN) — 57,069 adds
-- Joe Milton (QB-PHI) — 55,000 adds
-- Hunter Henry (TE-NE) — 54,612 adds
-- Samaje Perine (RB-CIN) — 52,540 adds
-- AJ Barner (TE-SEA) — 51,222 adds
-- Adonai Mitchell (WR-NYJ) — 49,400 adds
-- J.J. McCarthy (QB-NYG) — 49,002 adds
-- Jacory Croskey-Merritt (RB-WAS) — 47,727 adds
-- Mike Gesicki (TE-CIN) — 41,816 adds
+- Darren Waller (TE-CAR) — 469,539 adds
+- Michael Mayer (TE-LV) — 389,997 adds
+- Chris Rodriguez Jr. (RB-JAX) — 291,177 adds
+- Deshaun Watson (QB-CLE) [Questionable] — 197,192 adds
+- Sam Roush (TE-CHI) — 174,027 adds
+- Jerry Jeudy (WR-CLE) — 171,801 adds
+- DJ Uiagalelei (QB-LAC) — 146,943 adds
+- Malachi Fields (WR-NYG) — 144,040 adds
+- Josh Cameron (WR-JAX) — 137,426 adds
+- Jakobi Meyers (WR-JAX) — 134,970 adds
+- Joe Milton (QB-PHI) — 132,568 adds
+- Brenton Strange (TE-JAX) [Out] — 94,311 adds
+- Brian Thomas Jr. (WR-JAX) — 76,725 adds
+- Jacory Croskey-Merritt (RB-WAS) — 75,312 adds
+- Shedeur Sanders (QB-CLE) — 74,872 adds
+- Andrei Iosivas (WR-CIN) — 73,971 adds
+- New England Patriots (DEF-NE) — 66,696 adds
+- AJ Barner (TE-SEA) — 64,950 adds
+- Mack Hollins (WR-NE) [Questionable] — 63,648 adds
+- Cade Otton (TE-TB) — 62,688 adds
+- Hunter Henry (TE-NE) — 62,184 adds
+- Geno Smith (QB-NYJ) — 57,736 adds
+- Sam Darnold (QB-SEA) — 56,787 adds
+- Justice Hill (RB-BAL) — 56,358 adds
+- Adonai Mitchell (WR-NYJ) — 54,712 adds
 
 ## League transactions this week
 - free_agent (complete) Two Dumb Jaylens : +[Dylan Sampson (RB-CLE)] -[New England Patriots (DEF-NE)]
@@ -83,11 +83,11 @@ Pulled: 2026-11-29 20:29 UTC · NFL week 12 (regular)
 - free_agent (complete) Lost in the Land of Love: +[Mike Gesicki (TE-CIN)] -[Evan Engram (TE-DEN)]
 - waiver (failed) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[]
 - waiver (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Buffalo Bills (DEF-BUF)]
-- free_agent (complete) Two Dumb Jaylens : +[Brenton Strange (TE-JAX)] -[George Holani (RB-SEA) [IR]]
+- free_agent (complete) Two Dumb Jaylens : +[Brenton Strange (TE-JAX) [Out]] -[George Holani (RB-SEA) [IR]]
 - free_agent (complete) Lost in the Land of Love: +[Evan Engram (TE-DEN)] -[Kyle Pitts Sr. (TE-ATL)]
 - free_agent (complete) Lost in the Land of Love: +[Kyle Pitts Sr. (TE-ATL)] -[San Francisco 49ers (DEF-SF)]
 - free_agent (complete) Princess Donut's Court: +[Justice Hill (RB-BAL)] -[Mike Washington Jr. (RB-LV)]
 - free_agent (complete) Princess Donut's Court: +[Washington Commanders (DEF-WAS)] -[Pittsburgh Steelers (DEF-PIT)]
 - free_agent (complete) TheTroubles: +[New York Giants (DEF-NYG)] -[New England Patriots (DEF-NE)]
 - free_agent (complete) Gradient Ascent: +[Caleb Douglas (WR-MIA)] -[Puka Nacua (WR-LAR) [IR]]
-- free_agent (complete) Umojan Protectorate: +[Deshaun Watson (QB-CLE)] -[Spencer Shrader (K-IND)]
+- free_agent (complete) Umojan Protectorate: +[Deshaun Watson (QB-CLE) [Questionable]] -[Spencer Shrader (K-IND)]
