@@ -2170,7 +2170,7 @@
  "7049": {
   "name": "Jauan Jennings",
   "pos": "WR",
-  "team": "MIN",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -15162,10 +15162,10 @@
  "6268": {
   "name": "Matthew Wright",
   "pos": "K",
-  "team": "TEN",
+  "team": null,
   "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Coach's Decision"
+  "injury_status": null,
+  "injury_note": null
  },
  "10229": {
   "name": "Rashee Rice",
@@ -33282,7 +33282,7 @@
  "6828": {
   "name": "AJ Dillon",
   "pos": "RB",
-  "team": "CAR",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
