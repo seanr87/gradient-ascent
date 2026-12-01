@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-01 11:01 UTC · NFL week 13 (regular)
+Pulled: 2026-12-01 11:44 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,30 +51,30 @@ Pulled: 2026-12-01 11:01 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sam Roush (TE-CHI) — 542,941 adds
-- Shedeur Sanders (QB-CLE) — 363,608 adds
-- Malachi Fields (WR-NYG) — 334,160 adds
-- Joe Milton (QB-PHI) — 246,564 adds
-- Jerry Jeudy (WR-CLE) — 143,748 adds
-- Konata Mumpfield (WR-LAR) — 111,258 adds
-- Michael Mayer (TE-LV) — 92,565 adds
-- Chris Rodriguez Jr. (RB-JAX) — 91,287 adds
-- Sam Darnold (QB-SEA) — 85,443 adds
-- Jacory Croskey-Merritt (RB-WAS) — 77,679 adds
-- Brandon McManus (K-LAR) — 76,664 adds
-- Makai Lemon (WR-PHI) — 71,540 adds
-- Justice Hill (RB-BAL) — 66,942 adds
-- San Francisco 49ers (DEF-SF) — 66,579 adds
-- Marvin Harrison Jr. (WR-HOU) — 60,356 adds
-- Tyler Allgeier (RB-ARI) — 59,520 adds
-- Tampa Bay Buccaneers (DEF-TB) — 58,475 adds
-- Kyle Pitts Sr. (TE-ATL) — 51,184 adds
-- AJ Barner (TE-SEA) — 50,658 adds
-- Drew Stevens (K-WAS) — 49,180 adds
-- Darren Waller (TE-CAR) — 46,665 adds
-- Devin Singletary (RB-NYG) — 45,909 adds
-- Devaughn Vele (WR-NO) — 44,562 adds
-- Treylon Burks (WR-WAS) [Questionable] — 42,014 adds
-- Cooper Kupp (WR-SEA) — 40,500 adds
+- Sam Roush (TE-CHI) — 577,731 adds
+- Shedeur Sanders (QB-CLE) — 371,200 adds
+- Malachi Fields (WR-NYG) — 344,355 adds
+- Joe Milton (QB-PHI) — 254,332 adds
+- Jerry Jeudy (WR-CLE) — 148,167 adds
+- Konata Mumpfield (WR-LAR) — 116,991 adds
+- Michael Mayer (TE-LV) — 93,897 adds
+- Chris Rodriguez Jr. (RB-JAX) — 92,097 adds
+- Sam Darnold (QB-SEA) — 90,984 adds
+- Brandon McManus (K-LAR) — 83,216 adds
+- Jacory Croskey-Merritt (RB-WAS) — 81,459 adds
+- Makai Lemon (WR-PHI) — 74,588 adds
+- San Francisco 49ers (DEF-SF) — 70,602 adds
+- Justice Hill (RB-BAL) — 68,454 adds
+- Tampa Bay Buccaneers (DEF-TB) — 63,475 adds
+- Tyler Allgeier (RB-ARI) — 62,950 adds
+- Marvin Harrison Jr. (WR-HOU) — 61,928 adds
+- AJ Barner (TE-SEA) — 55,770 adds
+- Kyle Pitts Sr. (TE-ATL) — 55,608 adds
+- Drew Stevens (K-WAS) — 53,012 adds
+- Devin Singletary (RB-NYG) — 46,962 adds
+- Treylon Burks (WR-WAS) [Questionable] — 46,893 adds
+- Devaughn Vele (WR-NO) — 46,270 adds
+- Darren Waller (TE-CAR) — 46,170 adds
+- Cooper Kupp (WR-SEA) — 44,238 adds
 
 ## League transactions this week
