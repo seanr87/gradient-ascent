@@ -1,5 +1,5 @@
 # GRADIENT ASCENT — SCHEDULED TASK REGISTRY
-*Source of truth for every scheduled task. Last revised 2026-11-24.*
+*Source of truth for every scheduled task. Last revised 2026-12-01.*
 
 ## How it works
 - All tasks are **Claude Code cloud routines**, managed at https://claude.ai/code/routines. They run in Anthropic's cloud on a cron, each with its own fresh checkout of this repo. Nothing depends on Sean's machine being awake or the desktop app being open.
@@ -15,7 +15,7 @@
 | 1 | `climb-tue-weekly-column` | `trig_01NP2S2aeEM1GwgzM8y4Wy88` | Tue 7:30 AM | `docs/_posts/YYYY-MM-DD-week-NN.md`. Skips itself until a week has been played. Reads its grades from the ledger |
 | 2 | `climb-tue-waiver-claims` | `trig_01QKizipo66S7hwyTDEfDEo5` | **Tue 6:00 PM** | `docs/_decisions/2026-wkNN-tue-waivers.md`. Waivers run Wed 3:05 AM, Do by 3:00 AM (see Waiver timing) |
 | 2b | `climb-tue-waiver-claims` (9:30 PM re-report) | `trig_0184wwSMn3B4bS7FWA3bGViJ` | Tue 9:30 PM | **No file.** The task's "Run once a week" check makes it find the 6 PM file, re-report its clipboard, and exit |
-| 3 | `climb-tue-waiver-check` | `trig_01MvL5QMr7wPCL2RTfSqizRj` | Tue 10:30 PM | **No file.** Verifies the claims are actually filed in Sleeper. Silent when they are; its finding goes in its digest commit message (since 2026-11-24) |
+| 3 | `climb-tue-waiver-check` | `trig_01MvL5QMr7wPCL2RTfSqizRj` | Tue 10:30 PM | **No file.** Last call (since 2026-12-01): re-sends the week's claim lines with the time left. The public API cannot see pending claims, so it no longer claims to verify them; silent only when the file says NO ACTION. Its finding goes in its digest commit message (since 2026-11-24) |
 | 4 | `climb-wed-post-waiver-review` | `trig_019MBqLRvMRv7mxARWKR9N1H` | Wed 12:00 PM | `docs/_decisions/2026-wkNN-wed-review.md` |
 | 5 | `climb-thu-trade-scan` | `trig_01NYdAjMEw3yt65PboXZ69eJ` | Thu 8:00 AM | `docs/_decisions/2026-wkNN-thu-trades.md` |
 | 6 | `climb-thu-tnf-check` | `trig_01Y1HL1MH8UCR7zoxegPRh2y` | Thu 5:00 PM | `docs/_decisions/2026-wkNN-thu-tnf.md` |
@@ -91,6 +91,7 @@ From a Claude Code session: `/schedule list` shows the routines; the `RemoteTrig
 Six Claude Code desktop scheduled tasks (`climb-*`, in the Claude desktop app on Sean's machine) ran this cadence from 2026-09-08 to 2026-09-14. They are **disabled, not deleted**, so they can be re-enabled as a fallback. Do not run both systems at once; decisions would be committed twice.
 
 ## Change log
+- 2026-12-01 — Process review (Wk 12), change 1 of 2: `climb-tue-waiver-check` (`trig_01MvL5QMr7wPCL2RTfSqizRj`, cron unchanged) becomes a timed last call. Reason: pending claims are not exposed on Sleeper's public transactions endpoint (Wk 12: zero visible at 10:40 PM and 11:27 PM with all five confirmed filed by screenshot at 11:23 PM), so the verifying check alarmed on a false positive; the alarm nonetheless preceded the filing by 39 minutes, and Sean has filed after 10:30 PM in Wk 4, 9 and 12. Commit message finding is now `LAST CALL sent, N claims | NO CLAIMS, silent | NO FILE, notified`. No routine change. Kill condition in `data/ledger.md` `## Process changes`.
 - 2026-09-07 — Initial registry: five decision tasks as claude.ai routines with one-paragraph prompts fetching raw digest URLs; weekly column planned.
 - 2026-09-08 — Six desktop scheduled tasks added that commit directly. Instructions moved into `tasks/`. The five claude.ai routines were never disabled and kept running blind in parallel; their week 1 waiver output is what Sean executed on Sep 9, while the desktop review committed NO ACTION.
 - 2026-09-14 — Consolidated on cloud routines. The five routines rewritten to the bootstrap prompt above with a repo checkout; column and league-chat routines created; `tasks/COMMON.md` adapted for the cloud (pulls Sleeper data directly, push notifications). Desktop tasks disabled.
