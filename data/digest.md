@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-11-30 13:16 UTC · NFL week 12 (regular)
+Pulled: 2026-12-01 01:09 UTC · NFL week 12 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -45,37 +45,37 @@ Pulled: 2026-11-30 13:16 UTC · NFL week 12 (regular)
 ## Last week's results (week 11)
 - Princess Donut's Court 104.74 — CorneliusJones 103.30
 - Sea Squirts 142.20 — Two Dumb Jaylens  65.66
-- Umojan Protectorate 92.03 — What can Brown do for u? 84.90
+- Umojan Protectorate 92.28 — What can Brown do for u? 84.90
 - Gradient Ascent 107.66 — The Butker Jihad 77.74
 - The Wizard’s Apprentice 178.35 — Playful Secrets 123.26
 - TheTroubles 131.61 — Lost in the Land of Love 122.71
 
 ## Trending adds (24h, all Sleeper)
-- Darren Waller (TE-CAR) — 469,539 adds
-- Michael Mayer (TE-LV) — 389,997 adds
-- Chris Rodriguez Jr. (RB-JAX) — 291,177 adds
-- Deshaun Watson (QB-CLE) [Questionable] — 197,192 adds
-- Sam Roush (TE-CHI) — 174,027 adds
-- Jerry Jeudy (WR-CLE) — 171,801 adds
-- DJ Uiagalelei (QB-LAC) — 146,943 adds
-- Malachi Fields (WR-NYG) — 144,040 adds
-- Josh Cameron (WR-JAX) — 137,426 adds
-- Jakobi Meyers (WR-JAX) — 134,970 adds
-- Joe Milton (QB-PHI) — 132,568 adds
-- Brenton Strange (TE-JAX) [Out] — 94,311 adds
-- Brian Thomas Jr. (WR-JAX) — 76,725 adds
-- Jacory Croskey-Merritt (RB-WAS) — 75,312 adds
-- Shedeur Sanders (QB-CLE) — 74,872 adds
-- Andrei Iosivas (WR-CIN) — 73,971 adds
-- New England Patriots (DEF-NE) — 66,696 adds
-- AJ Barner (TE-SEA) — 64,950 adds
-- Mack Hollins (WR-NE) [Questionable] — 63,648 adds
-- Cade Otton (TE-TB) — 62,688 adds
-- Hunter Henry (TE-NE) — 62,184 adds
-- Geno Smith (QB-NYJ) — 57,736 adds
-- Sam Darnold (QB-SEA) — 56,787 adds
-- Justice Hill (RB-BAL) — 56,358 adds
-- Adonai Mitchell (WR-NYJ) — 54,712 adds
+- Shedeur Sanders (QB-CLE) — 237,856 adds
+- Malachi Fields (WR-NYG) — 196,755 adds
+- Sam Roush (TE-CHI) — 192,556 adds
+- Joe Milton (QB-PHI) — 174,280 adds
+- Jerry Jeudy (WR-CLE) — 124,371 adds
+- Michael Mayer (TE-LV) — 107,397 adds
+- Darren Waller (TE-CAR) — 99,576 adds
+- Chris Rodriguez Jr. (RB-JAX) — 76,257 adds
+- Konata Mumpfield (WR-LAR) — 54,999 adds
+- Jacory Croskey-Merritt (RB-WAS) — 48,996 adds
+- Justice Hill (RB-BAL) — 44,316 adds
+- Sam Darnold (QB-SEA) — 41,553 adds
+- Marvin Harrison Jr. (WR-HOU) — 39,172 adds
+- Makai Lemon (WR-PHI) — 36,512 adds
+- San Francisco 49ers (DEF-SF) — 31,719 adds
+- Tyler Allgeier (RB-ARI) — 30,845 adds
+- Devin Singletary (RB-NYG) — 29,124 adds
+- Justin Tucker (K-KC) — 27,660 adds
+- Tampa Bay Buccaneers (DEF-TB) — 25,615 adds
+- Josh Cameron (WR-JAX) — 24,880 adds
+- Kenny Gainwell (RB-TB) — 23,392 adds
+- Andrei Iosivas (WR-CIN) — 22,599 adds
+- Samaje Perine (RB-CIN) — 22,576 adds
+- Devaughn Vele (WR-NO) — 22,302 adds
+- Chimere Dike (WR-TEN) — 21,042 adds
 
 ## League transactions this week
 - free_agent (complete) Two Dumb Jaylens : +[Dylan Sampson (RB-CLE)] -[New England Patriots (DEF-NE)]
@@ -90,4 +90,4 @@ Pulled: 2026-11-30 13:16 UTC · NFL week 12 (regular)
 - free_agent (complete) Princess Donut's Court: +[Washington Commanders (DEF-WAS)] -[Pittsburgh Steelers (DEF-PIT)]
 - free_agent (complete) TheTroubles: +[New York Giants (DEF-NYG)] -[New England Patriots (DEF-NE)]
 - free_agent (complete) Gradient Ascent: +[Caleb Douglas (WR-MIA)] -[Puka Nacua (WR-LAR) [IR]]
-- free_agent (complete) Umojan Protectorate: +[Deshaun Watson (QB-CLE) [Questionable]] -[Spencer Shrader (K-IND)]
+- free_agent (complete) Umojan Protectorate: +[Deshaun Watson (QB-CLE) [Out]] -[Spencer Shrader (K-IND)]

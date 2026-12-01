@@ -394,7 +394,7 @@
  "11439": {
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": null,
+  "team": "LAC",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -3522,7 +3522,7 @@
  "5870": {
   "name": "Daniel Jones",
   "pos": "QB",
-  "team": null,
+  "team": "ATL",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -10140,16 +10140,16 @@
   "pos": "QB",
   "team": "CAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "6185": {
   "name": "Easton Stick",
   "pos": "QB",
   "team": "TB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "12224": {
   "name": "David White",
@@ -12666,7 +12666,7 @@
  "10217": {
   "name": "Clayton Tune",
   "pos": "QB",
-  "team": null,
+  "team": "BUF",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -13380,8 +13380,8 @@
   "pos": "WR",
   "team": "ARI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Quadriceps"
  },
  "12533": {
   "name": "Jacory Croskey-Merritt",
@@ -13962,7 +13962,7 @@
  "6920": {
   "name": "Isaiah Hodgins",
   "pos": "WR",
-  "team": null,
+  "team": "PIT",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -16314,7 +16314,7 @@
  "7039": {
   "name": "Cody White",
   "pos": "WR",
-  "team": null,
+  "team": "MIN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -17652,8 +17652,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Wrist"
+  "injury_status": null,
+  "injury_note": null
  },
  "11204": {
   "name": "Duece Watts",
@@ -20162,10 +20162,10 @@
  "8129": {
   "name": "Dameon Pierce",
   "pos": "RB",
-  "team": null,
-  "status": "Inactive",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "team": "CHI",
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "8434": {
   "name": "Player Invalid",
@@ -23884,8 +23884,8 @@
   "pos": "RB",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Toe"
  },
  "PHI": {
   "name": "Philadelphia Eagles",
@@ -26778,7 +26778,7 @@
  "7050": {
   "name": "Josiah Deguara",
   "pos": "TE",
-  "team": null,
+  "team": "SF",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -30252,8 +30252,8 @@
   "pos": "QB",
   "team": "CLE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "injury_status": "Out",
+  "injury_note": "Knee"
  },
  "4464": {
   "name": "Nick Mullens",
@@ -32516,8 +32516,8 @@
   "pos": "WR",
   "team": "TB",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "8885": {
   "name": "Tucker Fisk",
