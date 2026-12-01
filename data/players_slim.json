@@ -1154,7 +1154,7 @@
  "12971": {
   "name": "Ke'Shawn Williams",
   "pos": "WR",
-  "team": "CIN",
+  "team": "ARI",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -1387,9 +1387,9 @@
   "name": "Drew Lock",
   "pos": "QB",
   "team": "SEA",
-  "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Elbow"
  },
  "2936": {
   "name": "Rasheed Williams",
@@ -2203,9 +2203,9 @@
   "name": "Malik Washington",
   "pos": "WR",
   "team": "MIA",
-  "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Knee"
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Knee - ACL"
  },
  "5024": {
   "name": "James Washington",
@@ -7619,9 +7619,9 @@
   "name": "Tyler Shough",
   "pos": "QB",
   "team": "NO",
-  "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "status": "Inactive",
+  "injury_status": "Out",
+  "injury_note": "Shoulder - AC Joint"
  },
  "8536": {
   "name": "Caleb Shudak",
@@ -10010,7 +10010,7 @@
  "11644": {
   "name": "Cody Schrader",
   "pos": "RB",
-  "team": null,
+  "team": "DEN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -15138,7 +15138,7 @@
  "6957": {
   "name": "James Proche II",
   "pos": "WR",
-  "team": null,
+  "team": "TEN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -30251,9 +30251,9 @@
   "name": "Deshaun Watson",
   "pos": "QB",
   "team": "CLE",
-  "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Knee"
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Knee - ACL"
  },
  "4464": {
   "name": "Nick Mullens",
@@ -32090,7 +32090,7 @@
  "13621": {
   "name": "Dillon Bell",
   "pos": "WR",
-  "team": "MIN",
+  "team": "CLE",
   "status": "Active",
   "injury_status": null,
   "injury_note": null

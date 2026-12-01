@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-01 19:33 UTC · NFL week 13 (regular)
+Pulled: 2026-12-01 23:02 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,30 +51,30 @@ Pulled: 2026-12-01 19:33 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sam Roush (TE-CHI) — 1,424,367 adds
-- Malachi Fields (WR-NYG) — 627,335 adds
-- Shedeur Sanders (QB-CLE) — 574,856 adds
-- Joe Milton (QB-PHI) — 452,800 adds
-- Jerry Jeudy (WR-CLE) — 267,354 adds
-- Brandon McManus (K-LAR) — 262,616 adds
-- Konata Mumpfield (WR-LAR) — 257,679 adds
-- Sam Darnold (QB-SEA) — 233,355 adds
-- Jacory Croskey-Merritt (RB-WAS) — 207,198 adds
-- Tampa Bay Buccaneers (DEF-TB) — 200,395 adds
-- AJ Barner (TE-SEA) — 189,774 adds
-- Kyle Pitts Sr. (TE-ATL) — 161,861 adds
-- San Francisco 49ers (DEF-SF) — 153,990 adds
-- Treylon Burks (WR-WAS) [Questionable] — 152,999 adds
-- Makai Lemon (WR-PHI) — 149,804 adds
-- Tyler Allgeier (RB-ARI) — 146,405 adds
-- Drew Stevens (K-WAS) — 139,842 adds
-- Jordan Addison (WR-MIN) [Out] — 138,834 adds
-- Cooper Kupp (WR-SEA) — 135,846 adds
-- Will Shipley (RB-PHI) — 123,072 adds
-- Michael Mayer (TE-LV) — 119,178 adds
-- Chris Rodriguez Jr. (RB-JAX) — 111,645 adds
-- Spencer Rattler (QB-NO) — 104,616 adds
-- Justice Hill (RB-BAL) — 97,308 adds
-- Chimere Dike (WR-TEN) — 96,318 adds
+- Sam Roush (TE-CHI) — 1,726,389 adds
+- Malachi Fields (WR-NYG) — 758,100 adds
+- Shedeur Sanders (QB-CLE) — 680,120 adds
+- Joe Milton (QB-PHI) — 567,420 adds
+- Spencer Rattler (QB-NO) — 442,904 adds
+- Jerry Jeudy (WR-CLE) — 322,506 adds
+- Brandon McManus (K-LAR) — 315,616 adds
+- Konata Mumpfield (WR-LAR) — 309,933 adds
+- Sam Darnold (QB-SEA) — 301,428 adds
+- Jacory Croskey-Merritt (RB-WAS) — 252,675 adds
+- Tampa Bay Buccaneers (DEF-TB) — 240,365 adds
+- AJ Barner (TE-SEA) — 235,818 adds
+- Kyle Pitts Sr. (TE-ATL) — 201,670 adds
+- Treylon Burks (WR-WAS) [Questionable] — 181,923 adds
+- Makai Lemon (WR-PHI) — 175,348 adds
+- Chimere Dike (WR-TEN) — 174,375 adds
+- San Francisco 49ers (DEF-SF) — 173,007 adds
+- Tyler Allgeier (RB-ARI) — 171,440 adds
+- Jordan Addison (WR-MIN) [Out] — 163,395 adds
+- Cooper Kupp (WR-SEA) — 160,332 adds
+- Drew Stevens (K-WAS) — 159,546 adds
+- Will Shipley (RB-PHI) — 159,268 adds
+- Michael Mayer (TE-LV) — 119,079 adds
+- Chris Rodriguez Jr. (RB-JAX) — 112,995 adds
+- Detroit Lions (DEF-DET) — 112,275 adds
 
 ## League transactions this week
