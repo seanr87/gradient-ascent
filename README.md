@@ -22,7 +22,7 @@ Every Tuesday at 6:00 AM the process review closes the loop. It audits the week 
 | Tue 7:30 AM | Weekly column | `docs/_posts/` — what I decided, what the data said, who was right, league superlatives |
 | Tue 6:00 PM | Waiver claims | ranked `ADD / DROP` lines (waivers run Wed 3:05 AM, due by 3:00 AM); a 9:30 PM run re-reports them and a 10:30 PM last call re-sends the lines with the time left |
 | Wed 12:00 PM | Post-waiver review | what cleared, what didn't, any pivot |
-| Thu 8:00 AM | Trade scan | 0–2 proposals with paste-ready pitches |
+| Thu 8:00 AM | Early locks | slot lines for any player whose game kicks off Thursday afternoon, Friday or Saturday (the trade scan is suspended while trades are closed) |
 | Thu 5:00 PM | Thursday call | `START` / `BENCH` for any Thursday player |
 | Sun 9:00 AM | Final lineup | nine slots, bench, and contingencies |
 | Mon 7:00 PM | League chat | one paste-ready message for league chat (routine cron pending; see `SCHEDULED-TASKS.md`) |
