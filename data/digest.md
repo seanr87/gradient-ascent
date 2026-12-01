@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-01 01:09 UTC · NFL week 12 (regular)
+Pulled: 2026-12-01 11:01 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -18,76 +18,63 @@ Pulled: 2026-12-01 01:09 UTC · NFL week 12 (regular)
 - Tampa Bay Buccaneers (DEF-TB) (STARTER)
 
 ## My matchup this week
-- Opponent: Lost in the Land of Love
+- Opponent: The Wizard’s Apprentice
 
 ## Standings (W-L, points for)
-1. Umojan Protectorate — 9-2, 1414.31 PF, waiver #10
-2. Sea Squirts — 7-4, 1505.63 PF, waiver #7
-3. Two Dumb Jaylens  — 7-4, 1309.53 PF, waiver #12
-4. Princess Donut's Court — 7-4, 1308.61 PF, waiver #6
-5. Playful Secrets — 6-5, 1364.69 PF, waiver #5
-6. Gradient Ascent — 6-5, 1329.71 PF, waiver #11
-7. The Butker Jihad — 5-6, 1316.67 PF, waiver #4
-8. CorneliusJones — 5-6, 1190.88 PF, waiver #3
-9. The Wizard’s Apprentice — 4-7, 1426.61 PF, waiver #9
-10. Lost in the Land of Love — 4-7, 1264.96 PF, waiver #8
-11. TheTroubles — 4-7, 1169.43 PF, waiver #2
-12. What can Brown do for u? — 2-9, 1197.04 PF, waiver #1
+1. Umojan Protectorate — 10-2, 1563.83 PF, waiver #12
+2. Sea Squirts — 8-4, 1648.27 PF, waiver #11
+3. Princess Donut's Court — 8-4, 1427.96 PF, waiver #10
+4. Playful Secrets — 7-5, 1509.01 PF, waiver #9
+5. Two Dumb Jaylens  — 7-5, 1382.99 PF, waiver #8
+6. Gradient Ascent — 6-6, 1447.76 PF, waiver #7
+7. The Wizard’s Apprentice — 5-7, 1566.55 PF, waiver #6
+8. The Butker Jihad — 5-7, 1423.69 PF, waiver #5
+9. Lost in the Land of Love — 5-7, 1386.53 PF, waiver #4
+10. CorneliusJones — 5-7, 1336.70 PF, waiver #3
+11. TheTroubles — 4-8, 1271.02 PF, waiver #2
+12. What can Brown do for u? — 2-10, 1282.63 PF, waiver #1
 
-## This week's matchups (week 12)
-- Princess Donut's Court 117.35 — Two Dumb Jaylens  73.47
+## This week's matchups (week 13)
+- Umojan Protectorate 0.00 — Princess Donut's Court 0.00
+- The Butker Jihad 0.00 — Two Dumb Jaylens  0.00
+- Playful Secrets 0.00 — CorneliusJones 0.00
+- Lost in the Land of Love 0.00 — Sea Squirts 0.00
+- What can Brown do for u? 0.00 — TheTroubles 0.00
+- Gradient Ascent 0.00 — The Wizard’s Apprentice 0.00
+
+## Last week's results (week 12)
+- Princess Donut's Court 119.35 — Two Dumb Jaylens  73.47
 - Umojan Protectorate 149.52 — CorneliusJones 145.82
 - Sea Squirts 142.64 — The Butker Jihad 107.02
-- Playful Secrets 144.32 — What can Brown do for u? 80.79
-- Lost in the Land of Love 108.37 — Gradient Ascent 75.70
-- The Wizard’s Apprentice 139.94 — TheTroubles 55.59
-
-## Last week's results (week 11)
-- Princess Donut's Court 104.74 — CorneliusJones 103.30
-- Sea Squirts 142.20 — Two Dumb Jaylens  65.66
-- Umojan Protectorate 92.28 — What can Brown do for u? 84.90
-- Gradient Ascent 107.66 — The Butker Jihad 77.74
-- The Wizard’s Apprentice 178.35 — Playful Secrets 123.26
-- TheTroubles 131.61 — Lost in the Land of Love 122.71
+- Playful Secrets 144.32 — What can Brown do for u? 85.59
+- Lost in the Land of Love 121.57 — Gradient Ascent 118.05
+- The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Shedeur Sanders (QB-CLE) — 237,856 adds
-- Malachi Fields (WR-NYG) — 196,755 adds
-- Sam Roush (TE-CHI) — 192,556 adds
-- Joe Milton (QB-PHI) — 174,280 adds
-- Jerry Jeudy (WR-CLE) — 124,371 adds
-- Michael Mayer (TE-LV) — 107,397 adds
-- Darren Waller (TE-CAR) — 99,576 adds
-- Chris Rodriguez Jr. (RB-JAX) — 76,257 adds
-- Konata Mumpfield (WR-LAR) — 54,999 adds
-- Jacory Croskey-Merritt (RB-WAS) — 48,996 adds
-- Justice Hill (RB-BAL) — 44,316 adds
-- Sam Darnold (QB-SEA) — 41,553 adds
-- Marvin Harrison Jr. (WR-HOU) — 39,172 adds
-- Makai Lemon (WR-PHI) — 36,512 adds
-- San Francisco 49ers (DEF-SF) — 31,719 adds
-- Tyler Allgeier (RB-ARI) — 30,845 adds
-- Devin Singletary (RB-NYG) — 29,124 adds
-- Justin Tucker (K-KC) — 27,660 adds
-- Tampa Bay Buccaneers (DEF-TB) — 25,615 adds
-- Josh Cameron (WR-JAX) — 24,880 adds
-- Kenny Gainwell (RB-TB) — 23,392 adds
-- Andrei Iosivas (WR-CIN) — 22,599 adds
-- Samaje Perine (RB-CIN) — 22,576 adds
-- Devaughn Vele (WR-NO) — 22,302 adds
-- Chimere Dike (WR-TEN) — 21,042 adds
+- Sam Roush (TE-CHI) — 542,941 adds
+- Shedeur Sanders (QB-CLE) — 363,608 adds
+- Malachi Fields (WR-NYG) — 334,160 adds
+- Joe Milton (QB-PHI) — 246,564 adds
+- Jerry Jeudy (WR-CLE) — 143,748 adds
+- Konata Mumpfield (WR-LAR) — 111,258 adds
+- Michael Mayer (TE-LV) — 92,565 adds
+- Chris Rodriguez Jr. (RB-JAX) — 91,287 adds
+- Sam Darnold (QB-SEA) — 85,443 adds
+- Jacory Croskey-Merritt (RB-WAS) — 77,679 adds
+- Brandon McManus (K-LAR) — 76,664 adds
+- Makai Lemon (WR-PHI) — 71,540 adds
+- Justice Hill (RB-BAL) — 66,942 adds
+- San Francisco 49ers (DEF-SF) — 66,579 adds
+- Marvin Harrison Jr. (WR-HOU) — 60,356 adds
+- Tyler Allgeier (RB-ARI) — 59,520 adds
+- Tampa Bay Buccaneers (DEF-TB) — 58,475 adds
+- Kyle Pitts Sr. (TE-ATL) — 51,184 adds
+- AJ Barner (TE-SEA) — 50,658 adds
+- Drew Stevens (K-WAS) — 49,180 adds
+- Darren Waller (TE-CAR) — 46,665 adds
+- Devin Singletary (RB-NYG) — 45,909 adds
+- Devaughn Vele (WR-NO) — 44,562 adds
+- Treylon Burks (WR-WAS) [Questionable] — 42,014 adds
+- Cooper Kupp (WR-SEA) — 40,500 adds
 
 ## League transactions this week
-- free_agent (complete) Two Dumb Jaylens : +[Dylan Sampson (RB-CLE)] -[New England Patriots (DEF-NE)]
-- free_agent (complete) CorneliusJones: +[J.J. McCarthy (QB-NYG)] -[Corey Kiner (RB-NE)]
-- free_agent (complete) Lost in the Land of Love: +[Mike Gesicki (TE-CIN)] -[Evan Engram (TE-DEN)]
-- waiver (failed) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[]
-- waiver (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Buffalo Bills (DEF-BUF)]
-- free_agent (complete) Two Dumb Jaylens : +[Brenton Strange (TE-JAX) [Out]] -[George Holani (RB-SEA) [IR]]
-- free_agent (complete) Lost in the Land of Love: +[Evan Engram (TE-DEN)] -[Kyle Pitts Sr. (TE-ATL)]
-- free_agent (complete) Lost in the Land of Love: +[Kyle Pitts Sr. (TE-ATL)] -[San Francisco 49ers (DEF-SF)]
-- free_agent (complete) Princess Donut's Court: +[Justice Hill (RB-BAL)] -[Mike Washington Jr. (RB-LV)]
-- free_agent (complete) Princess Donut's Court: +[Washington Commanders (DEF-WAS)] -[Pittsburgh Steelers (DEF-PIT)]
-- free_agent (complete) TheTroubles: +[New York Giants (DEF-NYG)] -[New England Patriots (DEF-NE)]
-- free_agent (complete) Gradient Ascent: +[Caleb Douglas (WR-MIA)] -[Puka Nacua (WR-LAR) [IR]]
-- free_agent (complete) Umojan Protectorate: +[Deshaun Watson (QB-CLE) [Out]] -[Spencer Shrader (K-IND)]
