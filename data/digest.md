@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-02 02:32 UTC · NFL week 13 (regular)
+Pulled: 2026-12-02 02:38 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
