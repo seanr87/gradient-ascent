@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-02 14:24 UTC · NFL week 13 (regular)
+Pulled: 2026-12-02 17:04 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,31 +51,31 @@ Pulled: 2026-12-02 14:24 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sam Roush (TE-CHI) — 2,364,530 adds
-- Spencer Rattler (QB-NO) — 1,220,536 adds
-- Malachi Fields (WR-NYG) — 1,118,230 adds
-- Shedeur Sanders (QB-CLE) — 815,656 adds
-- Joe Milton (QB-PHI) — 737,920 adds
-- Chimere Dike (WR-TEN) — 539,109 adds
-- Brandon McManus (K-LAR) — 485,816 adds
-- Konata Mumpfield (WR-LAR) — 470,079 adds
-- Jerry Jeudy (WR-CLE) — 465,300 adds
-- Sam Darnold (QB-SEA) — 412,977 adds
-- AJ Barner (TE-SEA) — 382,740 adds
-- Tampa Bay Buccaneers (DEF-TB) — 373,170 adds
-- Jacory Croskey-Merritt (RB-WAS) — 337,095 adds
-- Kyle Pitts Sr. (TE-ATL) — 336,385 adds
-- Will Shipley (RB-PHI) — 293,462 adds
-- Treylon Burks (WR-WAS) [Questionable] — 277,893 adds
-- Jordan Addison (WR-MIN) [Questionable] — 242,451 adds
-- Makai Lemon (WR-PHI) — 231,952 adds
-- Cooper Kupp (WR-SEA) — 227,490 adds
-- Justin Tucker (K-KC) — 227,232 adds
-- Tyler Allgeier (RB-ARI) — 214,315 adds
-- Josh Cameron (WR-JAX) — 206,984 adds
-- San Francisco 49ers (DEF-SF) — 203,862 adds
-- Drew Stevens (K-WAS) — 200,356 adds
-- Devaughn Vele (WR-NO) — 192,570 adds
+- Sam Roush (TE-CHI) — 2,146,361 adds
+- Spencer Rattler (QB-NO) — 1,287,880 adds
+- Malachi Fields (WR-NYG) — 1,061,930 adds
+- Shedeur Sanders (QB-CLE) — 761,368 adds
+- Joe Milton (QB-PHI) — 692,228 adds
+- Chimere Dike (WR-TEN) — 602,352 adds
+- Brandon McManus (K-LAR) — 497,768 adds
+- Jerry Jeudy (WR-CLE) — 461,295 adds
+- Konata Mumpfield (WR-LAR) — 444,510 adds
+- Sam Darnold (QB-SEA) — 391,194 adds
+- AJ Barner (TE-SEA) — 383,298 adds
+- Tampa Bay Buccaneers (DEF-TB) — 364,960 adds
+- Kyle Pitts Sr. (TE-ATL) — 333,396 adds
+- Jacory Croskey-Merritt (RB-WAS) — 317,268 adds
+- Will Shipley (RB-PHI) — 285,262 adds
+- Justin Tucker (K-KC) — 274,110 adds
+- Treylon Burks (WR-WAS) [Questionable] — 267,736 adds
+- Jordan Addison (WR-MIN) [Questionable] — 221,121 adds
+- Cooper Kupp (WR-SEA) — 219,708 adds
+- Josh Cameron (WR-JAX) — 217,076 adds
+- Makai Lemon (WR-PHI) — 213,828 adds
+- Devaughn Vele (WR-NO) — 201,586 adds
+- Detroit Lions (DEF-DET) — 198,261 adds
+- Tyler Allgeier (RB-ARI) — 193,050 adds
+- Drew Stevens (K-WAS) — 187,702 adds
 
 ## League transactions this week
 - free_agent (complete) The Butker Jihad: +[Kyle Pitts Sr. (TE-ATL)] -[Emari Demercado (RB-HOU)]
