@@ -1,12 +1,12 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-02 22:01 UTC · NFL week 13 (regular)
+Pulled: 2026-12-03 13:02 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
 - Jayden Daniels (QB-WAS) (STARTER)
 - Braelon Allen (RB-NYJ)
 - Bucky Irving (RB-TB) (STARTER)
-- Ollie Gordon II (RB-MIA) (STARTER)
+- Ollie Gordon II (RB-MIA) [Questionable] (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Makai Lemon (WR-PHI)
 - Caleb Douglas (WR-MIA) (STARTER)
@@ -51,34 +51,36 @@ Pulled: 2026-12-02 22:01 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sam Roush (TE-CHI) — 1,754,865 adds
-- Spencer Rattler (QB-NO) — 1,050,592 adds
-- Malachi Fields (WR-NYG) — 891,130 adds
-- Chimere Dike (WR-TEN) [Questionable] — 604,386 adds
-- Shedeur Sanders (QB-CLE) — 582,000 adds
-- Joe Milton (QB-PHI) — 530,936 adds
-- Brandon McManus (K-LAR) — 496,760 adds
-- Jerry Jeudy (WR-CLE) [Questionable] — 434,016 adds
-- Konata Mumpfield (WR-LAR) — 396,171 adds
-- AJ Barner (TE-SEA) — 379,722 adds
-- Tampa Bay Buccaneers (DEF-TB) — 339,350 adds
-- Sam Darnold (QB-SEA) — 321,114 adds
-- Justin Tucker (K-KC) — 319,344 adds
-- Kyle Pitts Sr. (TE-ATL) — 315,658 adds
-- Jacory Croskey-Merritt (RB-WAS) — 265,797 adds
-- Treylon Burks (WR-WAS) [Questionable] — 263,466 adds
-- Will Shipley (RB-PHI) — 257,204 adds
-- Detroit Lions (DEF-DET) — 214,047 adds
-- Josh Cameron (WR-JAX) — 212,194 adds
-- Cooper Kupp (WR-SEA) — 206,226 adds
-- Devaughn Vele (WR-NO) — 199,283 adds
-- Jordan Addison (WR-MIN) [Questionable] — 196,677 adds
-- Simi Fehoko (WR-ARI) — 182,032 adds
-- Makai Lemon (WR-PHI) — 175,208 adds
-- Drew Stevens (K-WAS) — 165,668 adds
+- Sam Roush (TE-CHI) — 641,011 adds
+- Brandon McManus (K-LAR) — 403,144 adds
+- Sean Tucker (RB-TB) — 357,147 adds
+- Malachi Fields (WR-NYG) — 336,890 adds
+- Chimere Dike (WR-TEN) [Questionable] — 327,096 adds
+- Spencer Rattler (QB-NO) — 300,248 adds
+- AJ Barner (TE-SEA) — 283,542 adds
+- Justin Tucker (K-KC) — 263,166 adds
+- Jerry Jeudy (WR-CLE) [Questionable] — 237,744 adds
+- Tampa Bay Buccaneers (DEF-TB) — 222,260 adds
+- Shedeur Sanders (QB-CLE) — 216,456 adds
+- Joe Milton (QB-PHI) — 214,968 adds
+- Konata Mumpfield (WR-LAR) — 202,176 adds
+- Kyle Pitts Sr. (TE-ATL) — 198,625 adds
+- Treylon Burks (WR-WAS) [Questionable] — 176,337 adds
+- Detroit Lions (DEF-DET) — 176,211 adds
+- Cooper Kupp (WR-SEA) — 168,102 adds
+- Sam Darnold (QB-SEA) — 168,090 adds
+- Jacory Croskey-Merritt (RB-WAS) — 158,175 adds
+- Devaughn Vele (WR-NO) — 139,804 adds
+- Jordan Addison (WR-MIN) [Questionable] — 116,118 adds
+- Simi Fehoko (WR-ARI) — 112,576 adds
+- Washington Commanders (DEF-WAS) — 107,555 adds
+- Drew Stevens (K-WAS) — 106,780 adds
+- Chase McLaughlin (K-TB) — 103,816 adds
 
 ## League transactions this week
+- free_agent (complete) The Wizard’s Apprentice: +[Jason Myers (K-SEA)] -[Germie Bernard (WR-PIT)]
+- free_agent (complete) Umojan Protectorate: +[Brandon McManus (K-LAR)] -[Mac Jones (QB-SF) [Questionable]]
 - free_agent (complete) Playful Secrets: +[Joe Milton (QB-PHI)] -[Detroit Lions (DEF-DET)]
 - free_agent (complete) CorneliusJones: +[Drew Stevens (K-WAS)] -[J.J. McCarthy (QB-NYG)]
-- free_agent (complete) CorneliusJones: +[Will Shipley (RB-PHI)] -[Rachaad White (RB-WAS)]
+- free_agent (complete) CorneliusJones: +[Will Shipley (RB-PHI) [Questionable]] -[Rachaad White (RB-WAS)]
 - free_agent (complete) The Butker Jihad: +[Kyle Pitts Sr. (TE-ATL)] -[Emari Demercado (RB-HOU)]
