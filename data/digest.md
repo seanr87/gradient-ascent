@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-03 13:02 UTC · NFL week 13 (regular)
+Pulled: 2026-12-03 17:13 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,31 +51,31 @@ Pulled: 2026-12-03 13:02 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sam Roush (TE-CHI) — 641,011 adds
-- Brandon McManus (K-LAR) — 403,144 adds
-- Sean Tucker (RB-TB) — 357,147 adds
-- Malachi Fields (WR-NYG) — 336,890 adds
-- Chimere Dike (WR-TEN) [Questionable] — 327,096 adds
-- Spencer Rattler (QB-NO) — 300,248 adds
-- AJ Barner (TE-SEA) — 283,542 adds
-- Justin Tucker (K-KC) — 263,166 adds
-- Jerry Jeudy (WR-CLE) [Questionable] — 237,744 adds
-- Tampa Bay Buccaneers (DEF-TB) — 222,260 adds
-- Shedeur Sanders (QB-CLE) — 216,456 adds
-- Joe Milton (QB-PHI) — 214,968 adds
-- Konata Mumpfield (WR-LAR) — 202,176 adds
-- Kyle Pitts Sr. (TE-ATL) — 198,625 adds
-- Treylon Burks (WR-WAS) [Questionable] — 176,337 adds
-- Detroit Lions (DEF-DET) — 176,211 adds
-- Cooper Kupp (WR-SEA) — 168,102 adds
-- Sam Darnold (QB-SEA) — 168,090 adds
-- Jacory Croskey-Merritt (RB-WAS) — 158,175 adds
-- Devaughn Vele (WR-NO) — 139,804 adds
-- Jordan Addison (WR-MIN) [Questionable] — 116,118 adds
-- Simi Fehoko (WR-ARI) — 112,576 adds
-- Washington Commanders (DEF-WAS) — 107,555 adds
-- Drew Stevens (K-WAS) — 106,780 adds
-- Chase McLaughlin (K-TB) — 103,816 adds
+- Sean Tucker (RB-TB) — 505,494 adds
+- Sam Roush (TE-CHI) — 484,120 adds
+- Brandon McManus (K-LAR) — 322,640 adds
+- Malachi Fields (WR-NYG) — 263,455 adds
+- AJ Barner (TE-SEA) — 230,484 adds
+- Chimere Dike (WR-TEN) [Questionable] — 218,880 adds
+- Justin Tucker (K-KC) — 202,926 adds
+- Spencer Rattler (QB-NO) — 200,528 adds
+- Jerry Jeudy (WR-CLE) [Questionable] — 182,124 adds
+- Konata Mumpfield (WR-LAR) — 170,064 adds
+- Tampa Bay Buccaneers (DEF-TB) — 168,220 adds
+- Joe Milton (QB-PHI) — 159,516 adds
+- Shedeur Sanders (QB-CLE) — 157,208 adds
+- Kyle Pitts Sr. (TE-ATL) — 154,805 adds
+- Cooper Kupp (WR-SEA) — 148,818 adds
+- Treylon Burks (WR-WAS) [Questionable] — 147,238 adds
+- Detroit Lions (DEF-DET) — 143,694 adds
+- Sam Darnold (QB-SEA) — 126,957 adds
+- Jacory Croskey-Merritt (RB-WAS) — 125,073 adds
+- Devaughn Vele (WR-NO) — 119,070 adds
+- Tank Bigsby (RB-PHI) [IR] — 100,205 adds
+- Washington Commanders (DEF-WAS) — 96,033 adds
+- Simi Fehoko (WR-ARI) — 95,448 adds
+- Jordan Addison (WR-MIN) [Questionable] — 95,049 adds
+- RJ Harvey (RB-DEN) [IR] — 94,484 adds
 
 ## League transactions this week
 - free_agent (complete) The Wizard’s Apprentice: +[Jason Myers (K-SEA)] -[Germie Bernard (WR-PIT)]

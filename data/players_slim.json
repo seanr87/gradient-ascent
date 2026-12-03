@@ -7619,7 +7619,7 @@
   "name": "Tyler Shough",
   "pos": "QB",
   "team": "NO",
-  "status": "Inactive",
+  "status": "Active",
   "injury_status": "Out",
   "injury_note": "Shoulder - AC Joint"
  },
@@ -15858,7 +15858,7 @@
  "13923": {
   "name": "Joshua Pitsenberger",
   "pos": "RB",
-  "team": "HOU",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -33186,7 +33186,7 @@
  "6806": {
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "team": "DEN",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
