@@ -1916,8 +1916,8 @@
   "pos": "RB",
   "team": "BUF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "5665": {
   "name": "Darren Andrews",
@@ -9364,8 +9364,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "8656": {
   "name": "Tyshaun James",
@@ -16684,8 +16684,8 @@
   "pos": "QB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "1274": {
   "name": "Gerell Robinson",
@@ -19044,8 +19044,8 @@
   "pos": "WR",
   "team": "ATL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hamstring"
  },
  "1133": {
   "name": "Devon Wylie",
@@ -23988,8 +23988,8 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "8527": {
   "name": "Dareke Young",
@@ -32444,8 +32444,8 @@
   "pos": "WR",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Foot"
  },
  "3300": {
   "name": "DeAndre Washington",
@@ -32716,8 +32716,8 @@
   "pos": "WR",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Groin"
  },
  "6468": {
   "name": "Matthew Eaton",
@@ -33280,7 +33280,7 @@
   "injury_note": null
  },
  "6828": {
-  "name": "AJ Dillon",
+  "name": "A.J. Dillon",
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
