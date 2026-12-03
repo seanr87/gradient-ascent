@@ -22,18 +22,18 @@
   player: "Ollie Gordon II"
   pos: "RB"
   team: "MIA"
-  status: "Questionable"
+  status: ""
   acquired: "Wk 11"
   acquired_via: "trade"
   acquired_week: 11
 - slot: "WR"
-  player: "Caleb Douglas"
+  player: "Konata Mumpfield"
   pos: "WR"
-  team: "MIA"
+  team: "LAR"
   status: ""
-  acquired: "Wk 12"
-  acquired_via: "free agent"
-  acquired_week: 12
+  acquired: "Wk 11"
+  acquired_via: "waiver claim"
+  acquired_week: 11
 - slot: "WR"
   player: "CeeDee Lamb"
   pos: "WR"
@@ -43,13 +43,13 @@
   acquired_via: "R2, pick 18"
   acquired_week: 0
 - slot: "FLEX"
-  player: "Konata Mumpfield"
+  player: "Caleb Douglas"
   pos: "WR"
-  team: "LAR"
+  team: "MIA"
   status: ""
-  acquired: "Wk 11"
-  acquired_via: "waiver claim"
-  acquired_week: 11
+  acquired: "Wk 12"
+  acquired_via: "free agent"
+  acquired_week: 12
 - slot: "TE"
   player: "Darren Waller"
   pos: "TE"

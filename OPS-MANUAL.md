@@ -36,9 +36,9 @@
 | QB | Jayden Daniels | Draft (R5, pick 55) |
 | RB | Bucky Irving | Draft (R3, pick 31) |
 | RB | Ollie Gordon II | Wk 11 (trade) |
-| WR | Caleb Douglas | Wk 12 (free agent) |
+| WR | Konata Mumpfield | Wk 11 (waiver claim) |
 | WR | CeeDee Lamb | Draft (R2, pick 18) |
-| FLEX | Konata Mumpfield | Wk 11 (waiver claim) |
+| FLEX | Caleb Douglas | Wk 12 (free agent) |
 | TE | Darren Waller | Wk 11 (free agent) |
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Tampa Bay | Wk 7 (waiver claim) |

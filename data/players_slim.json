@@ -14692,8 +14692,8 @@
   "pos": "RB",
   "team": "MIA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "1901": {
   "name": "Isaiah Crowell",
@@ -15060,8 +15060,8 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Toe"
  },
  "7885": {
   "name": "Bailey Gaither",
@@ -26828,8 +26828,8 @@
   "pos": "TE",
   "team": "GB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Lower Back"
  },
  "12009": {
   "name": "Jack Plummer",
