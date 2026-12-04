@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-03 23:22 UTC · NFL week 13 (regular)
+Pulled: 2026-12-04 00:53 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,33 +51,34 @@ Pulled: 2026-12-03 23:22 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Sean Tucker (RB-TB) — 684,558 adds
-- Sam Roush (TE-CHI) — 360,710 adds
-- Brandon McManus (K-LAR) — 297,672 adds
-- Malachi Fields (WR-NYG) — 211,150 adds
-- AJ Barner (TE-SEA) — 204,624 adds
-- Chimere Dike (WR-TEN) [Questionable] — 172,278 adds
-- Konata Mumpfield (WR-LAR) — 168,930 adds
-- Justin Tucker (K-KC) — 168,252 adds
-- Cooper Kupp (WR-SEA) — 146,166 adds
-- Tampa Bay Buccaneers (DEF-TB) — 141,330 adds
-- Spencer Rattler (QB-NO) — 137,856 adds
-- Kyle Pitts Sr. (TE-ATL) — 133,070 adds
-- Detroit Lions (DEF-DET) — 129,699 adds
-- Joe Milton (QB-PHI) — 128,468 adds
-- Treylon Burks (WR-WAS) [Questionable] — 122,234 adds
-- Shedeur Sanders (QB-CLE) — 116,848 adds
-- Jerry Jeudy (WR-CLE) [Questionable] — 113,994 adds
-- Devaughn Vele (WR-NO) — 104,839 adds
-- Sam Darnold (QB-SEA) — 103,632 adds
-- Tyler Higbee (TE-LAR) — 100,215 adds
-- Jacory Croskey-Merritt (RB-WAS) — 100,035 adds
-- Washington Commanders (DEF-WAS) — 97,216 adds
-- RJ Harvey (RB-DEN) [IR] — 90,348 adds
-- Jordan Addison (WR-MIN) [Questionable] — 87,057 adds
-- Kedon Slovis (QB-ARI) — 85,672 adds
+- Sean Tucker (RB-TB) — 791,757 adds
+- Brandon McManus (K-LAR) — 397,416 adds
+- Sam Roush (TE-CHI) — 378,840 adds
+- AJ Barner (TE-SEA) — 239,034 adds
+- Justin Tucker (K-KC) — 219,258 adds
+- Malachi Fields (WR-NYG) — 216,885 adds
+- Konata Mumpfield (WR-LAR) — 201,357 adds
+- Chimere Dike (WR-TEN) [Questionable] — 183,987 adds
+- Tampa Bay Buccaneers (DEF-TB) — 161,760 adds
+- Detroit Lions (DEF-DET) — 156,591 adds
+- Cooper Kupp (WR-SEA) [Questionable] — 153,918 adds
+- Kyle Pitts Sr. (TE-ATL) — 151,914 adds
+- Spencer Rattler (QB-NO) — 145,384 adds
+- Joe Milton (QB-PHI) — 142,128 adds
+- Treylon Burks (WR-WAS) [Questionable] — 133,364 adds
+- Tyler Higbee (TE-LAR) — 131,292 adds
+- Shedeur Sanders (QB-CLE) — 124,152 adds
+- Washington Commanders (DEF-WAS) — 119,497 adds
+- Devaughn Vele (WR-NO) — 112,616 adds
+- Sam Darnold (QB-SEA) — 111,681 adds
+- Jerry Jeudy (WR-CLE) [Questionable] — 111,132 adds
+- Jacory Croskey-Merritt (RB-WAS) — 110,025 adds
+- Chase McLaughlin (K-TB) — 100,096 adds
+- RJ Harvey (RB-DEN) [IR] — 96,264 adds
+- Trey Smack (K-GB) — 95,480 adds
 
 ## League transactions this week
+- free_agent (complete) Princess Donut's Court: +[Dalton Kincaid (TE-BUF)] -[Zonovan Knight (RB-ARI) [Doubtful]]
 - free_agent (complete) The Wizard’s Apprentice: +[Jason Myers (K-SEA)] -[Germie Bernard (WR-PIT)]
 - free_agent (complete) Umojan Protectorate: +[Brandon McManus (K-LAR)] -[Mac Jones (QB-SF) [Questionable]]
 - free_agent (complete) Playful Secrets: +[Joe Milton (QB-PHI)] -[Detroit Lions (DEF-DET)]
