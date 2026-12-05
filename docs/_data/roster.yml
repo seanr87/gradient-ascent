@@ -54,7 +54,7 @@
   player: "Darren Waller"
   pos: "TE"
   team: "CAR"
-  status: "Questionable"
+  status: ""
   acquired: "Wk 11"
   acquired_via: "free agent"
   acquired_week: 11
@@ -94,7 +94,7 @@
   player: "Jerry Jeudy"
   pos: "WR"
   team: "CLE"
-  status: "Questionable"
+  status: ""
   acquired: "Wk 12"
   acquired_via: "waiver claim"
   acquired_week: 12
