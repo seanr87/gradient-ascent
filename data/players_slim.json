@@ -3315,8 +3315,8 @@
   "name": "Brenen Thompson",
   "pos": "WR",
   "team": "LAC",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Hamstring"
  },
  "13939": {
@@ -6451,9 +6451,9 @@
   "name": "Dyami Brown",
   "pos": "WR",
   "team": "WAS",
-  "status": "Inactive",
-  "injury_status": "IR",
-  "injury_note": "Calf"
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "13422": {
   "name": "Jaren Kanak",
@@ -7435,8 +7435,8 @@
   "name": "Jalen McMillan",
   "pos": "WR",
   "team": "TB",
-  "status": "Inactive",
-  "injury_status": "IR",
+  "status": "Active",
+  "injury_status": "Questionable",
   "injury_note": "Knee - PCL"
  },
  "13430": {
@@ -10380,7 +10380,7 @@
   "pos": "RB",
   "team": "DEN",
   "status": "Inactive",
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "injury_note": "Knee"
  },
  "350": {
@@ -11980,7 +11980,7 @@
   "pos": "WR",
   "team": "TEN",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Shoulder"
  },
  "1173": {
@@ -12836,8 +12836,8 @@
   "pos": "RB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": "Out",
+  "injury_note": "Knee - ACL"
  },
  "10211": {
   "name": "Camerun Peoples",
@@ -17212,8 +17212,8 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Hip"
+  "injury_status": null,
+  "injury_note": null
  },
  "3688": {
   "name": "Tra Carson",
@@ -23907,8 +23907,8 @@
   "name": "Romeo Doubs",
   "pos": "WR",
   "team": "NE",
-  "status": "Inactive",
-  "injury_status": "IR",
+  "status": "Active",
+  "injury_status": "Questionable",
   "injury_note": "Shoulder"
  },
  "8123": {
@@ -26700,8 +26700,8 @@
   "pos": "TE",
   "team": "CLE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "7613": {
   "name": "Jonathan Adams",
