@@ -5748,7 +5748,7 @@
   "pos": "TE",
   "team": "DAL",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Knee"
  },
  "5834": {
@@ -10379,7 +10379,7 @@
   "name": "RJ Harvey",
   "pos": "RB",
   "team": "DEN",
-  "status": "Inactive",
+  "status": "Active",
   "injury_status": "Questionable",
   "injury_note": "Knee"
  },
@@ -11979,7 +11979,7 @@
   "name": "Chimere Dike",
   "pos": "WR",
   "team": "TEN",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "IR",
   "injury_note": "Shoulder"
  },
@@ -13988,7 +13988,7 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Ankle"
  },
  "3516": {
@@ -18956,8 +18956,8 @@
   "pos": "QB",
   "team": "SF",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Personal"
+  "injury_status": null,
+  "injury_note": null
  },
  "13920": {
   "name": "Jonathan Brady",
@@ -20524,8 +20524,8 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "6973": {
   "name": "J.J. Taylor",

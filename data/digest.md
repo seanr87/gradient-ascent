@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-05 21:48 UTC · NFL week 13 (regular)
+Pulled: 2026-12-06 14:01 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,33 +51,34 @@ Pulled: 2026-12-05 21:48 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Devin Singletary (RB-NYG) — 1,297,647 adds
-- Emanuel Wilson (RB-SEA) — 405,981 adds
-- Sean Tucker (RB-TB) — 218,826 adds
-- Treylon Burks (WR-WAS) — 153,013 adds
-- Chris Rodriguez Jr. (RB-JAX) — 115,929 adds
-- AJ Barner (TE-SEA) — 111,438 adds
-- Elic Ayomanor (WR-TEN) — 88,868 adds
-- Malachi Fields (WR-NYG) — 88,295 adds
-- Sam Roush (TE-CHI) — 86,996 adds
-- Devaughn Vele (WR-NO) — 79,702 adds
-- Keenan Allen (WR-SF) — 76,440 adds
-- Joe Milton (QB-PHI) — 69,008 adds
-- Ameer Abdullah (RB-JAX) — 65,967 adds
-- Jerry Jeudy (WR-CLE) — 63,405 adds
-- Romeo Doubs (WR-NE) [Questionable] — 62,688 adds
-- Simi Fehoko (WR-ARI) — 61,248 adds
-- Jordan Addison (WR-MIN) [Questionable] — 58,653 adds
-- Pat Bryant (WR-DEN) — 54,912 adds
-- Kyle Pitts Sr. (TE-ATL) — 51,128 adds
-- Tank Bigsby (RB-PHI) [IR] — 49,518 adds
-- Shedeur Sanders (QB-CLE) — 47,424 adds
-- Chase McLaughlin (K-TB) — 45,872 adds
-- Sam Darnold (QB-SEA) — 45,663 adds
-- Nate Boerkircher (TE-JAX) — 45,076 adds
-- Gunnar Helm (TE-TEN) — 41,622 adds
+- Devin Singletary (RB-NYG) — 971,892 adds
+- Emanuel Wilson (RB-SEA) — 892,845 adds
+- Sean Tucker (RB-TB) — 177,363 adds
+- Treylon Burks (WR-WAS) — 136,717 adds
+- AJ Barner (TE-SEA) — 112,722 adds
+- Romeo Doubs (WR-NE) [Questionable] — 102,576 adds
+- Chris Rodriguez Jr. (RB-JAX) — 90,144 adds
+- Keenan Allen (WR-SF) — 84,876 adds
+- Jerry Jeudy (WR-CLE) — 82,431 adds
+- Sam Roush (TE-CHI) — 76,804 adds
+- Devaughn Vele (WR-NO) — 74,074 adds
+- Cooper Kupp (WR-SEA) — 71,880 adds
+- Ameer Abdullah (RB-JAX) — 71,271 adds
+- Elic Ayomanor (WR-TEN) — 68,896 adds
+- Jordan Addison (WR-MIN) [Questionable] — 67,887 adds
+- Malachi Fields (WR-NYG) — 64,755 adds
+- Pat Bryant (WR-DEN) — 61,296 adds
+- Joe Milton (QB-PHI) — 60,792 adds
+- Chase McLaughlin (K-TB) — 57,648 adds
+- Simi Fehoko (WR-ARI) — 57,632 adds
+- Nate Boerkircher (TE-JAX) — 51,784 adds
+- Kyle Pitts Sr. (TE-ATL) — 47,418 adds
+- Gunnar Helm (TE-TEN) — 45,941 adds
+- Austin Ekeler (RB-WAS) — 44,544 adds
+- Detroit Lions (DEF-DET) — 44,172 adds
 
 ## League transactions this week
+- free_agent (complete) Sea Squirts: +[Devin Singletary (RB-NYG)] -[Jadarian Price (RB-SEA) [Out]]
 - free_agent (complete) The Wizard’s Apprentice: +[Keenan Allen (WR-SF)] -[Chig Okonkwo (TE-WAS)]
 - free_agent (complete) TheTroubles: +[Jacksonville Jaguars (DEF-JAX)] -[New York Giants (DEF-NYG)]
 - free_agent (complete) Princess Donut's Court: +[Dalton Kincaid (TE-BUF)] -[Zonovan Knight (RB-ARI) [Out]]
