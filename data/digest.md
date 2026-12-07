@@ -1,12 +1,12 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-06 20:29 UTC · NFL week 13 (regular)
+Pulled: 2026-12-07 13:13 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
 - Jayden Daniels (QB-WAS) [Out] (STARTER)
 - Braelon Allen (RB-NYJ)
 - Bucky Irving (RB-TB) (STARTER)
-- Ollie Gordon II (RB-MIA) (STARTER)
+- Ollie Gordon II (RB-MIA) [Questionable] (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Makai Lemon (WR-PHI)
 - Caleb Douglas (WR-MIA) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-06 20:29 UTC · NFL week 13 (regular)
 12. What can Brown do for u? — 2-10, 1282.63 PF, waiver #1
 
 ## This week's matchups (week 13)
-- Princess Donut's Court 106.66 — Umojan Protectorate 66.15
-- Two Dumb Jaylens  55.62 — The Butker Jihad 40.40
-- Playful Secrets 49.92 — CorneliusJones 44.76
-- Lost in the Land of Love 66.17 — Sea Squirts 64.90
-- What can Brown do for u? 28.60 — TheTroubles 25.55
-- The Wizard’s Apprentice 37.80 — Gradient Ascent 32.85
+- Princess Donut's Court 130.46 — Umojan Protectorate 103.06
+- Two Dumb Jaylens  112.01 — The Butker Jihad 109.91
+- CorneliusJones 109.62 — Playful Secrets 85.42
+- Lost in the Land of Love 103.10 — Sea Squirts 94.79
+- What can Brown do for u? 98.93 — TheTroubles 98.13
+- The Wizard’s Apprentice 82.10 — Gradient Ascent 71.60
 
 ## Last week's results (week 12)
 - Princess Donut's Court 119.35 — Two Dumb Jaylens  73.47
@@ -51,31 +51,31 @@ Pulled: 2026-12-06 20:29 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 1,299,510 adds
-- Devin Singletary (RB-NYG) — 1,246,725 adds
-- Cooper Kupp (WR-SEA) — 309,810 adds
-- AJ Barner (TE-SEA) — 245,112 adds
-- Sean Tucker (RB-TB) — 219,285 adds
-- Treylon Burks (WR-WAS) — 166,929 adds
-- Pat Bryant (WR-DEN) — 149,064 adds
-- Jerry Jeudy (WR-CLE) — 147,663 adds
-- Keenan Allen (WR-SF) [Questionable] — 144,780 adds
-- Romeo Doubs (WR-NE) — 144,408 adds
-- Devaughn Vele (WR-NO) — 141,365 adds
-- Chris Rodriguez Jr. (RB-JAX) — 129,555 adds
-- Sam Roush (TE-CHI) — 129,479 adds
-- Chase McLaughlin (K-TB) — 128,528 adds
-- Joe Milton (QB-PHI) — 112,184 adds
-- Jordan Addison (WR-MIN) — 107,829 adds
-- Ameer Abdullah (RB-JAX) — 106,824 adds
-- Trey Smack (K-GB) — 106,300 adds
-- Detroit Lions (DEF-DET) — 105,696 adds
-- Simi Fehoko (WR-ARI) — 104,456 adds
-- Washington Commanders (DEF-WAS) — 99,148 adds
-- Jason Myers (K-SEA) — 90,725 adds
-- Kyle Pitts Sr. (TE-ATL) — 88,466 adds
-- Malachi Fields (WR-NYG) — 78,960 adds
-- Nate Boerkircher (TE-JAX) — 78,936 adds
+- Emanuel Wilson (RB-SEA) — 656,028 adds
+- Devin Singletary (RB-NYG) — 590,256 adds
+- Pat Bryant (WR-DEN) — 338,592 adds
+- Cooper Kupp (WR-SEA) — 336,102 adds
+- Sione Vaki (RB-DET) — 319,529 adds
+- AJ Barner (TE-SEA) — 212,364 adds
+- Shedeur Sanders (QB-CLE) — 180,104 adds
+- Keenan Allen (WR-SF) [Questionable] — 125,560 adds
+- Devaughn Vele (WR-NO) — 119,007 adds
+- Jerry Jeudy (WR-CLE) — 109,305 adds
+- Jason Myers (K-SEA) — 100,725 adds
+- Chase McLaughlin (K-TB) — 96,816 adds
+- Romeo Doubs (WR-NE) — 95,064 adds
+- Sean Tucker (RB-TB) — 94,455 adds
+- Detroit Lions (DEF-DET) — 89,685 adds
+- Trey Smack (K-GB) — 88,532 adds
+- Joe Milton (QB-PHI) — 86,992 adds
+- Eli Raridon (TE-NE) — 84,889 adds
+- Jordan Addison (WR-MIN) — 80,289 adds
+- Sam Roush (TE-CHI) — 79,002 adds
+- Treylon Burks (WR-WAS) — 78,883 adds
+- Simi Fehoko (WR-ARI) — 75,760 adds
+- Andrei Iosivas (WR-CIN) — 74,538 adds
+- Isiah Pacheco (RB-DET) [IR] — 71,584 adds
+- Washington Commanders (DEF-WAS) — 71,407 adds
 
 ## League transactions this week
 - free_agent (complete) Lost in the Land of Love: +[Hunter Henry (TE-NE)] -[Greg Dulcich (TE-MIA)]
