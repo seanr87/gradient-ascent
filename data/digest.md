@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-08 08:09 UTC · NFL week 14 (regular)
+Pulled: 2026-12-08 11:01 UTC · NFL week 14 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,30 +51,30 @@ Pulled: 2026-12-08 08:09 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Pat Bryant (WR-DEN) — 548,792 adds
-- Sione Vaki (RB-DET) — 454,790 adds
-- Shedeur Sanders (QB-CLE) — 209,760 adds
-- Emanuel Wilson (RB-SEA) — 187,326 adds
-- Cleveland Browns (DEF-CLE) — 154,308 adds
-- AJ Barner (TE-SEA) — 80,424 adds
-- Isiah Pacheco (RB-DET) [IR] — 73,264 adds
-- Eli Raridon (TE-NE) — 69,811 adds
-- Darren Waller (TE-CAR) — 65,853 adds
-- Matt Gay (K-LV) — 56,420 adds
-- Audric Estime (RB-NO) — 55,002 adds
-- Fernando Mendoza (QB-LV) — 51,960 adds
-- Keenan Allen (WR-SF) [Questionable] — 50,736 adds
-- Devaughn Vele (WR-NO) — 46,319 adds
-- Las Vegas Raiders (DEF-LV) — 43,026 adds
-- Chicago Bears (DEF-CHI) — 39,059 adds
-- RJ Harvey (RB-DEN) — 34,448 adds
-- Kedon Slovis (QB-ARI) — 31,130 adds
-- Cade Otton (TE-TB) — 28,932 adds
-- Kirk Cousins (QB-MIN) — 28,840 adds
-- Devin Singletary (RB-NYG) — 28,359 adds
-- Cooper Kupp (WR-SEA) — 28,008 adds
-- Michael Mayer (TE-LV) — 27,198 adds
-- Jacksonville Jaguars (DEF-JAX) — 25,002 adds
-- Justice Hill (RB-BAL) — 24,696 adds
+- Pat Bryant (WR-DEN) — 628,136 adds
+- Sione Vaki (RB-DET) — 524,013 adds
+- Shedeur Sanders (QB-CLE) — 236,320 adds
+- Cleveland Browns (DEF-CLE) — 217,791 adds
+- Emanuel Wilson (RB-SEA) — 199,413 adds
+- AJ Barner (TE-SEA) — 89,286 adds
+- Isiah Pacheco (RB-DET) [IR] — 84,496 adds
+- Matt Gay (K-LV) — 82,260 adds
+- Darren Waller (TE-CAR) — 80,559 adds
+- Eli Raridon (TE-NE) — 76,062 adds
+- Audric Estime (RB-NO) — 72,510 adds
+- Fernando Mendoza (QB-LV) — 68,096 adds
+- Las Vegas Raiders (DEF-LV) — 55,632 adds
+- Keenan Allen (WR-SF) [Questionable] — 54,284 adds
+- Devaughn Vele (WR-NO) — 51,884 adds
+- Chicago Bears (DEF-CHI) — 48,220 adds
+- RJ Harvey (RB-DEN) — 38,068 adds
+- Cade Otton (TE-TB) — 33,894 adds
+- Michael Mayer (TE-LV) — 33,489 adds
+- Kirk Cousins (QB-MIN) — 32,640 adds
+- Kedon Slovis (QB-ARI) — 31,872 adds
+- Jacksonville Jaguars (DEF-JAX) — 31,554 adds
+- Seattle Seahawks (DEF-SEA) — 30,260 adds
+- Justice Hill (RB-BAL) — 30,231 adds
+- Bryce Young (QB-CAR) — 28,712 adds
 
 ## League transactions this week
