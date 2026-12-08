@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-08 22:03 UTC · NFL week 14 (regular)
+Pulled: 2026-12-08 23:02 UTC · NFL week 14 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,30 +51,30 @@ Pulled: 2026-12-08 22:03 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Pat Bryant (WR-DEN) — 1,367,160 adds
-- Sione Vaki (RB-DET) — 1,280,573 adds
-- Cleveland Browns (DEF-CLE) — 888,762 adds
-- Shedeur Sanders (QB-CLE) — 506,776 adds
-- Matt Gay (K-LV) — 370,385 adds
-- Emanuel Wilson (RB-SEA) — 311,769 adds
-- Darren Waller (TE-CAR) — 298,782 adds
-- Audric Estime (RB-NO) — 291,981 adds
-- Fernando Mendoza (QB-LV) — 260,048 adds
-- Isiah Pacheco (RB-DET) [IR] — 204,240 adds
-- Las Vegas Raiders (DEF-LV) — 194,874 adds
-- AJ Barner (TE-SEA) — 168,042 adds
-- Chicago Bears (DEF-CHI) — 142,826 adds
-- Eli Raridon (TE-NE) — 130,753 adds
-- Devaughn Vele (WR-NO) — 111,216 adds
-- Seattle Seahawks (DEF-SEA) — 111,072 adds
-- Jacksonville Jaguars (DEF-JAX) — 102,294 adds
-- Justin Tucker (K-KC) — 101,148 adds
-- Cairo Santos (K-CHI) — 99,855 adds
-- Bryce Young (QB-CAR) — 96,988 adds
-- Michael Mayer (TE-LV) — 95,913 adds
-- Justice Hill (RB-BAL) — 86,157 adds
-- Keenan Allen (WR-SF) [Questionable] — 84,224 adds
-- Brenton Strange (TE-JAX) [Out] — 84,024 adds
-- Caleb Douglas (WR-MIA) — 77,528 adds
+- Pat Bryant (WR-DEN) — 1,412,368 adds
+- Sione Vaki (RB-DET) — 1,346,919 adds
+- Cleveland Browns (DEF-CLE) — 932,603 adds
+- Shedeur Sanders (QB-CLE) — 523,008 adds
+- Matt Gay (K-LV) — 386,330 adds
+- Emanuel Wilson (RB-SEA) — 322,983 adds
+- Darren Waller (TE-CAR) — 315,117 adds
+- Audric Estime (RB-NO) — 311,628 adds
+- Fernando Mendoza (QB-LV) — 272,960 adds
+- Isiah Pacheco (RB-DET) [IR] — 213,088 adds
+- Las Vegas Raiders (DEF-LV) — 203,694 adds
+- AJ Barner (TE-SEA) — 172,998 adds
+- Chicago Bears (DEF-CHI) — 148,171 adds
+- Eli Raridon (TE-NE) — 135,961 adds
+- Seattle Seahawks (DEF-SEA) — 116,272 adds
+- Devaughn Vele (WR-NO) — 115,101 adds
+- Jacksonville Jaguars (DEF-JAX) — 108,318 adds
+- Justin Tucker (K-KC) — 105,006 adds
+- Cairo Santos (K-CHI) — 104,874 adds
+- Bryce Young (QB-CAR) — 100,776 adds
+- Michael Mayer (TE-LV) — 99,801 adds
+- Brenton Strange (TE-JAX) [Out] — 88,785 adds
+- Justice Hill (RB-BAL) — 88,623 adds
+- Keenan Allen (WR-SF) [Questionable] — 86,712 adds
+- Caleb Douglas (WR-MIA) — 80,848 adds
 
 ## League transactions this week

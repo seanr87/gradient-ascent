@@ -7444,8 +7444,8 @@
   "pos": "TE",
   "team": null,
   "status": "Inactive",
-  "injury_status": "Questionable",
-  "injury_note": "Hamstring"
+  "injury_status": null,
+  "injury_note": null
  },
  "7446": {
   "name": "Tucker McCann",
@@ -7484,8 +7484,8 @@
   "pos": "WR",
   "team": null,
   "status": "Inactive",
-  "injury_status": "Questionable",
-  "injury_note": "Leg"
+  "injury_status": null,
+  "injury_note": null
  },
  "12963": {
   "name": "Kayron Lynch-Adams",
@@ -25300,8 +25300,8 @@
   "pos": "WR",
   "team": null,
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "injury_status": null,
+  "injury_note": null
  },
  "323": {
   "name": "Jamaal Charles",
@@ -27546,7 +27546,7 @@
  "13208": {
   "name": "Kyrese Rowan",
   "pos": "WR",
-  "team": null,
+  "team": "NO",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -30402,7 +30402,7 @@
  "13630": {
   "name": "Evan Svoboda",
   "pos": "TE",
-  "team": null,
+  "team": "NO",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -30676,8 +30676,8 @@
   "pos": "WR",
   "team": null,
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "injury_status": null,
+  "injury_note": null
  },
  "4996": {
   "name": "Kyle Lauletta",
