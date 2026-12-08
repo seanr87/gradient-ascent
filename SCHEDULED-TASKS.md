@@ -21,7 +21,7 @@
 | 6 | `climb-thu-tnf-check` | `trig_01Y1HL1MH8UCR7zoxegPRh2y` | Thu 5:00 PM | `docs/_decisions/2026-wkNN-thu-tnf.md` |
 | 7 | `climb-sun-final-lineup` | `trig_01PGq4ypJNjDGe89MUT8zk9h` | Sun 9:00 AM | `docs/_decisions/2026-wkNN-sun-lineup.md` |
 | 7b | `climb-sun-lineup-check` | carried by `trig_01XcGx7hFbKeZ1ygN7iD5kC2` (the Sun 11:11 AM note slot) | Sun 11:11 AM | **No file.** Since 2026-12-08: compares the nine in the Sunday lineup file to the starters in the fresh digest, notifies only if they differ, finding in the note's commit message (`lineup check: NINE IN | N NOT IN, notified | NO FILE, notified`). Replaces the retired `climb-sun-inactives-check` (never created, 2026-10-20) |
-| 8 | `climb-mon-league-chat` | `trig_011asoLjgydikQJHmhrrdN9V` | Mon 8:00 PM | `docs/_decisions/2026-wkNN-mon-chat.md`. Low stakes; proves the whole pipeline weekly |
+| 8 | `climb-mon-league-chat` | carried by `trig_01JysbKd4yNFPadzQyYs5cus` (the Mon 8:12 AM note slot) since 2026-12-08; `trig_011asoLjgydikQJHmhrrdN9V` still fires **Mon 8:00 PM** and re-reports the morning's file (writes it only if the morning did not) | **Mon 8:12 AM** | `docs/_decisions/2026-wkNN-mon-chat.md`. Low stakes; proves the whole pipeline weekly. Do by stays Monday kickoff, now twelve hours out instead of one minute |
 | 9 | `climb-note` ×10 | see table below | scattered | `docs/_notes/YYYY-MM-DD-HHMM.md`. One line for the site's Notes page; also the data refresh |
 
 Crons are stored with `CRON_TZ=America/New_York`, so they hold their ET times across the November DST change. The scheduler adds a few minutes of jitter.
@@ -53,7 +53,7 @@ Ten a week at deliberately irregular hours, replacing the single daily noon run.
 
 | Routine ID | When (ET) |
 |---|---|
-| `trig_01JysbKd4yNFPadzQyYs5cus` | Mon 8:12 AM |
+| `trig_01JysbKd4yNFPadzQyYs5cus` | Mon 8:12 AM (also runs `climb-mon-league-chat.md`, since 2026-12-08) |
 | `trig_01Rbh16rV7GGtnXbNj3DAW6Z` | Tue 11:07 AM |
 | `trig_01K14YAWpCadEv4Xb33zovSQ` | Tue 2:33 PM |
 | `trig_01J6B316LXhQzTYTY9iuNRUe` | Wed 9:23 AM |
@@ -91,6 +91,7 @@ From a Claude Code session: `/schedule list` shows the routines; the `RemoteTrig
 Six Claude Code desktop scheduled tasks (`climb-*`, in the Claude desktop app on Sean's machine) ran this cadence from 2026-09-08 to 2026-09-14. They are **disabled, not deleted**, so they can be re-enabled as a fallback. Do not run both systems at once; decisions would be committed twice.
 
 ## Change log
+- 2026-12-08 — Process review (Wk 13), change 2 of 2: `climb-mon-league-chat` is carried out by the existing Monday 8:12 AM note routine (`trig_01JysbKd4yNFPadzQyYs5cus`, cron unchanged) via a hook in `tasks/climb-note.md`; the 8:00 PM routine (`trig_011asoLjgydikQJHmhrrdN9V`, unchanged) re-reports the morning's file under the existing guard. Row 8, task header, README. Reason: five Mondays of 0-2 minute margins to the 8:15 PM kickoff (Wk 13: file 8:13:56 PM), one confirmed late post (Wk 11), and the 7:00 PM cron move reverted today because no session has held `update_trigger`. No routine tools in this session, so the note slot is the vehicle. Kill condition in `data/ledger.md` `## Process changes`.
 - 2026-12-08 — Process review (Wk 13), change 1 of 2: `climb-sun-lineup-check.md` added and carried by the existing Sunday 11:11 AM note routine (`trig_01XcGx7hFbKeZ1ygN7iD5kC2`, cron unchanged) via a hook in `tasks/climb-note.md`; row 7b. Reason: Wk 13's Sunday file called for Jeudy at WR2 and Roush at TE and neither reached Sleeper (the Wk 12 nine started untouched, first Sunday miss since Wk 7), and the lineup, unlike pending claims, is readable on the public API before lock, so the check verifies and is silent on success. No routine tools in this session, so no new routine; the note slot is the vehicle. Kill condition in `data/ledger.md` `## Process changes`.
 - 2026-12-08 — Process review (Wk 13), revert: the 2026-11-24 move of `climb-mon-league-chat` to 7:00 PM ET (73f1bc0) is undone in `tasks/climb-mon-league-chat.md`, this registry and `README.md`. Kill condition met: the routine (`trig_011asoLjgydikQJHmhrrdN9V`) still fired at 8:00 PM on Dec 7, the third Monday, because no review session has held `update_trigger`; the header said 7:00 while the run came at 8:09. The header returns to 8:00 PM, which is what actually fires. Logged in `data/ledger.md` `## Process changes`.
 - 2026-12-01 — Process review (Wk 12), change 2 of 2: `climb-thu-trade-scan` (`trig_01NYdAjMEw3yt65PboXZ69eJ`, cron unchanged, task file name unchanged so the routine prompt still resolves) repurposed from the trade scan to an **early-lock check** writing `docs/_decisions/2026-wkNN-thu-locks.md`. Reason: the trade deadline passed after Wk 11, so the slot had nothing left to say; Wk 12's 1:00 and 4:30 PM Thursday kickoffs sat behind the 5:00 PM call and needed an unscheduled second file (6dc1714); Wk 16 puts Buffalo (Bass) and the Rams (Mumpfield) on Friday Dec 25 and adds Saturday games, which no routine covered. Trade rules preserved in git history (62df36d). No routine change. Kill condition in `data/ledger.md` `## Process changes`.

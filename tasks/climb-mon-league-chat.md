@@ -1,6 +1,8 @@
-# Task: League chat (Mon 8:00 PM ET)
+# Task: League chat (Mon 8:12 AM ET, carried by the Monday note slot; the 8:00 PM routine re-reports)
 
-Read `tasks/COMMON.md` first and follow it. This task writes one **league chat message** for Sean to paste into The Climb's Sleeper chat. It is deliberately low stakes: it exists to exercise the whole pipeline every week (pull data, read it, decide, commit, publish, notify) on something that cannot cost a game. Treat it with exactly the same rigor as a lineup call anyway.
+Read `tasks/COMMON.md` first and follow it. **Since 2026-12-08 this task is carried out by the Monday 8:12 AM note routine** (`trig_01JysbKd4yNFPadzQyYs5cus`, task `climb-note.md`) after it writes its note, in the same run. Reason: the 8:00 PM routine (`trig_011asoLjgydikQJHmhrrdN9V`) produced files 0-2 minutes before the 8:15 PM Monday kickoff for five weeks running and a confirmed late post in Week 11; the 2026-11-24 move of its cron to 7:00 PM never happened because no review session has held `update_trigger`, and was reverted today. Every Sunday game is final by Monday morning and the Monday game has not started, so nothing quotable is lost, and Sean gets twelve hours instead of one minute. The 8:00 PM routine keeps firing: it finds the morning's file under "When to skip" below and re-reports it, which is the double-fire guard doing its job. If the morning run did not write the file, the 8:00 PM run writes it as before.
+
+This task writes one **league chat message** for Sean to paste into The Climb's Sleeper chat. It is deliberately low stakes: it exists to exercise the whole pipeline every week (pull data, read it, decide, commit, publish, notify) on something that cannot cost a game. Treat it with exactly the same rigor as a lineup call anyway.
 
 ## Data
 COMMON.md already refreshed and committed the digest at the start of this run; that commit stands even if you end up skipping. Use whichever week in `data/digest.md` is most recently completed or in progress. Check `docs/_decisions/` for prior `chat` entries so you never repeat a line or a target.
@@ -15,7 +17,7 @@ Trash talk is allowed; cruelty is not. Nothing about injuries to real people, no
 
 ## File
 `docs/_decisions/2026-wkNN-mon-chat.md`, kind `chat`, title `Week NN league chat`, in the structure COMMON.md fixes:
-- `**Do by:**` tonight, before Monday kickoff · `**Digest:**` pulled timestamp
+- `**Do by:**` tonight, before Monday kickoff (the deadline is unchanged; the file now arrives in the morning) · `**Digest:**` pulled timestamp
 - `## For the clipboard`: the message text only, nothing else
 - `## Why`: one line stating the fact the message rests on, with the numbers, and one line on why this target and not the obvious alternative
 - `## Detail` (optional, 250 words max): the scoreboard or lineup evidence if a reader would want to check it
