@@ -25,6 +25,7 @@ Every Tuesday at 6:00 AM the process review closes the loop. It audits the week 
 | Thu 8:00 AM | Early locks | slot lines for any player whose game kicks off Thursday afternoon, Friday or Saturday (the trade scan is suspended while trades are closed) |
 | Thu 5:00 PM | Thursday call | `START` / `BENCH` for any Thursday player |
 | Sun 9:00 AM | Final lineup | nine slots, bench, and contingencies |
+| Sun 11:11 AM | Lineup check | silent if the nine in the lineup file are in Sleeper; one notification with the missing slot lines if not (runs inside the Sunday note slot) |
 | Mon 8:00 PM | League chat | one paste-ready message for league chat |
 | Daily 12:00 PM | Note | one line for the site's `/notes/` page |
 
