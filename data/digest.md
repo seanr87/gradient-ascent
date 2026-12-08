@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-08 01:09 UTC · NFL week 13 (regular)
+Pulled: 2026-12-08 08:09 UTC · NFL week 14 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -18,78 +18,63 @@ Pulled: 2026-12-08 01:09 UTC · NFL week 13 (regular)
 - Tampa Bay Buccaneers (DEF-TB) (STARTER)
 
 ## My matchup this week
-- Opponent: The Wizard’s Apprentice
+- Opponent: What can Brown do for u?
 
 ## Standings (W-L, points for)
-1. Umojan Protectorate — 10-2, 1563.83 PF, waiver #11
-2. Sea Squirts — 8-4, 1648.27 PF, waiver #9
-3. Princess Donut's Court — 8-4, 1427.96 PF, waiver #6
-4. Playful Secrets — 7-5, 1509.01 PF, waiver #5
-5. Two Dumb Jaylens  — 7-5, 1382.99 PF, waiver #8
-6. Gradient Ascent — 6-6, 1447.76 PF, waiver #10
-7. The Wizard’s Apprentice — 5-7, 1566.55 PF, waiver #7
-8. The Butker Jihad — 5-7, 1423.69 PF, waiver #4
-9. Lost in the Land of Love — 5-7, 1386.53 PF, waiver #12
-10. CorneliusJones — 5-7, 1336.70 PF, waiver #3
-11. TheTroubles — 4-8, 1271.02 PF, waiver #2
-12. What can Brown do for u? — 2-10, 1282.63 PF, waiver #1
+1. Umojan Protectorate — 10-3, 1672.09 PF, waiver #12
+2. Princess Donut's Court — 9-4, 1558.42 PF, waiver #11
+3. Sea Squirts — 8-5, 1743.06 PF, waiver #10
+4. Two Dumb Jaylens  — 8-5, 1511.61 PF, waiver #9
+5. Playful Secrets — 7-6, 1613.03 PF, waiver #8
+6. The Wizard’s Apprentice — 6-7, 1658.93 PF, waiver #7
+7. Gradient Ascent — 6-7, 1539.26 PF, waiver #6
+8. Lost in the Land of Love — 6-7, 1517.63 PF, waiver #5
+9. CorneliusJones — 6-7, 1446.32 PF, waiver #4
+10. The Butker Jihad — 5-8, 1537.90 PF, waiver #3
+11. TheTroubles — 4-9, 1369.15 PF, waiver #2
+12. What can Brown do for u? — 3-10, 1381.56 PF, waiver #1
 
-## This week's matchups (week 13)
-- Princess Donut's Court 130.46 — Umojan Protectorate 103.06
-- Two Dumb Jaylens  112.01 — The Butker Jihad 109.91
-- CorneliusJones 109.62 — Playful Secrets 85.42
-- Lost in the Land of Love 103.10 — Sea Squirts 94.79
+## This week's matchups (week 14)
+- The Butker Jihad 0.00 — Princess Donut's Court 0.00
+- Playful Secrets 0.00 — Umojan Protectorate 0.00
+- Lost in the Land of Love 0.00 — Two Dumb Jaylens  0.00
+- TheTroubles 0.00 — CorneliusJones 0.00
+- Sea Squirts 0.00 — The Wizard’s Apprentice 0.00
+- What can Brown do for u? 0.00 — Gradient Ascent 0.00
+
+## Last week's results (week 13)
+- Princess Donut's Court 130.46 — Umojan Protectorate 108.26
+- Two Dumb Jaylens  128.61 — The Butker Jihad 114.21
+- CorneliusJones 109.62 — Playful Secrets 104.02
+- Lost in the Land of Love 131.10 — Sea Squirts 94.79
 - What can Brown do for u? 98.93 — TheTroubles 98.13
-- The Wizard’s Apprentice 82.10 — Gradient Ascent 71.60
-
-## Last week's results (week 12)
-- Princess Donut's Court 119.35 — Two Dumb Jaylens  73.47
-- Umojan Protectorate 149.52 — CorneliusJones 145.82
-- Sea Squirts 142.64 — The Butker Jihad 107.02
-- Playful Secrets 144.32 — What can Brown do for u? 85.59
-- Lost in the Land of Love 121.57 — Gradient Ascent 118.05
-- The Wizard’s Apprentice 139.94 — TheTroubles 101.59
+- The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Pat Bryant (WR-DEN) — 330,424 adds
-- Sione Vaki (RB-DET) — 274,295 adds
-- Emanuel Wilson (RB-SEA) — 180,828 adds
-- Shedeur Sanders (QB-CLE) — 143,224 adds
-- Cleveland Browns (DEF-CLE) — 67,144 adds
-- Eli Raridon (TE-NE) — 57,477 adds
-- Cooper Kupp (WR-SEA) — 50,640 adds
-- Isiah Pacheco (RB-DET) [IR] — 44,744 adds
-- Keenan Allen (WR-SF) [Questionable] — 40,488 adds
-- Darren Waller (TE-CAR) — 40,419 adds
-- Devaughn Vele (WR-NO) — 33,628 adds
-- AJ Barner (TE-SEA) — 29,988 adds
-- Kedon Slovis (QB-ARI) — 28,742 adds
-- Devin Singletary (RB-NYG) — 28,440 adds
-- RJ Harvey (RB-DEN) — 26,856 adds
-- Audric Estime (RB-NO) — 22,140 adds
-- Jason Myers (K-SEA) — 21,900 adds
-- Fernando Mendoza (QB-LV) — 21,784 adds
-- Chicago Bears (DEF-CHI) — 20,481 adds
-- Marcus Mariota (QB-WAS) — 20,252 adds
-- Kirk Cousins (QB-MIN) — 19,392 adds
-- Cade Otton (TE-TB) — 18,840 adds
-- Marvin Harrison Jr. (WR-HOU) — 18,064 adds
-- Las Vegas Raiders (DEF-LV) — 17,232 adds
-- Jerry Jeudy (WR-CLE) — 16,830 adds
+- Pat Bryant (WR-DEN) — 548,792 adds
+- Sione Vaki (RB-DET) — 454,790 adds
+- Shedeur Sanders (QB-CLE) — 209,760 adds
+- Emanuel Wilson (RB-SEA) — 187,326 adds
+- Cleveland Browns (DEF-CLE) — 154,308 adds
+- AJ Barner (TE-SEA) — 80,424 adds
+- Isiah Pacheco (RB-DET) [IR] — 73,264 adds
+- Eli Raridon (TE-NE) — 69,811 adds
+- Darren Waller (TE-CAR) — 65,853 adds
+- Matt Gay (K-LV) — 56,420 adds
+- Audric Estime (RB-NO) — 55,002 adds
+- Fernando Mendoza (QB-LV) — 51,960 adds
+- Keenan Allen (WR-SF) [Questionable] — 50,736 adds
+- Devaughn Vele (WR-NO) — 46,319 adds
+- Las Vegas Raiders (DEF-LV) — 43,026 adds
+- Chicago Bears (DEF-CHI) — 39,059 adds
+- RJ Harvey (RB-DEN) — 34,448 adds
+- Kedon Slovis (QB-ARI) — 31,130 adds
+- Cade Otton (TE-TB) — 28,932 adds
+- Kirk Cousins (QB-MIN) — 28,840 adds
+- Devin Singletary (RB-NYG) — 28,359 adds
+- Cooper Kupp (WR-SEA) — 28,008 adds
+- Michael Mayer (TE-LV) — 27,198 adds
+- Jacksonville Jaguars (DEF-JAX) — 25,002 adds
+- Justice Hill (RB-BAL) — 24,696 adds
 
 ## League transactions this week
-- free_agent (complete) Lost in the Land of Love: +[Hunter Henry (TE-NE)] -[Greg Dulcich (TE-MIA)]
-- free_agent (complete) What can Brown do for u?: +[Detroit Lions (DEF-DET)] -[Dallas Cowboys (DEF-DAL)]
-- free_agent (complete) What can Brown do for u?: +[Austin Ekeler (RB-WAS)] -[J.K. Dobbins (RB-JAX)]
-- free_agent (complete) What can Brown do for u?: +[Denzel Boston (WR-CLE)] -[Kenny Gainwell (RB-TB) [IR]]
-- free_agent (complete) Two Dumb Jaylens : +[AJ Barner (TE-SEA)] -[Dylan Sampson (RB-CLE)]
-- free_agent (complete) Sea Squirts: +[Devin Singletary (RB-NYG)] -[Jadarian Price (RB-SEA) [Out]]
-- free_agent (complete) The Wizard’s Apprentice: +[Keenan Allen (WR-SF) [Questionable]] -[Chig Okonkwo (TE-WAS)]
-- free_agent (complete) TheTroubles: +[Jacksonville Jaguars (DEF-JAX)] -[New York Giants (DEF-NYG)]
-- free_agent (complete) Princess Donut's Court: +[Dalton Kincaid (TE-BUF)] -[Zonovan Knight (RB-ARI) [Out]]
-- free_agent (complete) The Wizard’s Apprentice: +[Jason Myers (K-SEA)] -[Germie Bernard (WR-PIT)]
-- free_agent (complete) Umojan Protectorate: +[Brandon McManus (K-LAR)] -[Mac Jones (QB-SF)]
-- free_agent (complete) Playful Secrets: +[Joe Milton (QB-PHI)] -[Detroit Lions (DEF-DET)]
-- free_agent (complete) CorneliusJones: +[Drew Stevens (K-WAS)] -[J.J. McCarthy (QB-NYG)]
-- free_agent (complete) CorneliusJones: +[Will Shipley (RB-PHI)] -[Rachaad White (RB-WAS)]
-- free_agent (complete) The Butker Jihad: +[Kyle Pitts Sr. (TE-ATL)] -[Emari Demercado (RB-HOU)]
