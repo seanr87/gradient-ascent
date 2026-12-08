@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-07 13:13 UTC · NFL week 13 (regular)
+Pulled: 2026-12-08 01:09 UTC · NFL week 13 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,36 +51,36 @@ Pulled: 2026-12-07 13:13 UTC · NFL week 13 (regular)
 - The Wizard’s Apprentice 139.94 — TheTroubles 101.59
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 656,028 adds
-- Devin Singletary (RB-NYG) — 590,256 adds
-- Pat Bryant (WR-DEN) — 338,592 adds
-- Cooper Kupp (WR-SEA) — 336,102 adds
-- Sione Vaki (RB-DET) — 319,529 adds
-- AJ Barner (TE-SEA) — 212,364 adds
-- Shedeur Sanders (QB-CLE) — 180,104 adds
-- Keenan Allen (WR-SF) [Questionable] — 125,560 adds
-- Devaughn Vele (WR-NO) — 119,007 adds
-- Jerry Jeudy (WR-CLE) — 109,305 adds
-- Jason Myers (K-SEA) — 100,725 adds
-- Chase McLaughlin (K-TB) — 96,816 adds
-- Romeo Doubs (WR-NE) — 95,064 adds
-- Sean Tucker (RB-TB) — 94,455 adds
-- Detroit Lions (DEF-DET) — 89,685 adds
-- Trey Smack (K-GB) — 88,532 adds
-- Joe Milton (QB-PHI) — 86,992 adds
-- Eli Raridon (TE-NE) — 84,889 adds
-- Jordan Addison (WR-MIN) — 80,289 adds
-- Sam Roush (TE-CHI) — 79,002 adds
-- Treylon Burks (WR-WAS) — 78,883 adds
-- Simi Fehoko (WR-ARI) — 75,760 adds
-- Andrei Iosivas (WR-CIN) — 74,538 adds
-- Isiah Pacheco (RB-DET) [IR] — 71,584 adds
-- Washington Commanders (DEF-WAS) — 71,407 adds
+- Pat Bryant (WR-DEN) — 330,424 adds
+- Sione Vaki (RB-DET) — 274,295 adds
+- Emanuel Wilson (RB-SEA) — 180,828 adds
+- Shedeur Sanders (QB-CLE) — 143,224 adds
+- Cleveland Browns (DEF-CLE) — 67,144 adds
+- Eli Raridon (TE-NE) — 57,477 adds
+- Cooper Kupp (WR-SEA) — 50,640 adds
+- Isiah Pacheco (RB-DET) [IR] — 44,744 adds
+- Keenan Allen (WR-SF) [Questionable] — 40,488 adds
+- Darren Waller (TE-CAR) — 40,419 adds
+- Devaughn Vele (WR-NO) — 33,628 adds
+- AJ Barner (TE-SEA) — 29,988 adds
+- Kedon Slovis (QB-ARI) — 28,742 adds
+- Devin Singletary (RB-NYG) — 28,440 adds
+- RJ Harvey (RB-DEN) — 26,856 adds
+- Audric Estime (RB-NO) — 22,140 adds
+- Jason Myers (K-SEA) — 21,900 adds
+- Fernando Mendoza (QB-LV) — 21,784 adds
+- Chicago Bears (DEF-CHI) — 20,481 adds
+- Marcus Mariota (QB-WAS) — 20,252 adds
+- Kirk Cousins (QB-MIN) — 19,392 adds
+- Cade Otton (TE-TB) — 18,840 adds
+- Marvin Harrison Jr. (WR-HOU) — 18,064 adds
+- Las Vegas Raiders (DEF-LV) — 17,232 adds
+- Jerry Jeudy (WR-CLE) — 16,830 adds
 
 ## League transactions this week
 - free_agent (complete) Lost in the Land of Love: +[Hunter Henry (TE-NE)] -[Greg Dulcich (TE-MIA)]
 - free_agent (complete) What can Brown do for u?: +[Detroit Lions (DEF-DET)] -[Dallas Cowboys (DEF-DAL)]
-- free_agent (complete) What can Brown do for u?: +[Austin Ekeler (RB-WAS)] -[J.K. Dobbins (RB-None)]
+- free_agent (complete) What can Brown do for u?: +[Austin Ekeler (RB-WAS)] -[J.K. Dobbins (RB-JAX)]
 - free_agent (complete) What can Brown do for u?: +[Denzel Boston (WR-CLE)] -[Kenny Gainwell (RB-TB) [IR]]
 - free_agent (complete) Two Dumb Jaylens : +[AJ Barner (TE-SEA)] -[Dylan Sampson (RB-CLE)]
 - free_agent (complete) Sea Squirts: +[Devin Singletary (RB-NYG)] -[Jadarian Price (RB-SEA) [Out]]
