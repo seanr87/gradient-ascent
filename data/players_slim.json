@@ -8082,7 +8082,7 @@
  "7599": {
   "name": "Jermar Jefferson",
   "pos": "RB",
-  "team": "ARI",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -15146,7 +15146,7 @@
  "3357": {
   "name": "Brandon Allen",
   "pos": "QB",
-  "team": null,
+  "team": "NE",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -16194,7 +16194,7 @@
  "12457": {
   "name": "Jaydon Blue",
   "pos": "RB",
-  "team": "PHI",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
