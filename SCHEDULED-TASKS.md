@@ -1,5 +1,5 @@
 # GRADIENT ASCENT — SCHEDULED TASK REGISTRY
-*Source of truth for every scheduled task. Last revised 2026-12-01.*
+*Source of truth for every scheduled task. Last revised 2026-12-08.*
 
 ## How it works
 - All tasks are **Claude Code cloud routines**, managed at https://claude.ai/code/routines. They run in Anthropic's cloud on a cron, each with its own fresh checkout of this repo. Nothing depends on Sean's machine being awake or the desktop app being open.
@@ -21,7 +21,7 @@
 | 6 | `climb-thu-tnf-check` | `trig_01Y1HL1MH8UCR7zoxegPRh2y` | Thu 5:00 PM | `docs/_decisions/2026-wkNN-thu-tnf.md` |
 | 7 | `climb-sun-final-lineup` | `trig_01PGq4ypJNjDGe89MUT8zk9h` | Sun 9:00 AM | `docs/_decisions/2026-wkNN-sun-lineup.md` |
 | 7b | `climb-sun-inactives-check` | **NOT CREATED, retired 2026-10-20** (kill date passed; task file is a pointer) | n/a | No routine. Sunday contingencies stay as `IF ... inactive` lines in the lineup file for Sean to check |
-| 8 | `climb-mon-league-chat` | `trig_011asoLjgydikQJHmhrrdN9V` | **Mon 7:00 PM** (task header moved 2026-11-24; routine cron **PENDING-TOOLS**, still fires 8:00 PM until set to `CRON_TZ=America/New_York 0 19 * * 1`) | `docs/_decisions/2026-wkNN-mon-chat.md`. Low stakes; proves the whole pipeline weekly. Do by stays Monday kickoff |
+| 8 | `climb-mon-league-chat` | `trig_011asoLjgydikQJHmhrrdN9V` | Mon 8:00 PM | `docs/_decisions/2026-wkNN-mon-chat.md`. Low stakes; proves the whole pipeline weekly |
 | 9 | `climb-note` ×10 | see table below | scattered | `docs/_notes/YYYY-MM-DD-HHMM.md`. One line for the site's Notes page; also the data refresh |
 
 Crons are stored with `CRON_TZ=America/New_York`, so they hold their ET times across the November DST change. The scheduler adds a few minutes of jitter.
@@ -91,6 +91,7 @@ From a Claude Code session: `/schedule list` shows the routines; the `RemoteTrig
 Six Claude Code desktop scheduled tasks (`climb-*`, in the Claude desktop app on Sean's machine) ran this cadence from 2026-09-08 to 2026-09-14. They are **disabled, not deleted**, so they can be re-enabled as a fallback. Do not run both systems at once; decisions would be committed twice.
 
 ## Change log
+- 2026-12-08 — Process review (Wk 13), revert: the 2026-11-24 move of `climb-mon-league-chat` to 7:00 PM ET (73f1bc0) is undone in `tasks/climb-mon-league-chat.md`, this registry and `README.md`. Kill condition met: the routine (`trig_011asoLjgydikQJHmhrrdN9V`) still fired at 8:00 PM on Dec 7, the third Monday, because no review session has held `update_trigger`; the header said 7:00 while the run came at 8:09. The header returns to 8:00 PM, which is what actually fires. Logged in `data/ledger.md` `## Process changes`.
 - 2026-12-01 — Process review (Wk 12), change 2 of 2: `climb-thu-trade-scan` (`trig_01NYdAjMEw3yt65PboXZ69eJ`, cron unchanged, task file name unchanged so the routine prompt still resolves) repurposed from the trade scan to an **early-lock check** writing `docs/_decisions/2026-wkNN-thu-locks.md`. Reason: the trade deadline passed after Wk 11, so the slot had nothing left to say; Wk 12's 1:00 and 4:30 PM Thursday kickoffs sat behind the 5:00 PM call and needed an unscheduled second file (6dc1714); Wk 16 puts Buffalo (Bass) and the Rams (Mumpfield) on Friday Dec 25 and adds Saturday games, which no routine covered. Trade rules preserved in git history (62df36d). No routine change. Kill condition in `data/ledger.md` `## Process changes`.
 - 2026-12-01 — Process review (Wk 12), change 1 of 2: `climb-tue-waiver-check` (`trig_01MvL5QMr7wPCL2RTfSqizRj`, cron unchanged) becomes a timed last call. Reason: pending claims are not exposed on Sleeper's public transactions endpoint (Wk 12: zero visible at 10:40 PM and 11:27 PM with all five confirmed filed by screenshot at 11:23 PM), so the verifying check alarmed on a false positive; the alarm nonetheless preceded the filing by 39 minutes, and Sean has filed after 10:30 PM in Wk 4, 9 and 12. Commit message finding is now `LAST CALL sent, N claims | NO CLAIMS, silent | NO FILE, notified`. No routine change. Kill condition in `data/ledger.md` `## Process changes`.
 - 2026-09-07 — Initial registry: five decision tasks as claude.ai routines with one-paragraph prompts fetching raw digest URLs; weekly column planned.

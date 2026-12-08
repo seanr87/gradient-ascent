@@ -25,7 +25,7 @@ Every Tuesday at 6:00 AM the process review closes the loop. It audits the week 
 | Thu 8:00 AM | Early locks | slot lines for any player whose game kicks off Thursday afternoon, Friday or Saturday (the trade scan is suspended while trades are closed) |
 | Thu 5:00 PM | Thursday call | `START` / `BENCH` for any Thursday player |
 | Sun 9:00 AM | Final lineup | nine slots, bench, and contingencies |
-| Mon 7:00 PM | League chat | one paste-ready message for league chat (routine cron pending; see `SCHEDULED-TASKS.md`) |
+| Mon 8:00 PM | League chat | one paste-ready message for league chat |
 | Daily 12:00 PM | Note | one line for the site's `/notes/` page |
 
 The routine IDs, environment, and run history are in `SCHEDULED-TASKS.md`.
