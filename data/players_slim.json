@@ -17507,8 +17507,8 @@
   "name": "Seydou Traore",
   "pos": "TE",
   "team": "MIA",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Calf"
  },
  "3889": {
@@ -20402,7 +20402,7 @@
  "14058": {
   "name": "Malick Meiga",
   "pos": "WR",
-  "team": null,
+  "team": "MIA",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -21732,8 +21732,8 @@
   "pos": "TE",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Undisclosed"
  },
  "8159": {
   "name": "Desmond Ridder",
@@ -23428,8 +23428,8 @@
   "pos": "RB",
   "team": null,
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Foot"
+  "injury_status": null,
+  "injury_note": null
  },
  "13227": {
   "name": "Mitch Van Vooren",
@@ -24602,10 +24602,10 @@
  "11582": {
   "name": "Carson Steele",
   "pos": "RB",
-  "team": null,
+  "team": "PHI",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "injury_status": null,
+  "injury_note": null
  },
  "11637": {
   "name": "Keon Coleman",
@@ -27922,7 +27922,7 @@
  "7559": {
   "name": "Ihmir Smith-Marsette",
   "pos": "WR",
-  "team": null,
+  "team": "BAL",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -31424,9 +31424,9 @@
   "injury_note": "Ankle"
  },
  "12826": {
-  "name": "Ulysses Bentley",
+  "name": "Ulysses Bentley IV",
   "pos": "RB",
-  "team": null,
+  "team": "CLE",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -32794,8 +32794,8 @@
  "13879": {
   "name": "Jameson Geers",
   "pos": "TE",
-  "team": null,
-  "status": "Inactive",
+  "team": "MIA",
+  "status": "Active",
   "injury_status": null,
   "injury_note": null
  },
