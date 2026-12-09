@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-09 11:58 UTC · NFL week 14 (regular)
+Pulled: 2026-12-09 14:23 UTC · NFL week 14 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
@@ -51,30 +51,31 @@ Pulled: 2026-12-09 11:58 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Sione Vaki (RB-DET) — 2,351,363 adds
-- Pat Bryant (WR-DEN) — 1,794,512 adds
-- Cleveland Browns (DEF-CLE) — 1,487,598 adds
-- Shedeur Sanders (QB-CLE) — 671,544 adds
-- Audric Estime (RB-NO) — 582,216 adds
-- Matt Gay (K-LV) — 542,275 adds
-- Darren Waller (TE-CAR) — 508,428 adds
-- Emanuel Wilson (RB-SEA) — 428,751 adds
-- Fernando Mendoza (QB-LV) — 413,208 adds
-- Isiah Pacheco (RB-DET) [IR] — 357,488 adds
-- Las Vegas Raiders (DEF-LV) — 329,070 adds
-- Eli Raridon (TE-NE) — 206,850 adds
-- Jacksonville Jaguars (DEF-JAX) — 189,270 adds
-- Chicago Bears (DEF-CHI) — 189,157 adds
-- Seattle Seahawks (DEF-SEA) — 181,628 adds
-- Xavier Restrepo (WR-TEN) — 176,182 adds
-- Cairo Santos (K-CHI) — 173,621 adds
-- AJ Barner (TE-SEA) — 162,978 adds
-- Devaughn Vele (WR-NO) — 156,443 adds
-- Brenton Strange (TE-JAX) [Questionable] — 151,398 adds
-- Justin Tucker (K-KC) — 138,732 adds
-- Michael Mayer (TE-LV) — 136,926 adds
-- Bryce Young (QB-CAR) — 136,008 adds
-- Caleb Douglas (WR-MIA) — 127,040 adds
-- Konata Mumpfield (WR-LAR) — 123,597 adds
+- Sione Vaki (RB-DET) — 2,385,565 adds
+- Pat Bryant (WR-DEN) — 1,726,696 adds
+- Cleveland Browns (DEF-CLE) — 1,521,289 adds
+- Shedeur Sanders (QB-CLE) — 679,224 adds
+- Audric Estime (RB-NO) — 597,153 adds
+- Matt Gay (K-LV) — 571,980 adds
+- Darren Waller (TE-CAR) — 550,899 adds
+- Emanuel Wilson (RB-SEA) — 440,577 adds
+- Fernando Mendoza (QB-LV) — 434,448 adds
+- Isiah Pacheco (RB-DET) [IR] — 384,248 adds
+- Las Vegas Raiders (DEF-LV) — 374,346 adds
+- Jacksonville Jaguars (DEF-JAX) — 220,752 adds
+- Eli Raridon (TE-NE) — 219,779 adds
+- Seattle Seahawks (DEF-SEA) — 192,768 adds
+- Cairo Santos (K-CHI) — 191,079 adds
+- Xavier Restrepo (WR-TEN) — 187,996 adds
+- Chicago Bears (DEF-CHI) — 181,135 adds
+- Brenton Strange (TE-JAX) [Questionable] — 167,454 adds
+- Devaughn Vele (WR-NO) — 163,926 adds
+- AJ Barner (TE-SEA) — 160,470 adds
+- Justin Tucker (K-KC) — 148,734 adds
+- Bryce Young (QB-CAR) — 138,568 adds
+- Michael Mayer (TE-LV) — 138,276 adds
+- Konata Mumpfield (WR-LAR) — 134,505 adds
+- Caleb Douglas (WR-MIA) — 132,392 adds
 
 ## League transactions this week
+- free_agent (complete) The Wizard’s Apprentice: +[Matt Gay (K-LV)] -[Jason Myers (K-SEA)]
