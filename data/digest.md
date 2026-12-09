@@ -1,21 +1,21 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-09 14:23 UTC · NFL week 14 (regular)
+Pulled: 2026-12-09 17:03 UTC · NFL week 14 (regular)
 
 ## My roster
 - Chris Rodriguez Jr. (RB-JAX)
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
 - Braelon Allen (RB-NYJ)
 - Bucky Irving (RB-TB) (STARTER)
-- Pat Bryant (WR-DEN)
+- Pat Bryant (WR-DEN) (STARTER)
 - Ollie Gordon II (RB-MIA) [Questionable] (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Caleb Douglas (WR-MIA) (STARTER)
 - Marcus Mariota (QB-WAS)
 - Darren Waller (TE-CAR) (STARTER)
 - Jerry Jeudy (WR-CLE)
-- CeeDee Lamb (WR-DAL) [Questionable] (STARTER)
+- CeeDee Lamb (WR-DAL) [Questionable]
 - Tyler Bass (K-BUF) (STARTER)
-- Carolina Panthers (DEF-CAR)
+- Carolina Panthers (DEF-CAR) (STARTER)
 
 ## My matchup this week
 - Opponent: What can Brown do for u?
@@ -51,31 +51,31 @@ Pulled: 2026-12-09 14:23 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Sione Vaki (RB-DET) — 2,385,565 adds
-- Pat Bryant (WR-DEN) — 1,726,696 adds
-- Cleveland Browns (DEF-CLE) — 1,521,289 adds
-- Shedeur Sanders (QB-CLE) — 679,224 adds
-- Audric Estime (RB-NO) — 597,153 adds
-- Matt Gay (K-LV) — 571,980 adds
-- Darren Waller (TE-CAR) — 550,899 adds
-- Emanuel Wilson (RB-SEA) — 440,577 adds
-- Fernando Mendoza (QB-LV) — 434,448 adds
-- Isiah Pacheco (RB-DET) [IR] — 384,248 adds
-- Las Vegas Raiders (DEF-LV) — 374,346 adds
-- Jacksonville Jaguars (DEF-JAX) — 220,752 adds
-- Eli Raridon (TE-NE) — 219,779 adds
-- Seattle Seahawks (DEF-SEA) — 192,768 adds
-- Cairo Santos (K-CHI) — 191,079 adds
-- Xavier Restrepo (WR-TEN) — 187,996 adds
-- Chicago Bears (DEF-CHI) — 181,135 adds
-- Brenton Strange (TE-JAX) [Questionable] — 167,454 adds
-- Devaughn Vele (WR-NO) — 163,926 adds
-- AJ Barner (TE-SEA) — 160,470 adds
-- Justin Tucker (K-KC) — 148,734 adds
-- Bryce Young (QB-CAR) — 138,568 adds
-- Michael Mayer (TE-LV) — 138,276 adds
-- Konata Mumpfield (WR-LAR) — 134,505 adds
-- Caleb Douglas (WR-MIA) — 132,392 adds
+- Sione Vaki (RB-DET) — 2,282,931 adds
+- Pat Bryant (WR-DEN) — 1,540,592 adds
+- Cleveland Browns (DEF-CLE) — 1,435,882 adds
+- Shedeur Sanders (QB-CLE) — 642,104 adds
+- Audric Estime (RB-NO) — 587,010 adds
+- Matt Gay (K-LV) — 558,235 adds
+- Darren Waller (TE-CAR) — 552,861 adds
+- Emanuel Wilson (RB-SEA) — 437,670 adds
+- Fernando Mendoza (QB-LV) — 433,072 adds
+- Las Vegas Raiders (DEF-LV) — 394,914 adds
+- Isiah Pacheco (RB-DET) [IR] — 383,320 adds
+- Jacksonville Jaguars (DEF-JAX) — 237,360 adds
+- Eli Raridon (TE-NE) — 223,398 adds
+- Cairo Santos (K-CHI) — 196,686 adds
+- Xavier Restrepo (WR-TEN) — 193,818 adds
+- Seattle Seahawks (DEF-SEA) — 187,340 adds
+- Brenton Strange (TE-JAX) [Questionable] — 173,682 adds
+- Devaughn Vele (WR-NO) — 161,595 adds
+- Chicago Bears (DEF-CHI) — 157,860 adds
+- Justin Tucker (K-KC) — 148,488 adds
+- Jordan Addison (WR-MIN) — 147,294 adds
+- AJ Barner (TE-SEA) — 146,004 adds
+- Konata Mumpfield (WR-LAR) — 140,697 adds
+- Omar Cooper Jr. (WR-NYJ) [Questionable] — 130,936 adds
+- Michael Mayer (TE-LV) — 130,239 adds
 
 ## League transactions this week
 - free_agent (complete) The Wizard’s Apprentice: +[Matt Gay (K-LV)] -[Jason Myers (K-SEA)]

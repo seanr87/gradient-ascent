@@ -15379,8 +15379,8 @@
   "name": "Michael Penix Jr.",
   "pos": "QB",
   "team": "ATL",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Shoulder"
  },
  "1454": {
@@ -22036,8 +22036,8 @@
   "pos": "RB",
   "team": "HOU",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "IR",
+  "injury_note": "Foot"
  },
  "2559": {
   "name": "E.J. Bibbs",

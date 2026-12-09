@@ -35,13 +35,13 @@
   acquired_via: "waiver claim"
   acquired_week: 11
 - slot: "WR"
-  player: "CeeDee Lamb"
+  player: "Pat Bryant"
   pos: "WR"
-  team: "DAL"
-  status: "Questionable"
-  acquired: "Draft"
-  acquired_via: "R2, pick 18"
-  acquired_week: 0
+  team: "DEN"
+  status: ""
+  acquired: "Wk 13"
+  acquired_via: "waiver claim"
+  acquired_week: 13
 - slot: "FLEX"
   player: "Caleb Douglas"
   pos: "WR"
@@ -67,13 +67,13 @@
   acquired_via: "waiver claim"
   acquired_week: 7
 - slot: "DEF"
-  player: "—"
-  pos: ""
-  team: ""
+  player: "Carolina"
+  pos: "DEF"
+  team: "CAR"
   status: ""
-  acquired: ""
-  acquired_via: ""
-  acquired_week: -1
+  acquired: "Wk 13"
+  acquired_via: "waiver claim"
+  acquired_week: 13
 - slot: "BN1"
   player: "Marcus Mariota"
   pos: "QB"
@@ -99,6 +99,14 @@
   acquired_via: "waiver claim"
   acquired_week: 9
 - slot: "BN4"
+  player: "CeeDee Lamb"
+  pos: "WR"
+  team: "DAL"
+  status: "Questionable"
+  acquired: "Draft"
+  acquired_via: "R2, pick 18"
+  acquired_week: 0
+- slot: "BN5"
   player: "Jerry Jeudy"
   pos: "WR"
   team: "CLE"
@@ -106,19 +114,3 @@
   acquired: "Wk 12"
   acquired_via: "waiver claim"
   acquired_week: 12
-- slot: "BN5"
-  player: "Pat Bryant"
-  pos: "WR"
-  team: "DEN"
-  status: ""
-  acquired: "Wk 13"
-  acquired_via: "waiver claim"
-  acquired_week: 13
-- slot: "BN6"
-  player: "Carolina"
-  pos: "DEF"
-  team: "CAR"
-  status: ""
-  acquired: "Wk 13"
-  acquired_via: "waiver claim"
-  acquired_week: 13
