@@ -6,7 +6,7 @@
   player: "Jayden Daniels"
   pos: "QB"
   team: "WAS"
-  status: "Out"
+  status: "Questionable"
   acquired: "Draft"
   acquired_via: "R5, pick 55"
   acquired_week: 0
@@ -67,14 +67,22 @@
   acquired_via: "waiver claim"
   acquired_week: 7
 - slot: "DEF"
-  player: "Tampa Bay"
-  pos: "DEF"
-  team: "TB"
+  player: "—"
+  pos: ""
+  team: ""
   status: ""
-  acquired: "Wk 7"
-  acquired_via: "waiver claim"
-  acquired_week: 7
+  acquired: ""
+  acquired_via: ""
+  acquired_week: -1
 - slot: "BN1"
+  player: "Marcus Mariota"
+  pos: "QB"
+  team: "WAS"
+  status: ""
+  acquired: "Wk 13"
+  acquired_via: "waiver claim"
+  acquired_week: 13
+- slot: "BN2"
   player: "Braelon Allen"
   pos: "RB"
   team: "NYJ"
@@ -82,7 +90,7 @@
   acquired: "Wk 3"
   acquired_via: "waiver claim"
   acquired_week: 3
-- slot: "BN2"
+- slot: "BN3"
   player: "Chris Rodriguez Jr."
   pos: "RB"
   team: "JAX"
@@ -90,7 +98,7 @@
   acquired: "Wk 9"
   acquired_via: "waiver claim"
   acquired_week: 9
-- slot: "BN3"
+- slot: "BN4"
   player: "Jerry Jeudy"
   pos: "WR"
   team: "CLE"
@@ -98,19 +106,19 @@
   acquired: "Wk 12"
   acquired_via: "waiver claim"
   acquired_week: 12
-- slot: "BN4"
-  player: "Makai Lemon"
-  pos: "WR"
-  team: "PHI"
-  status: ""
-  acquired: "Wk 11"
-  acquired_via: "free agent"
-  acquired_week: 11
 - slot: "BN5"
-  player: "Sam Roush"
-  pos: "TE"
-  team: "CHI"
+  player: "Pat Bryant"
+  pos: "WR"
+  team: "DEN"
   status: ""
-  acquired: "Wk 12"
+  acquired: "Wk 13"
   acquired_via: "waiver claim"
-  acquired_week: 12
+  acquired_week: 13
+- slot: "BN6"
+  player: "Carolina"
+  pos: "DEF"
+  team: "CAR"
+  status: ""
+  acquired: "Wk 13"
+  acquired_via: "waiver claim"
+  acquired_week: 13

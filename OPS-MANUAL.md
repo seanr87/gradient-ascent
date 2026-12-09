@@ -41,12 +41,13 @@
 | FLEX | Caleb Douglas | Wk 12 (free agent) |
 | TE | Darren Waller | Wk 11 (free agent) |
 | K | Tyler Bass | Wk 7 (waiver claim) |
-| DEF | Tampa Bay | Wk 7 (waiver claim) |
+| DEF | — | — |
+| BN | Marcus Mariota | Wk 13 (waiver claim) |
 | BN | Braelon Allen | Wk 3 (waiver claim) |
 | BN | Chris Rodriguez Jr. | Wk 9 (waiver claim) |
 | BN | Jerry Jeudy | Wk 12 (waiver claim) |
-| BN | Makai Lemon | Wk 11 (free agent) |
-| BN | Sam Roush | Wk 12 (waiver claim) |
+| BN | Pat Bryant | Wk 13 (waiver claim) |
+| BN | Carolina | Wk 13 (waiver claim) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*
