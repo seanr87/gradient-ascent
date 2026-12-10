@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-10 13:01 UTC · NFL week 14 (regular)
+Pulled: 2026-12-10 18:36 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-10 13:01 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Sione Vaki (RB-DET) — 721,525 adds
-- Cleveland Browns (DEF-CLE) — 581,203 adds
-- Pat Bryant (WR-DEN) — 376,672 adds
-- Matt Gay (K-LV) — 370,675 adds
-- Shedeur Sanders (QB-CLE) — 308,328 adds
-- Las Vegas Raiders (DEF-LV) — 296,604 adds
-- Darren Waller (TE-CAR) [Questionable] — 294,102 adds
-- Fernando Mendoza (QB-LV) — 289,656 adds
-- Audric Estime (RB-NO) — 267,627 adds
-- Isiah Pacheco (RB-DET) [IR] — 266,200 adds
-- Emanuel Wilson (RB-SEA) [Questionable] — 235,251 adds
-- Jacksonville Jaguars (DEF-JAX) — 177,612 adds
-- Jordan Addison (WR-MIN) — 170,712 adds
-- Cairo Santos (K-CHI) — 146,846 adds
-- Eli Raridon (TE-NE) — 138,642 adds
-- Justin Tucker (K-KC) — 128,556 adds
-- Omar Cooper Jr. (WR-NYJ) — 125,456 adds
-- Brenton Strange (TE-JAX) [Questionable] — 119,934 adds
-- Konata Mumpfield (WR-LAR) — 118,188 adds
-- Dylan Sampson (RB-CLE) — 104,320 adds
-- Seattle Seahawks (DEF-SEA) — 92,704 adds
-- Devaughn Vele (WR-NO) — 91,175 adds
-- AJ Barner (TE-SEA) — 82,230 adds
-- Tyler Higbee (TE-LAR) — 82,017 adds
-- Xavier Restrepo (WR-TEN) — 81,708 adds
+- Sione Vaki (RB-DET) — 412,398 adds
+- Cleveland Browns (DEF-CLE) — 331,086 adds
+- Matt Gay (K-LV) — 240,905 adds
+- Isiah Pacheco (RB-DET) [IR] — 229,280 adds
+- Pat Bryant (WR-DEN) — 225,048 adds
+- Shedeur Sanders (QB-CLE) — 197,792 adds
+- Fernando Mendoza (QB-LV) — 194,392 adds
+- Las Vegas Raiders (DEF-LV) — 183,180 adds
+- Audric Estime (RB-NO) — 166,563 adds
+- Darren Waller (TE-CAR) [Questionable] — 141,300 adds
+- Jordan Addison (WR-MIN) — 134,793 adds
+- Emanuel Wilson (RB-SEA) [Questionable] — 125,181 adds
+- Omar Cooper Jr. (WR-NYJ) — 106,368 adds
+- Eli Raridon (TE-NE) — 105,917 adds
+- Jacksonville Jaguars (DEF-JAX) — 103,614 adds
+- Cairo Santos (K-CHI) — 98,343 adds
+- Justin Tucker (K-KC) — 93,600 adds
+- Konata Mumpfield (WR-LAR) — 90,288 adds
+- Dylan Sampson (RB-CLE) — 84,345 adds
+- Brenton Strange (TE-JAX) [Questionable] — 78,984 adds
+- Tyler Higbee (TE-LAR) — 70,551 adds
+- AJ Barner (TE-SEA) — 61,788 adds
+- Tre Tucker (WR-LV) — 59,844 adds
+- Xavier Restrepo (WR-TEN) — 52,786 adds
+- Detroit Lions (DEF-DET) — 52,776 adds
 
 ## League transactions this week
 - free_agent (complete) Two Dumb Jaylens : +[Baltimore Ravens (DEF-BAL)] -[AJ Barner (TE-SEA)]
