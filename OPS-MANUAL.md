@@ -43,8 +43,8 @@
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Carolina | Wk 13 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
+| BN | Audric Estime | Wk 14 (free agent) |
 | BN | Braelon Allen | Wk 3 (waiver claim) |
-| BN | Chris Rodriguez Jr. | Wk 9 (waiver claim) |
 | BN | CeeDee Lamb | Draft (R2, pick 18) |
 | BN | Jerry Jeudy | Wk 12 (waiver claim) |
 <!-- ROSTER:END -->
