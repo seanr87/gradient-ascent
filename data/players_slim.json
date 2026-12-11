@@ -2066,7 +2066,7 @@
  "11145": {
   "name": "Tanner Brown",
   "pos": "K",
-  "team": null,
+  "team": "NO",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -7612,8 +7612,8 @@
   "pos": "TE",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "12545": {
   "name": "Tyler Shough",
@@ -8268,8 +8268,8 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "11529": {
   "name": "Ed Lee",
@@ -9492,8 +9492,8 @@
   "pos": "WR",
   "team": "PHI",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "8799": {
   "name": "Zaire Mitchell-Paden",
@@ -10220,8 +10220,8 @@
   "pos": "WR",
   "team": "LAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "6959": {
   "name": "LeVante Bellamy",
@@ -11948,8 +11948,8 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "4244": {
   "name": "Devante Mays",
@@ -12868,8 +12868,8 @@
   "pos": "TE",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "6163": {
   "name": "Alex Wesley",
@@ -14764,8 +14764,8 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "7586": {
   "name": "Dazz Newsome",
@@ -15100,8 +15100,8 @@
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "12901": {
   "name": "Patrick Herbert",
@@ -23732,8 +23732,8 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "5125": {
   "name": "Damoun Patterson",
@@ -23948,8 +23948,8 @@
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "188": {
   "name": "Eli Manning",
