@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-11 10:12 UTC · NFL week 14 (regular)
+Pulled: 2026-12-11 15:19 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-11 10:12 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Sione Vaki (RB-DET) — 363,272 adds
-- Isiah Pacheco (RB-DET) [IR] — 303,680 adds
-- Cleveland Browns (DEF-CLE) — 297,360 adds
-- Matt Gay (K-LV) — 258,880 adds
-- Fernando Mendoza (QB-LV) — 194,824 adds
-- Las Vegas Raiders (DEF-LV) — 185,292 adds
-- Shedeur Sanders (QB-CLE) — 162,688 adds
-- Pat Bryant (WR-DEN) — 153,384 adds
-- Darren Waller (TE-CAR) [Questionable] — 149,436 adds
-- Jordan Addison (WR-MIN) — 143,802 adds
-- Brenton Strange (TE-JAX) — 132,930 adds
-- Audric Estime (RB-NO) — 128,655 adds
-- Cairo Santos (K-CHI) — 124,901 adds
-- Justin Tucker (K-KC) — 118,842 adds
-- Omar Cooper Jr. (WR-NYJ) — 117,224 adds
-- Jacksonville Jaguars (DEF-JAX) — 100,638 adds
-- Eli Raridon (TE-NE) — 99,974 adds
-- Tyler Higbee (TE-LAR) — 90,990 adds
-- Konata Mumpfield (WR-LAR) — 89,298 adds
-- Dylan Sampson (RB-CLE) — 85,325 adds
-- Tre Tucker (WR-LV) — 61,752 adds
-- Keaton Mitchell (RB-LAC) — 60,984 adds
-- Detroit Lions (DEF-DET) — 60,642 adds
-- AJ Barner (TE-SEA) — 57,168 adds
-- Emanuel Wilson (RB-SEA) [Questionable] — 56,574 adds
+- Sione Vaki (RB-DET) — 345,128 adds
+- Isiah Pacheco (RB-DET) [IR] — 307,520 adds
+- Cleveland Browns (DEF-CLE) — 273,812 adds
+- Matt Gay (K-LV) — 242,265 adds
+- Fernando Mendoza (QB-LV) — 183,128 adds
+- Las Vegas Raiders (DEF-LV) — 173,370 adds
+- Shedeur Sanders (QB-CLE) — 151,800 adds
+- Darren Waller (TE-CAR) [Questionable] — 142,767 adds
+- Pat Bryant (WR-DEN) — 139,424 adds
+- Brenton Strange (TE-JAX) — 135,963 adds
+- Jordan Addison (WR-MIN) — 130,158 adds
+- Cairo Santos (K-CHI) — 119,182 adds
+- Audric Estime (RB-NO) — 117,531 adds
+- Justin Tucker (K-KC) — 113,418 adds
+- Omar Cooper Jr. (WR-NYJ) — 109,464 adds
+- Jacksonville Jaguars (DEF-JAX) — 94,620 adds
+- Eli Raridon (TE-NE) — 87,129 adds
+- Tyler Higbee (TE-LAR) — 86,688 adds
+- Konata Mumpfield (WR-LAR) — 84,438 adds
+- Dylan Sampson (RB-CLE) — 82,105 adds
+- Keaton Mitchell (RB-LAC) — 58,302 adds
+- Tre Tucker (WR-LV) — 58,068 adds
+- Detroit Lions (DEF-DET) — 57,420 adds
+- AJ Barner (TE-SEA) — 53,760 adds
+- Jake Bates (K-DET) — 52,720 adds
 
 ## League transactions this week
 - free_agent (complete) Lost in the Land of Love: +[Eli Raridon (TE-NE)] -[Michael Mayer (TE-LV)]
