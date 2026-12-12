@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-12 17:28 UTC · NFL week 14 (regular)
+Pulled: 2026-12-12 21:47 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-12 17:28 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 507,088 adds
-- Dylan Sampson (RB-CLE) — 308,035 adds
-- Sione Vaki (RB-DET) — 101,437 adds
-- Brenton Strange (TE-JAX) — 70,344 adds
-- Jaylen Wright (RB-MIA) — 58,668 adds
-- Cleveland Browns (DEF-CLE) — 57,869 adds
-- Isiah Pacheco (RB-DET) [IR] — 56,048 adds
-- Fernando Mendoza (QB-LV) — 47,112 adds
-- Omar Cooper Jr. (WR-NYJ) — 44,496 adds
-- Matt Gay (K-LV) — 44,470 adds
-- Las Vegas Raiders (DEF-LV) — 41,388 adds
-- Shedeur Sanders (QB-CLE) — 39,680 adds
-- Pat Bryant (WR-DEN) — 34,496 adds
-- Audric Estime (RB-NO) — 34,470 adds
-- Konata Mumpfield (WR-LAR) — 32,355 adds
-- Darren Waller (TE-CAR) [Questionable] — 28,053 adds
-- Emanuel Wilson (RB-SEA) — 27,819 adds
-- Tyler Higbee (TE-LAR) — 27,810 adds
-- Tre Tucker (WR-LV) — 25,818 adds
-- Jacksonville Jaguars (DEF-JAX) — 24,846 adds
-- Cairo Santos (K-CHI) — 24,640 adds
-- Michael Mayer (TE-LV) — 24,606 adds
-- Justin Tucker (K-KC) — 22,974 adds
-- Cade Otton (TE-TB) — 22,734 adds
-- Keaton Mitchell (RB-LAC) — 20,736 adds
+- Raheim Sanders (RB-CLE) — 524,200 adds
+- Dylan Sampson (RB-CLE) — 229,870 adds
+- Sione Vaki (RB-DET) — 68,712 adds
+- Brenton Strange (TE-JAX) — 67,932 adds
+- Cleveland Browns (DEF-CLE) — 50,148 adds
+- Isiah Pacheco (RB-DET) [Questionable] — 46,176 adds
+- Fernando Mendoza (QB-LV) — 42,024 adds
+- Omar Cooper Jr. (WR-NYJ) — 39,696 adds
+- Matt Gay (K-LV) — 38,295 adds
+- Jaylen Wright (RB-MIA) — 37,690 adds
+- Las Vegas Raiders (DEF-LV) — 35,958 adds
+- Shedeur Sanders (QB-CLE) — 34,040 adds
+- Konata Mumpfield (WR-LAR) — 30,708 adds
+- Pat Bryant (WR-DEN) — 30,392 adds
+- Tre Tucker (WR-LV) — 28,722 adds
+- Emanuel Wilson (RB-SEA) — 25,308 adds
+- Cade Otton (TE-TB) — 24,168 adds
+- Tyler Higbee (TE-LAR) — 22,059 adds
+- Jacksonville Jaguars (DEF-JAX) — 21,582 adds
+- Cairo Santos (K-CHI) — 21,539 adds
+- Michael Mayer (TE-LV) — 21,177 adds
+- Darren Waller (TE-CAR) [Questionable] — 21,114 adds
+- Xavier Hutchinson (WR-HOU) — 20,741 adds
+- Justin Tucker (K-KC) — 20,316 adds
+- Audric Estime (RB-NO) — 19,770 adds
 
 ## League transactions this week
 - free_agent (complete) Lost in the Land of Love: +[Tampa Bay Buccaneers (DEF-TB)] -[Green Bay Packers (DEF-GB)]

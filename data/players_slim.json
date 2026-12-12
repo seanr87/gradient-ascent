@@ -132,8 +132,8 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "injury_status": "Out",
+  "injury_note": "Shoulder - AC Joint"
  },
  "1907": {
   "name": "Johnny Manziel",
@@ -5684,7 +5684,7 @@
   "pos": "RB",
   "team": "DET",
   "status": "Inactive",
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "injury_note": "Back"
  },
  "2713": {
@@ -8268,8 +8268,8 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "11529": {
   "name": "Ed Lee",
@@ -9035,7 +9035,7 @@
   "name": "Luke McCaffrey",
   "pos": "WR",
   "team": "WAS",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "Out",
   "injury_note": "Neck"
  },
@@ -11468,8 +11468,8 @@
   "pos": "WR",
   "team": "DET",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Abdomen"
  },
  "9493": {
   "name": "Puka Nacua",
@@ -14764,8 +14764,8 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "7586": {
   "name": "Dazz Newsome",
@@ -23387,8 +23387,8 @@
   "name": "Tank Bigsby",
   "pos": "RB",
   "team": "PHI",
-  "status": "Inactive",
-  "injury_status": "IR",
+  "status": "Active",
+  "injury_status": "Questionable",
   "injury_note": "Abdomen"
  },
  "7218": {
