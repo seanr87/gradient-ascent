@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-11 15:19 UTC · NFL week 14 (regular)
+Pulled: 2026-12-12 17:28 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -7,12 +7,12 @@ Pulled: 2026-12-11 15:19 UTC · NFL week 14 (regular)
 - Audric Estime (RB-NO)
 - Bucky Irving (RB-TB) (STARTER)
 - Pat Bryant (WR-DEN) (STARTER)
-- Ollie Gordon II (RB-MIA) [Questionable] (STARTER)
+- Ollie Gordon II (RB-MIA) [Doubtful] (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Caleb Douglas (WR-MIA) (STARTER)
 - Marcus Mariota (QB-WAS)
 - Darren Waller (TE-CAR) [Questionable] (STARTER)
-- Jerry Jeudy (WR-CLE) [Questionable]
+- Jerry Jeudy (WR-CLE)
 - CeeDee Lamb (WR-DAL) [Questionable]
 - Tyler Bass (K-BUF) (STARTER)
 - Carolina Panthers (DEF-CAR) (STARTER)
@@ -51,33 +51,34 @@ Pulled: 2026-12-11 15:19 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Sione Vaki (RB-DET) — 345,128 adds
-- Isiah Pacheco (RB-DET) [IR] — 307,520 adds
-- Cleveland Browns (DEF-CLE) — 273,812 adds
-- Matt Gay (K-LV) — 242,265 adds
-- Fernando Mendoza (QB-LV) — 183,128 adds
-- Las Vegas Raiders (DEF-LV) — 173,370 adds
-- Shedeur Sanders (QB-CLE) — 151,800 adds
-- Darren Waller (TE-CAR) [Questionable] — 142,767 adds
-- Pat Bryant (WR-DEN) — 139,424 adds
-- Brenton Strange (TE-JAX) — 135,963 adds
-- Jordan Addison (WR-MIN) — 130,158 adds
-- Cairo Santos (K-CHI) — 119,182 adds
-- Audric Estime (RB-NO) — 117,531 adds
-- Justin Tucker (K-KC) — 113,418 adds
-- Omar Cooper Jr. (WR-NYJ) — 109,464 adds
-- Jacksonville Jaguars (DEF-JAX) — 94,620 adds
-- Eli Raridon (TE-NE) — 87,129 adds
-- Tyler Higbee (TE-LAR) — 86,688 adds
-- Konata Mumpfield (WR-LAR) — 84,438 adds
-- Dylan Sampson (RB-CLE) — 82,105 adds
-- Keaton Mitchell (RB-LAC) — 58,302 adds
-- Tre Tucker (WR-LV) — 58,068 adds
-- Detroit Lions (DEF-DET) — 57,420 adds
-- AJ Barner (TE-SEA) — 53,760 adds
-- Jake Bates (K-DET) — 52,720 adds
+- Raheim Sanders (RB-CLE) — 507,088 adds
+- Dylan Sampson (RB-CLE) — 308,035 adds
+- Sione Vaki (RB-DET) — 101,437 adds
+- Brenton Strange (TE-JAX) — 70,344 adds
+- Jaylen Wright (RB-MIA) — 58,668 adds
+- Cleveland Browns (DEF-CLE) — 57,869 adds
+- Isiah Pacheco (RB-DET) [IR] — 56,048 adds
+- Fernando Mendoza (QB-LV) — 47,112 adds
+- Omar Cooper Jr. (WR-NYJ) — 44,496 adds
+- Matt Gay (K-LV) — 44,470 adds
+- Las Vegas Raiders (DEF-LV) — 41,388 adds
+- Shedeur Sanders (QB-CLE) — 39,680 adds
+- Pat Bryant (WR-DEN) — 34,496 adds
+- Audric Estime (RB-NO) — 34,470 adds
+- Konata Mumpfield (WR-LAR) — 32,355 adds
+- Darren Waller (TE-CAR) [Questionable] — 28,053 adds
+- Emanuel Wilson (RB-SEA) — 27,819 adds
+- Tyler Higbee (TE-LAR) — 27,810 adds
+- Tre Tucker (WR-LV) — 25,818 adds
+- Jacksonville Jaguars (DEF-JAX) — 24,846 adds
+- Cairo Santos (K-CHI) — 24,640 adds
+- Michael Mayer (TE-LV) — 24,606 adds
+- Justin Tucker (K-KC) — 22,974 adds
+- Cade Otton (TE-TB) — 22,734 adds
+- Keaton Mitchell (RB-LAC) — 20,736 adds
 
 ## League transactions this week
+- free_agent (complete) Lost in the Land of Love: +[Tampa Bay Buccaneers (DEF-TB)] -[Green Bay Packers (DEF-GB)]
 - free_agent (complete) Lost in the Land of Love: +[Eli Raridon (TE-NE)] -[Michael Mayer (TE-LV)]
 - free_agent (complete) What can Brown do for u?: +[Eddy Pineiro (K-SF)] -[Chad Ryland (K-ARI)]
 - free_agent (complete) Lost in the Land of Love: +[Michael Mayer (TE-LV)] -[Hunter Henry (TE-NE)]

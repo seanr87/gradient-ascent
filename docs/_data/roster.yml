@@ -22,7 +22,7 @@
   player: "Ollie Gordon II"
   pos: "RB"
   team: "MIA"
-  status: "Questionable"
+  status: "Doubtful"
   acquired: "Wk 11"
   acquired_via: "trade"
   acquired_week: 11
@@ -110,7 +110,7 @@
   player: "Jerry Jeudy"
   pos: "WR"
   team: "CLE"
-  status: "Questionable"
+  status: ""
   acquired: "Wk 12"
   acquired_via: "waiver claim"
   acquired_week: 12
