@@ -5683,7 +5683,7 @@
   "name": "Isiah Pacheco",
   "pos": "RB",
   "team": "DET",
-  "status": "Inactive",
+  "status": "Active",
   "injury_status": "Questionable",
   "injury_note": "Back"
  },
@@ -9036,7 +9036,7 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Inactive",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Neck"
  },
  "11457": {
@@ -9826,7 +9826,7 @@
  "5938": {
   "name": "Lil'Jordan Humphrey",
   "pos": "WR",
-  "team": null,
+  "team": "DEN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -12868,8 +12868,8 @@
   "pos": "TE",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "6163": {
   "name": "Alex Wesley",
@@ -15083,8 +15083,8 @@
   "name": "Tyrone Tracy Jr.",
   "pos": "RB",
   "team": "NYG",
-  "status": "Inactive",
-  "injury_status": "IR",
+  "status": "Active",
+  "injury_status": "Questionable",
   "injury_note": "Hamstring"
  },
  "3646": {
