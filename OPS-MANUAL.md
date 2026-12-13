@@ -35,18 +35,18 @@
 |------|--------|----------|
 | QB | Jayden Daniels | Draft (R5, pick 55) |
 | RB | Bucky Irving | Draft (R3, pick 31) |
-| RB | Ollie Gordon II | Wk 11 (trade) |
-| WR | Konata Mumpfield | Wk 11 (waiver claim) |
+| RB | Audric Estime | Wk 14 (free agent) |
+| WR | Caleb Douglas | Wk 12 (free agent) |
 | WR | Pat Bryant | Wk 13 (waiver claim) |
-| FLEX | Caleb Douglas | Wk 12 (free agent) |
-| TE | Darren Waller | Wk 11 (free agent) |
+| FLEX | Konata Mumpfield | Wk 11 (waiver claim) |
+| TE | Cade Otton | Wk 14 (free agent) |
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Carolina | Wk 13 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
-| BN | Audric Estime | Wk 14 (free agent) |
-| BN | Braelon Allen | Wk 3 (waiver claim) |
+| BN | Ollie Gordon II | Wk 11 (trade) |
 | BN | CeeDee Lamb | Draft (R2, pick 18) |
 | BN | Jerry Jeudy | Wk 12 (waiver claim) |
+| BN | Darren Waller | Wk 11 (free agent) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*
