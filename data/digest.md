@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-13 14:22 UTC · NFL week 14 (regular)
+Pulled: 2026-12-13 16:11 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-13 14:22 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 646,040 adds
-- Dylan Sampson (RB-CLE) — 251,540 adds
-- Sione Vaki (RB-DET) — 129,038 adds
-- Isiah Pacheco (RB-DET) [Questionable] — 118,336 adds
-- Brenton Strange (TE-JAX) — 112,410 adds
-- Cleveland Browns (DEF-CLE) — 72,982 adds
-- Fernando Mendoza (QB-LV) — 58,512 adds
-- Las Vegas Raiders (DEF-LV) — 56,088 adds
-- Matt Gay (K-LV) — 54,825 adds
-- Cade Otton (TE-TB) — 51,294 adds
-- Konata Mumpfield (WR-LAR) — 47,880 adds
-- Omar Cooper Jr. (WR-NYJ) — 47,800 adds
-- Tre Tucker (WR-LV) — 46,578 adds
-- Shedeur Sanders (QB-CLE) — 46,504 adds
-- Jaylen Wright (RB-MIA) — 40,944 adds
-- Pat Bryant (WR-DEN) — 39,360 adds
-- Emanuel Wilson (RB-SEA) — 36,783 adds
-- Xavier Hutchinson (WR-HOU) — 36,624 adds
-- Jacksonville Jaguars (DEF-JAX) — 34,734 adds
-- Cairo Santos (K-CHI) — 32,480 adds
-- Justin Tucker (K-KC) — 31,170 adds
-- Kyle Monangai (RB-CHI) — 30,168 adds
-- Audric Estime (RB-NO) — 30,159 adds
-- Michael Mayer (TE-LV) — 29,970 adds
-- Treylon Burks (WR-WAS) — 28,518 adds
+- Raheim Sanders (RB-CLE) — 793,416 adds
+- Sione Vaki (RB-DET) — 393,134 adds
+- Isiah Pacheco (RB-DET) [Questionable] — 329,184 adds
+- Dylan Sampson (RB-CLE) — 283,610 adds
+- Brenton Strange (TE-JAX) — 143,172 adds
+- Cleveland Browns (DEF-CLE) — 98,252 adds
+- Salvon Ahmed (RB-CHI) — 84,651 adds
+- Kyle Monangai (RB-CHI) — 82,464 adds
+- Las Vegas Raiders (DEF-LV) — 80,952 adds
+- Fernando Mendoza (QB-LV) — 77,176 adds
+- Matt Gay (K-LV) — 73,740 adds
+- Cade Otton (TE-TB) — 70,242 adds
+- Konata Mumpfield (WR-LAR) — 63,945 adds
+- Tre Tucker (WR-LV) — 60,684 adds
+- Shedeur Sanders (QB-CLE) — 59,336 adds
+- Omar Cooper Jr. (WR-NYJ) — 53,696 adds
+- Jacksonville Jaguars (DEF-JAX) — 48,702 adds
+- Emanuel Wilson (RB-SEA) — 47,349 adds
+- Pat Bryant (WR-DEN) — 47,136 adds
+- Xavier Hutchinson (WR-HOU) — 46,368 adds
+- Jaylen Wright (RB-MIA) — 45,936 adds
+- Justin Tucker (K-KC) — 44,952 adds
+- Cairo Santos (K-CHI) — 43,792 adds
+- Audric Estime (RB-NO) — 41,322 adds
+- Treylon Burks (WR-WAS) — 38,010 adds
 
 ## League transactions this week
 - free_agent (complete) Gradient Ascent: +[Cade Otton (TE-TB)] -[Braelon Allen (RB-NYJ)]
