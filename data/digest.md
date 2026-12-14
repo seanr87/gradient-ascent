@@ -1,16 +1,16 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-13 16:11 UTC · NFL week 14 (regular)
+Pulled: 2026-12-14 03:45 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
 - Audric Estime (RB-NO) (STARTER)
 - Bucky Irving (RB-TB) (STARTER)
 - Pat Bryant (WR-DEN) (STARTER)
-- Ollie Gordon II (RB-MIA) [Doubtful]
+- Ollie Gordon II (RB-MIA) [Out]
 - Konata Mumpfield (WR-LAR) (STARTER)
-- Caleb Douglas (WR-MIA) (STARTER)
+- Caleb Douglas (WR-MIA) [Questionable] (STARTER)
 - Marcus Mariota (QB-WAS)
-- Darren Waller (TE-CAR) [Questionable]
+- Darren Waller (TE-CAR) [Out]
 - Jerry Jeudy (WR-CLE)
 - CeeDee Lamb (WR-DAL) [Questionable]
 - Tyler Bass (K-BUF) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-13 16:11 UTC · NFL week 14 (regular)
 12. What can Brown do for u? — 3-10, 1381.56 PF, waiver #1
 
 ## This week's matchups (week 14)
-- The Butker Jihad 35.25 — Princess Donut's Court 0.00
-- Playful Secrets 9.20 — Umojan Protectorate 5.50
-- Lost in the Land of Love 0.00 — Two Dumb Jaylens  0.00
-- CorneliusJones 11.00 — TheTroubles 0.00
-- Sea Squirts 7.80 — The Wizard’s Apprentice 0.00
-- What can Brown do for u? 0.00 — Gradient Ascent 0.00
+- Princess Donut's Court 87.73 — The Butker Jihad 70.75
+- Playful Secrets 139.79 — Umojan Protectorate 130.80
+- Lost in the Land of Love 132.74 — Two Dumb Jaylens  107.48
+- CorneliusJones 118.43 — TheTroubles 116.86
+- The Wizard’s Apprentice 127.14 — Sea Squirts 118.58
+- Gradient Ascent 95.76 — What can Brown do for u? 84.31
 
 ## Last week's results (week 13)
 - Princess Donut's Court 130.46 — Umojan Protectorate 108.26
@@ -51,33 +51,34 @@ Pulled: 2026-12-13 16:11 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 793,416 adds
-- Sione Vaki (RB-DET) — 393,134 adds
-- Isiah Pacheco (RB-DET) [Questionable] — 329,184 adds
-- Dylan Sampson (RB-CLE) — 283,610 adds
-- Brenton Strange (TE-JAX) — 143,172 adds
-- Cleveland Browns (DEF-CLE) — 98,252 adds
-- Salvon Ahmed (RB-CHI) — 84,651 adds
-- Kyle Monangai (RB-CHI) — 82,464 adds
-- Las Vegas Raiders (DEF-LV) — 80,952 adds
-- Fernando Mendoza (QB-LV) — 77,176 adds
-- Matt Gay (K-LV) — 73,740 adds
-- Cade Otton (TE-TB) — 70,242 adds
-- Konata Mumpfield (WR-LAR) — 63,945 adds
-- Tre Tucker (WR-LV) — 60,684 adds
-- Shedeur Sanders (QB-CLE) — 59,336 adds
-- Omar Cooper Jr. (WR-NYJ) — 53,696 adds
-- Jacksonville Jaguars (DEF-JAX) — 48,702 adds
-- Emanuel Wilson (RB-SEA) — 47,349 adds
-- Pat Bryant (WR-DEN) — 47,136 adds
-- Xavier Hutchinson (WR-HOU) — 46,368 adds
-- Jaylen Wright (RB-MIA) — 45,936 adds
-- Justin Tucker (K-KC) — 44,952 adds
-- Cairo Santos (K-CHI) — 43,792 adds
-- Audric Estime (RB-NO) — 41,322 adds
-- Treylon Burks (WR-WAS) — 38,010 adds
+- Raheim Sanders (RB-CLE) — 1,163,840 adds
+- Isiah Pacheco (RB-DET) — 957,576 adds
+- Sione Vaki (RB-DET) [Out] — 770,854 adds
+- Brenton Strange (TE-JAX) — 275,382 adds
+- Salvon Ahmed (RB-CHI) — 259,490 adds
+- Dylan Sampson (RB-CLE) — 241,620 adds
+- Cade Otton (TE-TB) — 229,938 adds
+- Kyle Monangai (RB-CHI) — 186,240 adds
+- Las Vegas Raiders (DEF-LV) — 143,580 adds
+- Tyler Higbee (TE-LAR) — 129,987 adds
+- Cleveland Browns (DEF-CLE) — 128,247 adds
+- Fernando Mendoza (QB-LV) — 124,936 adds
+- Matt Gay (K-LV) — 117,300 adds
+- Shedeur Sanders (QB-CLE) — 112,016 adds
+- Konata Mumpfield (WR-LAR) — 108,891 adds
+- Tre Tucker (WR-LV) — 104,454 adds
+- Xavier Hutchinson (WR-HOU) — 93,233 adds
+- Emanuel Wilson (RB-SEA) — 91,629 adds
+- Jacksonville Jaguars (DEF-JAX) — 86,328 adds
+- Michael Mayer (TE-LV) — 80,775 adds
+- Justin Tucker (K-KC) — 80,664 adds
+- Pat Bryant (WR-DEN) — 75,752 adds
+- Keaton Mitchell (RB-LAC) — 62,037 adds
+- Quentin Johnston (WR-LAC) — 59,339 adds
+- Josh Cameron (WR-JAX) — 58,320 adds
 
 ## League transactions this week
+- free_agent (complete) The Wizard’s Apprentice: +[Isiah Pacheco (RB-DET)] -[Ryan Flournoy (WR-DAL)]
 - free_agent (complete) Gradient Ascent: +[Cade Otton (TE-TB)] -[Braelon Allen (RB-NYJ)]
 - free_agent (complete) Lost in the Land of Love: +[Tampa Bay Buccaneers (DEF-TB)] -[Green Bay Packers (DEF-GB)]
 - free_agent (complete) Lost in the Land of Love: +[Eli Raridon (TE-NE)] -[Michael Mayer (TE-LV)]
