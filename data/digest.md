@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-14 03:45 UTC · NFL week 14 (regular)
+Pulled: 2026-12-14 13:13 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-14 03:45 UTC · NFL week 14 (regular)
 12. What can Brown do for u? — 3-10, 1381.56 PF, waiver #1
 
 ## This week's matchups (week 14)
-- Princess Donut's Court 87.73 — The Butker Jihad 70.75
-- Playful Secrets 139.79 — Umojan Protectorate 130.80
+- Princess Donut's Court 90.13 — The Butker Jihad 70.75
+- Playful Secrets 145.79 — Umojan Protectorate 130.80
 - Lost in the Land of Love 132.74 — Two Dumb Jaylens  107.48
-- CorneliusJones 118.43 — TheTroubles 116.86
-- The Wizard’s Apprentice 127.14 — Sea Squirts 118.58
-- Gradient Ascent 95.76 — What can Brown do for u? 84.31
+- TheTroubles 141.34 — CorneliusJones 120.03
+- The Wizard’s Apprentice 151.14 — Sea Squirts 118.58
+- Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Last week's results (week 13)
 - Princess Donut's Court 130.46 — Umojan Protectorate 108.26
@@ -51,31 +51,31 @@ Pulled: 2026-12-14 03:45 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 1,163,840 adds
-- Isiah Pacheco (RB-DET) — 957,576 adds
-- Sione Vaki (RB-DET) [Out] — 770,854 adds
-- Brenton Strange (TE-JAX) — 275,382 adds
-- Salvon Ahmed (RB-CHI) — 259,490 adds
-- Dylan Sampson (RB-CLE) — 241,620 adds
-- Cade Otton (TE-TB) — 229,938 adds
-- Kyle Monangai (RB-CHI) — 186,240 adds
-- Las Vegas Raiders (DEF-LV) — 143,580 adds
-- Tyler Higbee (TE-LAR) — 129,987 adds
-- Cleveland Browns (DEF-CLE) — 128,247 adds
-- Fernando Mendoza (QB-LV) — 124,936 adds
-- Matt Gay (K-LV) — 117,300 adds
-- Shedeur Sanders (QB-CLE) — 112,016 adds
-- Konata Mumpfield (WR-LAR) — 108,891 adds
-- Tre Tucker (WR-LV) — 104,454 adds
-- Xavier Hutchinson (WR-HOU) — 93,233 adds
-- Emanuel Wilson (RB-SEA) — 91,629 adds
-- Jacksonville Jaguars (DEF-JAX) — 86,328 adds
-- Michael Mayer (TE-LV) — 80,775 adds
-- Justin Tucker (K-KC) — 80,664 adds
-- Pat Bryant (WR-DEN) — 75,752 adds
-- Keaton Mitchell (RB-LAC) — 62,037 adds
-- Quentin Johnston (WR-LAC) — 59,339 adds
-- Josh Cameron (WR-JAX) — 58,320 adds
+- Raheim Sanders (RB-CLE) — 1,129,496 adds
+- Isiah Pacheco (RB-DET) — 953,760 adds
+- Sione Vaki (RB-DET) [Out] — 746,144 adds
+- Brenton Strange (TE-JAX) — 258,021 adds
+- Salvon Ahmed (RB-CHI) — 257,250 adds
+- Cade Otton (TE-TB) — 246,120 adds
+- Dylan Sampson (RB-CLE) — 189,485 adds
+- Kyle Monangai (RB-CHI) — 181,626 adds
+- Las Vegas Raiders (DEF-LV) — 128,862 adds
+- Tyler Higbee (TE-LAR) — 125,865 adds
+- Cleveland Browns (DEF-CLE) — 112,623 adds
+- Fernando Mendoza (QB-LV) — 111,080 adds
+- Shedeur Sanders (QB-CLE) — 110,456 adds
+- Matt Gay (K-LV) — 104,875 adds
+- Xavier Hutchinson (WR-HOU) — 99,876 adds
+- Konata Mumpfield (WR-LAR) — 99,045 adds
+- Tre Tucker (WR-LV) — 98,592 adds
+- Emanuel Wilson (RB-SEA) — 85,419 adds
+- Ted Hurst III (WR-TB) — 80,076 adds
+- Quentin Johnston (WR-LAC) — 79,450 adds
+- Jacksonville Jaguars (DEF-JAX) — 78,798 adds
+- Pat Bryant (WR-DEN) — 77,432 adds
+- Justin Tucker (K-KC) — 73,668 adds
+- Michael Mayer (TE-LV) — 73,134 adds
+- Tommy Tremble (TE-CAR) — 65,472 adds
 
 ## League transactions this week
 - free_agent (complete) The Wizard’s Apprentice: +[Isiah Pacheco (RB-DET)] -[Ryan Flournoy (WR-DAL)]
