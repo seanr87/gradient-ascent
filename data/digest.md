@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-14 13:13 UTC · NFL week 14 (regular)
+Pulled: 2026-12-15 01:08 UTC · NFL week 14 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -37,7 +37,7 @@ Pulled: 2026-12-14 13:13 UTC · NFL week 14 (regular)
 ## This week's matchups (week 14)
 - Princess Donut's Court 90.13 — The Butker Jihad 70.75
 - Playful Secrets 145.79 — Umojan Protectorate 130.80
-- Lost in the Land of Love 132.74 — Two Dumb Jaylens  107.48
+- Lost in the Land of Love 132.74 — Two Dumb Jaylens  117.48
 - TheTroubles 141.34 — CorneliusJones 120.03
 - The Wizard’s Apprentice 151.14 — Sea Squirts 118.58
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
@@ -51,31 +51,31 @@ Pulled: 2026-12-14 13:13 UTC · NFL week 14 (regular)
 - The Wizard’s Apprentice 92.38 — Gradient Ascent 91.50
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 1,129,496 adds
-- Isiah Pacheco (RB-DET) — 953,760 adds
-- Sione Vaki (RB-DET) [Out] — 746,144 adds
-- Brenton Strange (TE-JAX) — 258,021 adds
-- Salvon Ahmed (RB-CHI) — 257,250 adds
-- Cade Otton (TE-TB) — 246,120 adds
-- Dylan Sampson (RB-CLE) — 189,485 adds
-- Kyle Monangai (RB-CHI) — 181,626 adds
-- Las Vegas Raiders (DEF-LV) — 128,862 adds
-- Tyler Higbee (TE-LAR) — 125,865 adds
-- Cleveland Browns (DEF-CLE) — 112,623 adds
-- Fernando Mendoza (QB-LV) — 111,080 adds
-- Shedeur Sanders (QB-CLE) — 110,456 adds
-- Matt Gay (K-LV) — 104,875 adds
-- Xavier Hutchinson (WR-HOU) — 99,876 adds
-- Konata Mumpfield (WR-LAR) — 99,045 adds
-- Tre Tucker (WR-LV) — 98,592 adds
-- Emanuel Wilson (RB-SEA) — 85,419 adds
-- Ted Hurst III (WR-TB) — 80,076 adds
-- Quentin Johnston (WR-LAC) — 79,450 adds
-- Jacksonville Jaguars (DEF-JAX) — 78,798 adds
-- Pat Bryant (WR-DEN) — 77,432 adds
-- Justin Tucker (K-KC) — 73,668 adds
-- Michael Mayer (TE-LV) — 73,134 adds
-- Tommy Tremble (TE-CAR) — 65,472 adds
+- Raheim Sanders (RB-CLE) — 396,424 adds
+- Cade Otton (TE-TB) — 154,182 adds
+- Ted Hurst III (WR-TB) — 106,584 adds
+- Isiah Pacheco (RB-DET) — 105,840 adds
+- Quentin Johnston (WR-LAC) — 80,633 adds
+- Tommy Tremble (TE-CAR) — 64,228 adds
+- Xavier Hutchinson (WR-HOU) — 55,223 adds
+- Jason Sanders (K-NYJ) — 51,455 adds
+- Brenton Strange (TE-JAX) — 43,803 adds
+- Pat Bryant (WR-DEN) — 40,488 adds
+- Shedeur Sanders (QB-CLE) — 39,144 adds
+- Ameer Abdullah (RB-JAX) — 33,291 adds
+- Spencer Rattler (QB-NO) — 27,392 adds
+- Tampa Bay Buccaneers (DEF-TB) — 24,880 adds
+- Khalil Shakir (WR-BUF) — 22,428 adds
+- Gunnar Helm (TE-TEN) — 22,064 adds
+- Justice Hill (RB-BAL) — 18,990 adds
+- Chris Rodriguez Jr. (RB-JAX) [Out] — 18,927 adds
+- Tre Tucker (WR-LV) — 18,066 adds
+- San Francisco 49ers (DEF-SF) — 17,982 adds
+- Jonnu Smith (TE-GB) — 17,248 adds
+- Kaelon Black (RB-SF) — 16,744 adds
+- Tyler Higbee (TE-LAR) — 14,787 adds
+- Washington Commanders (DEF-WAS) — 14,476 adds
+- Josh Cameron (WR-JAX) — 14,296 adds
 
 ## League transactions this week
 - free_agent (complete) The Wizard’s Apprentice: +[Isiah Pacheco (RB-DET)] -[Ryan Flournoy (WR-DAL)]
@@ -86,5 +86,5 @@ Pulled: 2026-12-14 13:13 UTC · NFL week 14 (regular)
 - free_agent (complete) Lost in the Land of Love: +[Michael Mayer (TE-LV)] -[Hunter Henry (TE-NE)]
 - free_agent (complete) Two Dumb Jaylens : +[Baltimore Ravens (DEF-BAL)] -[AJ Barner (TE-SEA)]
 - free_agent (complete) Sea Squirts: +[Dylan Sampson (RB-CLE)] -[David Montgomery (RB-HOU) [IR]]
-- free_agent (complete) Gradient Ascent: +[Audric Estime (RB-NO)] -[Chris Rodriguez Jr. (RB-JAX)]
+- free_agent (complete) Gradient Ascent: +[Audric Estime (RB-NO)] -[Chris Rodriguez Jr. (RB-JAX) [Out]]
 - free_agent (complete) The Wizard’s Apprentice: +[Matt Gay (K-LV)] -[Jason Myers (K-SEA)]
