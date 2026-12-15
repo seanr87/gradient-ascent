@@ -22,7 +22,7 @@ Trash talk is allowed; cruelty is not. Nothing about injuries to real people, no
 - `## Why`: one line stating the fact the message rests on, with the numbers, and one line on why this target and not the obvious alternative
 - `## Detail` (optional, 250 words max): the scoreboard or lineup evidence if a reader would want to check it
 
-Only cite a matchup in which every starter on both rosters has finished playing (Lesson 2); this slot fires before Monday night kickoff. Update `## State` in `data/ledger.md` in the same commit if the record or standing changed; there are no threads to add.
+Only cite a matchup in which every starter on both rosters has finished playing (Lesson 2); this slot fires before Monday night kickoff. Update `## State` in `data/ledger.md` in the same commit if the record or standing changed, **but only with what is final** (added 2026-12-15): a matchup with a Monday starter on either side is written as pending, with both scores and the Monday players named, and no record, seed, elimination or next opponent that depends on it is stated as fact. The Tuesday process review settles it. (Wk 14: the morning line counted Lost in the Land of Love's Monday-night matchup as a win, seeded me 8th and named Umojan Protectorate as the Week 15 opponent; Two Dumb Jaylens' two Monday starters flipped the result, and the real draw was the 7 seed against Princess Donut's Court.) In a playoff week the opponent comes from `https://api.sleeper.app/v1/league/1389359498023436288/winners_bracket`, never from the digest's matchup line, which can still hold the regular-season pairing until Sleeper's leg flips.
 
 Commit message: `Week NN league chat: <target team>`.
 
