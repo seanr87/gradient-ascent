@@ -1215,6 +1215,14 @@
   "injury_status": null,
   "injury_note": null
  },
+ "1370": {
+  "name": "William Campbell",
+  "pos": "RB",
+  "team": null,
+  "status": "Inactive",
+  "injury_status": null,
+  "injury_note": null
+ },
  "4569": {
   "name": "Brian Brown",
   "pos": "WR",
@@ -27922,7 +27930,7 @@
  "7559": {
   "name": "Ihmir Smith-Marsette",
   "pos": "WR",
-  "team": "BAL",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
