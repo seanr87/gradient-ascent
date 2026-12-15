@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-15 12:31 UTC · NFL week 15 (regular)
+Pulled: 2026-12-15 16:07 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,30 +51,30 @@ Pulled: 2026-12-15 12:31 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 500,640 adds
-- Cade Otton (TE-TB) — 269,976 adds
-- Ted Hurst III (WR-TB) — 199,464 adds
-- Tommy Tremble (TE-CAR) — 129,824 adds
-- Isiah Pacheco (RB-DET) — 127,800 adds
-- Jason Sanders (K-NYJ) — 119,225 adds
-- Quentin Johnston (WR-LAC) — 116,963 adds
-- Xavier Hutchinson (WR-HOU) — 73,276 adds
-- Pat Bryant (WR-DEN) — 69,712 adds
-- Tyler Higbee (TE-LAR) — 65,493 adds
-- Washington Commanders (DEF-WAS) — 59,801 adds
-- Tampa Bay Buccaneers (DEF-TB) — 58,025 adds
-- Shedeur Sanders (QB-CLE) — 50,880 adds
-- Spencer Rattler (QB-NO) — 40,832 adds
-- Justice Hill (RB-BAL) — 39,123 adds
-- Jonnu Smith (TE-GB) — 36,036 adds
-- Green Bay Packers (DEF-GB) — 34,356 adds
-- San Francisco 49ers (DEF-SF) — 31,722 adds
-- Gunnar Helm (TE-TEN) — 31,388 adds
-- Kaelon Black (RB-SF) — 30,807 adds
-- Brenton Strange (TE-JAX) — 30,384 adds
-- Ameer Abdullah (RB-JAX) — 29,310 adds
-- Omar Cooper Jr. (WR-NYJ) — 27,304 adds
-- Khalil Shakir (WR-BUF) — 27,225 adds
-- Jordan Addison (WR-MIN) — 24,075 adds
+- Raheim Sanders (RB-CLE) — 654,272 adds
+- Cade Otton (TE-TB) — 368,076 adds
+- Ted Hurst III (WR-TB) — 276,990 adds
+- Tommy Tremble (TE-CAR) — 192,624 adds
+- Jason Sanders (K-NYJ) — 181,890 adds
+- Quentin Johnston (WR-LAC) — 149,702 adds
+- Isiah Pacheco (RB-DET) — 149,616 adds
+- Washington Commanders (DEF-WAS) — 124,061 adds
+- Tyler Higbee (TE-LAR) — 120,681 adds
+- Pat Bryant (WR-DEN) — 101,176 adds
+- Sean Tucker (RB-TB) — 96,588 adds
+- Xavier Hutchinson (WR-HOU) — 91,903 adds
+- Tampa Bay Buccaneers (DEF-TB) — 89,375 adds
+- Shedeur Sanders (QB-CLE) — 68,352 adds
+- Green Bay Packers (DEF-GB) — 60,924 adds
+- Justice Hill (RB-BAL) — 60,444 adds
+- Spencer Rattler (QB-NO) — 54,640 adds
+- Jonnu Smith (TE-GB) — 51,926 adds
+- San Francisco 49ers (DEF-SF) — 48,927 adds
+- Omar Cooper Jr. (WR-NYJ) — 46,320 adds
+- Kaelon Black (RB-SF) — 43,547 adds
+- Gunnar Helm (TE-TEN) — 40,215 adds
+- Josh Williams (RB-TB) — 38,160 adds
+- Matthew Stafford (QB-LAR) — 36,378 adds
+- Khalil Shakir (WR-BUF) — 35,775 adds
 
 ## League transactions this week
