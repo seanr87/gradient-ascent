@@ -2458,7 +2458,7 @@
  "11311": {
   "name": "Jason Brownlee",
   "pos": "WR",
-  "team": null,
+  "team": "LV",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -8547,9 +8547,9 @@
   "name": "Gavin Bartholomew",
   "pos": "TE",
   "team": "MIN",
-  "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Knee"
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Knee - MCL"
  },
  "8068": {
   "name": "C.J. Saunders",
@@ -11500,8 +11500,8 @@
   "pos": "TE",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Undisclosed"
  },
  "12019": {
   "name": "Devin Carter",
@@ -12514,7 +12514,7 @@
  "13110": {
   "name": "Zach Horton",
   "pos": "TE",
-  "team": null,
+  "team": "LAR",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -21706,7 +21706,7 @@
  "12154": {
   "name": "Messiah Swinson",
   "pos": "TE",
-  "team": null,
+  "team": "CAR",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -24074,10 +24074,10 @@
  "12860": {
   "name": "Theo Wease Jr.",
   "pos": "WR",
-  "team": null,
+  "team": "LAC",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Groin"
+  "injury_status": null,
+  "injury_note": null
  },
  "223": {
   "name": "Larry Fitzgerald",
@@ -29056,12 +29056,12 @@
   "injury_note": null
  },
  "5113": {
-  "name": "Cedrick Wilson",
+  "name": "Cedrick Wilson Jr.",
   "pos": "WR",
-  "team": null,
-  "status": "Inactive",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "team": "DET",
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "11783": {
   "name": "Ryan Flournoy",
@@ -30603,9 +30603,9 @@
   "name": "Stephen Carlson",
   "pos": "TE",
   "team": "CHI",
-  "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Knee"
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Knee - ACL"
  },
  "203": {
   "name": "Jacoby Jones",
@@ -33260,8 +33260,8 @@
   "pos": "TE",
   "team": null,
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "injury_status": null,
+  "injury_note": null
  },
  "8581": {
   "name": "Trevon Bradford",
