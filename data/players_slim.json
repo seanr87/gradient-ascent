@@ -9018,7 +9018,7 @@
  "13603": {
   "name": "Gregory Desrosiers Jr.",
   "pos": "RB",
-  "team": null,
+  "team": "LAC",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -13220,8 +13220,8 @@
   "pos": "QB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Concussion"
  },
  "8164": {
   "name": "Matt Corral",
@@ -28540,8 +28540,8 @@
   "pos": "RB",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Ankle"
  },
  "9490": {
   "name": "Tyler Scott",
