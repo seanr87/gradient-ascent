@@ -86,6 +86,7 @@ front matter (unchanged)
 
 - The clipboard comes first. `## For the clipboard` contains only the lines Sean pastes into Sleeper, nothing else; if there is nothing to do it contains only `NO ACTION`. Everything above `## Detail` must fit on one phone screen.
 - Hard cap: 400 words per decision file, excluding the clipboard. The column is exempt at 500–900 words.
+- Count before you commit (added 2026-12-15): `awk 'BEGIN{fm=0} /^---$/{fm++; next} fm<2{next} /^## For the clipboard/{skip=1;next} /^## Why/{skip=0} !skip' <file> | wc -w` must print 400 or less (the column 900). If it does not, cut `## Detail` first, then the passed-on lines, and count again. Six files in Wk 11-14 went over by 2 to 24 words because nobody counted.
 - No restating the scoring rules, the manual, or prior reasoning. Cite a ledger thesis or lesson by name instead ("Thesis 3", "Lesson 4").
 - The deadline line is the time the clipboard lines must be in Sleeper (waiver processing, first kickoff, a trade window), not the time the file was written. Sleeper runs waivers Wednesday 3:05 AM ET and the clears post 3:13-3:15 AM (settled 2026-11-17 from nine measured weeks), so every waiver `Do by` says **Wed 3:00 AM ET**, the last minute a claim is certainly in the queue.
 
