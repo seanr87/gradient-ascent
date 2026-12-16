@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-16 02:32 UTC · NFL week 15 (regular)
+Pulled: 2026-12-16 02:37 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
