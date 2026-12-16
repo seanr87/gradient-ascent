@@ -652,8 +652,8 @@
   "pos": "TE",
   "team": "ATL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Foot"
  },
  "5143": {
   "name": "Demario Richard",
@@ -1250,7 +1250,7 @@
  "8116": {
   "name": "Pierre Strong Jr.",
   "pos": "RB",
-  "team": "GB",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -2196,8 +2196,8 @@
   "pos": "RB",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "6496": {
   "name": "Cole Hedlund",
@@ -2932,7 +2932,7 @@
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
-  "injury_status": "Doubtful",
+  "injury_status": "Out",
   "injury_note": "Knee - MCL"
  },
  "6045": {
@@ -3692,8 +3692,8 @@
   "pos": "TE",
   "team": "MIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "3920": {
   "name": "Harvey Binford",
@@ -5124,8 +5124,8 @@
   "pos": "WR",
   "team": "TB",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "injury_status": null,
+  "injury_note": null
  },
  "5244": {
   "name": "Devin Gray",
@@ -9411,9 +9411,9 @@
   "name": "Tucker Kraft",
   "pos": "TE",
   "team": "GB",
-  "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Knee"
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Knee - MCL"
  },
  "10215": {
   "name": "Jake Haener",
@@ -12628,8 +12628,8 @@
   "pos": "RB",
   "team": "TEN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "5384": {
   "name": "Jonah Trinnaman",
@@ -17660,8 +17660,8 @@
   "pos": "TE",
   "team": "CAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Wrist"
  },
  "11204": {
   "name": "Duece Watts",
@@ -20028,8 +20028,8 @@
   "pos": "WR",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Chest"
  },
  "2024": {
   "name": "Charcandrick West",
@@ -20410,7 +20410,7 @@
  "14058": {
   "name": "Malick Meiga",
   "pos": "WR",
-  "team": "MIA",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -20874,7 +20874,7 @@
  "11210": {
   "name": "Malik Heath",
   "pos": "WR",
-  "team": null,
+  "team": "WAS",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -22732,8 +22732,8 @@
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "8783": {
   "name": "Kendric Pryor",
@@ -23892,8 +23892,8 @@
   "pos": "RB",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Toe"
  },
  "PHI": {
   "name": "Philadelphia Eagles",
@@ -26066,7 +26066,7 @@
  "7537": {
   "name": "Jaret Patterson",
   "pos": "RB",
-  "team": "DEN",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -26564,8 +26564,8 @@
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Foot"
  },
  "5407": {
   "name": "Ervin Philips",
@@ -26612,8 +26612,8 @@
   "pos": "TE",
   "team": "MIA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "4730": {
   "name": "Sam Cotton",
@@ -26708,8 +26708,8 @@
   "pos": "TE",
   "team": "CLE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Groin"
  },
  "7613": {
   "name": "Jonathan Adams",
@@ -26996,8 +26996,8 @@
   "pos": "TE",
   "team": "IND",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "5239": {
   "name": "Lamar Jordan",
@@ -27906,7 +27906,7 @@
  "4718": {
   "name": "Dare Ogunbowale",
   "pos": "RB",
-  "team": "HOU",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -28547,8 +28547,8 @@
   "name": "Travis Homer",
   "pos": "RB",
   "team": "PIT",
-  "status": "Active",
-  "injury_status": "Questionable",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "9490": {
@@ -30066,7 +30066,7 @@
  "11056": {
   "name": "Jared Wayne",
   "pos": "WR",
-  "team": "MIA",
+  "team": null,
   "status": "Active",
   "injury_status": "Questionable",
   "injury_note": "Quadriceps"
@@ -31108,8 +31108,8 @@
   "pos": "RB",
   "team": "GB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Finger"
  },
  "5804": {
   "name": "Julian Williams",
@@ -31826,7 +31826,7 @@
  "13827": {
   "name": "Tanner Arkin",
   "pos": "TE",
-  "team": "NE",
+  "team": "GB",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -32092,8 +32092,8 @@
   "pos": "TE",
   "team": "LAC",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "injury_status": null,
+  "injury_note": null
  },
  "13621": {
   "name": "Dillon Bell",
@@ -33258,7 +33258,7 @@
  "13312": {
   "name": "Josh Kattus",
   "pos": "TE",
-  "team": null,
+  "team": "MIN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -33468,8 +33468,8 @@
   "pos": "RB",
   "team": "DAL",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "3948": {
   "name": "Andrew Opoku",
