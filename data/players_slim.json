@@ -11692,8 +11692,8 @@
   "pos": "TE",
   "team": "BUF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Thumb"
  },
  "12095": {
   "name": "Jjay Mcafee",
@@ -13772,8 +13772,8 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "1022": {
   "name": "Thaddeus Lewis",
@@ -22228,8 +22228,8 @@
   "pos": "WR",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "2773": {
   "name": "Tyler Murphy",
@@ -24730,7 +24730,7 @@
  "13066": {
   "name": "Ben Sauls",
   "pos": "K",
-  "team": null,
+  "team": "NYG",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
