@@ -18956,8 +18956,8 @@
   "pos": "K",
   "team": "NO",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hip"
  },
  "8183": {
   "name": "Brock Purdy",
@@ -31236,8 +31236,8 @@
   "pos": "QB",
   "team": "SF",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "6293": {
   "name": "Cullen Gillaspia",
