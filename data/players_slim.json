@@ -9024,7 +9024,7 @@
   "injury_note": null
  },
  "13603": {
-  "name": "Gregory Desrosiers Jr.",
+  "name": "Gregory Desrosiers",
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
@@ -14700,7 +14700,7 @@
   "pos": "RB",
   "team": "MIA",
   "status": "Active",
-  "injury_status": "Doubtful",
+  "injury_status": "Questionable",
   "injury_note": "Ankle"
  },
  "1901": {
@@ -15866,7 +15866,7 @@
  "13923": {
   "name": "Joshua Pitsenberger",
   "pos": "RB",
-  "team": null,
+  "team": "HOU",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -22834,7 +22834,7 @@
  "13357": {
   "name": "Lance Mason",
   "pos": "TE",
-  "team": null,
+  "team": "NE",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -31161,7 +31161,7 @@
  },
  "12267": {
   "name": "Qadir Ismail",
-  "pos": "WR",
+  "pos": "TE",
   "team": "CHI",
   "status": "Active",
   "injury_status": null,
