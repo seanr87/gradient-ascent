@@ -212,8 +212,8 @@
   "pos": "RB",
   "team": "TB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "1195": {
   "name": "Doug Martin",
@@ -16202,7 +16202,7 @@
  "12457": {
   "name": "Jaydon Blue",
   "pos": "RB",
-  "team": null,
+  "team": "NO",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
