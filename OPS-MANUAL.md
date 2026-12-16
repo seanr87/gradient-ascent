@@ -43,10 +43,10 @@
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Carolina | Wk 13 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
-| BN | Ollie Gordon II | Wk 11 (trade) |
+| BN | Josh Williams | Wk 15 (free agent) |
 | BN | CeeDee Lamb | Draft (R2, pick 18) |
 | BN | Jerry Jeudy | Wk 12 (waiver claim) |
-| BN | Darren Waller | Wk 11 (free agent) |
+| BN | Ted Hurst III | Wk 15 (free agent) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*

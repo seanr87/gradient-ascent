@@ -83,13 +83,13 @@
   acquired_via: "waiver claim"
   acquired_week: 13
 - slot: "BN2"
-  player: "Ollie Gordon II"
+  player: "Josh Williams"
   pos: "RB"
-  team: "MIA"
-  status: "Doubtful"
-  acquired: "Wk 11"
-  acquired_via: "trade"
-  acquired_week: 11
+  team: "TB"
+  status: ""
+  acquired: "Wk 15"
+  acquired_via: "free agent"
+  acquired_week: 15
 - slot: "BN3"
   player: "CeeDee Lamb"
   pos: "WR"
@@ -107,10 +107,10 @@
   acquired_via: "waiver claim"
   acquired_week: 12
 - slot: "BN5"
-  player: "Darren Waller"
-  pos: "TE"
-  team: "CAR"
-  status: "Questionable"
-  acquired: "Wk 11"
+  player: "Ted Hurst III"
+  pos: "WR"
+  team: "TB"
+  status: ""
+  acquired: "Wk 15"
   acquired_via: "free agent"
-  acquired_week: 11
+  acquired_week: 15
