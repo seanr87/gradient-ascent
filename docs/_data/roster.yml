@@ -11,13 +11,13 @@
   acquired_via: "R5, pick 55"
   acquired_week: 0
 - slot: "RB"
-  player: "Bucky Irving"
+  player: "Josh Williams"
   pos: "RB"
   team: "TB"
-  status: "Questionable"
-  acquired: "Draft"
-  acquired_via: "R3, pick 31"
-  acquired_week: 0
+  status: ""
+  acquired: "Wk 15"
+  acquired_via: "free agent"
+  acquired_week: 15
 - slot: "RB"
   player: "Audric Estime"
   pos: "RB"
@@ -83,13 +83,13 @@
   acquired_via: "waiver claim"
   acquired_week: 13
 - slot: "BN2"
-  player: "Josh Williams"
+  player: "Bucky Irving"
   pos: "RB"
   team: "TB"
-  status: ""
-  acquired: "Wk 15"
-  acquired_via: "free agent"
-  acquired_week: 15
+  status: "Questionable"
+  acquired: "Draft"
+  acquired_via: "R3, pick 31"
+  acquired_week: 0
 - slot: "BN3"
   player: "Kaytron Allen"
   pos: "RB"
@@ -102,7 +102,7 @@
   player: "Caleb Douglas"
   pos: "WR"
   team: "MIA"
-  status: "Questionable"
+  status: ""
   acquired: "Wk 12"
   acquired_via: "free agent"
   acquired_week: 12
