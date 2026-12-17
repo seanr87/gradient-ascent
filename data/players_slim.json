@@ -11004,8 +11004,8 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "13258": {
   "name": "Phil Lutz",
@@ -11476,8 +11476,8 @@
   "pos": "WR",
   "team": "DET",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Abdomen"
  },
  "9493": {
   "name": "Puka Nacua",
@@ -19516,8 +19516,8 @@
   "pos": "RB",
   "team": "LV",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "2786": {
   "name": "Jarryd Hayne",
@@ -23892,8 +23892,8 @@
   "pos": "RB",
   "team": "LAR",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Toe"
+  "injury_status": null,
+  "injury_note": null
  },
  "PHI": {
   "name": "Philadelphia Eagles",
@@ -25884,8 +25884,8 @@
   "pos": "WR",
   "team": "NYJ",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Hip"
+  "injury_status": null,
+  "injury_note": null
  },
  "4767": {
   "name": "Dane Evans",
@@ -28772,8 +28772,8 @@
   "pos": "RB",
   "team": "NO",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "11989": {
   "name": "D.J. Williams",

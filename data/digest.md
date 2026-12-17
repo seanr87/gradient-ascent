@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-17 22:08 UTC · NFL week 15 (regular)
+Pulled: 2026-12-17 23:36 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-17 22:08 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Josh Williams (RB-TB) — 903,789 adds
-- Sean Tucker (RB-TB) — 670,464 adds
-- Cade Otton (TE-TB) — 254,796 adds
-- Washington Commanders (DEF-WAS) — 199,108 adds
-- Ted Hurst III (WR-TB) — 165,906 adds
-- Jason Sanders (K-NYJ) — 162,275 adds
-- Raheim Sanders (RB-CLE) — 161,392 adds
-- Tommy Tremble (TE-CAR) — 119,260 adds
-- Quentin Johnston (WR-LAC) — 95,368 adds
-- Tyler Higbee (TE-LAR) — 74,259 adds
-- Pat Bryant (WR-DEN) — 64,880 adds
-- Konata Mumpfield (WR-LAR) [Questionable] — 58,680 adds
-- Tampa Bay Buccaneers (DEF-TB) — 57,835 adds
-- Shedeur Sanders (QB-CLE) — 57,352 adds
-- Emanuel Wilson (RB-SEA) — 52,173 adds
-- Matthew Stafford (QB-LAR) — 50,112 adds
-- Jonnu Smith (TE-GB) — 48,272 adds
-- Isiah Pacheco (RB-DET) [Questionable] — 47,520 adds
-- Omar Cooper Jr. (WR-NYJ) — 43,960 adds
-- Khalil Shakir (WR-BUF) — 42,966 adds
-- Justice Hill (RB-BAL) — 39,393 adds
-- Geno Smith (QB-NYJ) — 39,136 adds
-- New York Jets (DEF-NYJ) — 38,276 adds
-- Jacory Croskey-Merritt (RB-WAS) — 36,963 adds
-- Kaelon Black (RB-SF) — 33,768 adds
+- Josh Williams (RB-TB) — 882,603 adds
+- Sean Tucker (RB-TB) — 615,969 adds
+- Cade Otton (TE-TB) — 251,448 adds
+- Washington Commanders (DEF-WAS) — 203,196 adds
+- Tommy Tremble (TE-CAR) — 167,448 adds
+- Jason Sanders (K-NYJ) — 165,015 adds
+- Ted Hurst III (WR-TB) — 163,116 adds
+- Raheim Sanders (RB-CLE) — 161,240 adds
+- Quentin Johnston (WR-LAC) — 95,620 adds
+- Tyler Higbee (TE-LAR) — 73,521 adds
+- Emanuel Wilson (RB-SEA) — 65,862 adds
+- Pat Bryant (WR-DEN) — 65,184 adds
+- Konata Mumpfield (WR-LAR) [Questionable] — 59,310 adds
+- Shedeur Sanders (QB-CLE) — 58,880 adds
+- Tampa Bay Buccaneers (DEF-TB) — 58,265 adds
+- Matthew Stafford (QB-LAR) — 51,714 adds
+- Jonnu Smith (TE-GB) — 48,454 adds
+- Isiah Pacheco (RB-DET) [Questionable] — 45,704 adds
+- Omar Cooper Jr. (WR-NYJ) — 44,232 adds
+- Khalil Shakir (WR-BUF) — 42,768 adds
+- Geno Smith (QB-NYJ) — 40,260 adds
+- New York Jets (DEF-NYJ) — 39,706 adds
+- Justice Hill (RB-BAL) — 39,510 adds
+- Jacory Croskey-Merritt (RB-WAS) — 36,936 adds
+- Kaelon Black (RB-SF) — 34,972 adds
 
 ## League transactions this week
 - free_agent (complete) Gradient Ascent: +[Kaytron Allen (RB-MIA)] -[Jerry Jeudy (WR-CLE)]
