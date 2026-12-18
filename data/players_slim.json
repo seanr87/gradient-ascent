@@ -7564,8 +7564,8 @@
   "pos": "WR",
   "team": "SF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Shoulder"
  },
  "8820": {
   "name": "Troy Hairston",
@@ -10220,8 +10220,8 @@
   "pos": "WR",
   "team": "SF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Achilles"
  },
  "7562": {
   "name": "Tutu Atwell",
