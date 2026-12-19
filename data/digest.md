@@ -1,10 +1,10 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-18 15:19 UTC · NFL week 15 (regular)
+Pulled: 2026-12-19 17:28 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
 - Audric Estime (RB-NO) (STARTER)
-- Bucky Irving (RB-TB) [Questionable]
+- Bucky Irving (RB-TB) [Out]
 - Pat Bryant (WR-DEN) (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Josh Williams (RB-TB) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-18 15:19 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Josh Williams (RB-TB) — 620,082 adds
-- Tommy Tremble (TE-CAR) — 378,024 adds
-- Sean Tucker (RB-TB) — 291,339 adds
-- Washington Commanders (DEF-WAS) — 196,462 adds
-- Cade Otton (TE-TB) — 183,354 adds
-- Jason Sanders (K-NYJ) — 149,965 adds
-- Raheim Sanders (RB-CLE) — 122,104 adds
-- Ted Hurst III (WR-TB) — 112,566 adds
-- Emanuel Wilson (RB-SEA) — 108,810 adds
-- Konata Mumpfield (WR-LAR) — 80,298 adds
-- Quentin Johnston (WR-LAC) — 72,093 adds
-- Shedeur Sanders (QB-CLE) — 59,640 adds
-- Tyler Higbee (TE-LAR) — 58,023 adds
-- Tampa Bay Buccaneers (DEF-TB) — 55,405 adds
-- Pat Bryant (WR-DEN) — 54,080 adds
-- Matthew Stafford (QB-LAR) — 51,849 adds
-- Geno Smith (QB-NYJ) — 42,016 adds
-- New York Jets (DEF-NYJ) — 40,532 adds
-- Jonnu Smith (TE-GB) — 36,967 adds
-- Kaelon Black (RB-SF) — 36,967 adds
-- Khalil Shakir (WR-BUF) — 36,045 adds
-- Omar Cooper Jr. (WR-NYJ) — 34,920 adds
-- Quinn Ewers (QB-JAX) — 33,759 adds
-- Jacory Croskey-Merritt (RB-WAS) — 32,472 adds
-- Justice Hill (RB-BAL) — 32,265 adds
+- Raheim Sanders (RB-CLE) — 413,760 adds
+- Tommy Tremble (TE-CAR) — 248,624 adds
+- Josh Williams (RB-TB) — 196,344 adds
+- Quinn Ewers (QB-JAX) — 105,435 adds
+- Sean Tucker (RB-TB) — 88,965 adds
+- Emanuel Wilson (RB-SEA) — 81,441 adds
+- Jason Sanders (K-NYJ) — 61,060 adds
+- Washington Commanders (DEF-WAS) — 59,521 adds
+- Ted Hurst III (WR-TB) — 54,354 adds
+- Cade Otton (TE-TB) — 48,408 adds
+- Shedeur Sanders (QB-CLE) — 46,512 adds
+- Dylan Sampson (RB-CLE) — 38,565 adds
+- Konata Mumpfield (WR-LAR) — 38,439 adds
+- Seth McGowan (RB-IND) — 37,216 adds
+- Matthew Stafford (QB-LAR) — 28,764 adds
+- Pat Bryant (WR-DEN) — 25,968 adds
+- Houston Texans (DEF-HOU) — 24,135 adds
+- Geno Smith (QB-NYJ) — 23,632 adds
+- Tyler Higbee (TE-LAR) — 23,157 adds
+- Brandon McManus (K-LAR) — 21,976 adds
+- Spencer Rattler (QB-NO) — 20,120 adds
+- Tampa Bay Buccaneers (DEF-TB) — 18,620 adds
+- Jacory Croskey-Merritt (RB-WAS) — 18,252 adds
+- Justice Hill (RB-BAL) — 17,694 adds
+- Omar Cooper Jr. (WR-NYJ) — 17,392 adds
 
 ## League transactions this week
 - free_agent (complete) Umojan Protectorate: +[Harrison Wallace III (WR-ARI)] -[Mike Evans (WR-SF) [Out]]
