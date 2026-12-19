@@ -492,7 +492,7 @@
   "pos": "WR",
   "team": "BAL",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Knee"
  },
  "13295": {
@@ -4347,9 +4347,9 @@
   "name": "Brian Robinson Jr.",
   "pos": "RB",
   "team": "ATL",
-  "status": "Inactive",
-  "injury_status": "IR",
-  "injury_note": "Hamstring"
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "11060": {
   "name": "Robert Burns",
@@ -5619,7 +5619,7 @@
   "name": "Will Mallory",
   "pos": "TE",
   "team": "IND",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "IR",
   "injury_note": "Hamstring"
  },
@@ -6459,8 +6459,8 @@
   "name": "Dyami Brown",
   "pos": "WR",
   "team": "WAS",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Knee"
  },
  "13422": {
@@ -11180,8 +11180,8 @@
   "pos": "QB",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "6490": {
   "name": "Mik'Quan Deane",
@@ -11476,7 +11476,7 @@
   "pos": "WR",
   "team": "DET",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Abdomen"
  },
  "9493": {
@@ -17659,8 +17659,8 @@
   "name": "Feleipe Franks",
   "pos": "TE",
   "team": "CAR",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Wrist"
  },
  "11204": {
@@ -18308,8 +18308,8 @@
   "pos": "RB",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "5117": {
   "name": "Jordan Thomas",
@@ -20076,8 +20076,8 @@
   "pos": "RB",
   "team": "KC",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "5224": {
   "name": "Taj Williams",
@@ -23708,8 +23708,8 @@
   "pos": "RB",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "1330": {
   "name": "Junior Hemingway",
@@ -24227,9 +24227,9 @@
   "name": "Malik Willis",
   "pos": "QB",
   "team": "MIA",
-  "status": "Inactive",
-  "injury_status": "IR",
-  "injury_note": "Groin"
+  "status": "Active",
+  "injury_status": null,
+  "injury_note": null
  },
  "5201": {
   "name": "Terry Swanson",
@@ -26891,9 +26891,9 @@
   "name": "Hayden Large",
   "pos": "TE",
   "team": "CHI",
-  "status": "Inactive",
-  "injury_status": "IR",
-  "injury_note": "Undisclosed"
+  "status": "Active",
+  "injury_status": "Questionable",
+  "injury_note": "Abdomen"
  },
  "1397": {
   "name": "Brandon Bogotay",
@@ -28068,8 +28068,8 @@
   "pos": "K",
   "team": "BAL",
   "status": "Active",
-  "injury_status": "IR",
-  "injury_note": "Groin"
+  "injury_status": null,
+  "injury_note": null
  },
  "7319": {
   "name": "Jeff Cotton",
@@ -30268,8 +30268,8 @@
   "pos": "QB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "13011": {
   "name": "Brennan Presley",
@@ -31148,8 +31148,8 @@
   "pos": "RB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "2838": {
   "name": "Trevor Harman",
@@ -31956,8 +31956,8 @@
   "pos": "WR",
   "team": "NO",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "4029": {
   "name": "Dalvin Cook",
