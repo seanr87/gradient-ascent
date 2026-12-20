@@ -34,8 +34,8 @@
 | Slot | Player | Acquired |
 |------|--------|----------|
 | QB | Jayden Daniels | Draft (R5, pick 55) |
+| RB | Kaytron Allen | Wk 15 (free agent) |
 | RB | Josh Williams | Wk 15 (free agent) |
-| RB | Audric Estime | Wk 14 (free agent) |
 | WR | CeeDee Lamb | Draft (R2, pick 18) |
 | WR | Pat Bryant | Wk 13 (waiver claim) |
 | FLEX | Konata Mumpfield | Wk 11 (waiver claim) |
@@ -43,8 +43,8 @@
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Carolina | Wk 13 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
+| BN | Audric Estime | Wk 14 (free agent) |
 | BN | Bucky Irving | Draft (R3, pick 31) |
-| BN | Kaytron Allen | Wk 15 (free agent) |
 | BN | Caleb Douglas | Wk 12 (free agent) |
 | BN | Ted Hurst III | Wk 15 (free agent) |
 <!-- ROSTER:END -->

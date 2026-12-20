@@ -1,16 +1,16 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-20 14:01 UTC · NFL week 15 (regular)
+Pulled: 2026-12-20 16:12 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
-- Audric Estime (RB-NO) (STARTER)
+- Audric Estime (RB-NO)
 - Bucky Irving (RB-TB) [Out]
 - Pat Bryant (WR-DEN) (STARTER)
 - Konata Mumpfield (WR-LAR) (STARTER)
 - Josh Williams (RB-TB) (STARTER)
 - Caleb Douglas (WR-MIA)
 - Ted Hurst III (WR-TB)
-- Kaytron Allen (RB-MIA)
+- Kaytron Allen (RB-MIA) (STARTER)
 - Marcus Mariota (QB-WAS)
 - CeeDee Lamb (WR-DAL) (STARTER)
 - Tyler Bass (K-BUF) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-20 14:01 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 317,200 adds
-- Tommy Tremble (TE-CAR) — 215,556 adds
-- Emanuel Wilson (RB-SEA) — 142,911 adds
-- Josh Williams (RB-TB) — 84,735 adds
-- Washington Commanders (DEF-WAS) — 79,261 adds
-- Jason Sanders (K-NYJ) — 67,315 adds
-- Sean Tucker (RB-TB) — 61,857 adds
-- Quinn Ewers (QB-JAX) — 60,291 adds
-- Shedeur Sanders (QB-CLE) — 49,808 adds
-- Ted Hurst III (WR-TB) — 49,776 adds
-- Cade Otton (TE-TB) — 47,484 adds
-- Brandon McManus (K-LAR) — 34,608 adds
-- Seth McGowan (RB-IND) — 33,320 adds
-- Konata Mumpfield (WR-LAR) — 28,719 adds
-- Houston Texans (DEF-HOU) — 26,080 adds
-- Tyler Higbee (TE-LAR) — 26,073 adds
-- Caleb Douglas (WR-MIA) — 25,720 adds
-- Pat Bryant (WR-DEN) — 24,328 adds
-- Tampa Bay Buccaneers (DEF-TB) — 22,120 adds
-- Spencer Rattler (QB-NO) — 21,872 adds
-- Matthew Stafford (QB-LAR) — 21,330 adds
-- Khalil Shakir (WR-BUF) — 20,205 adds
-- Cleveland Browns (DEF-CLE) — 18,431 adds
-- Jacory Croskey-Merritt (RB-WAS) — 18,009 adds
-- Anthony Gould (WR-IND) — 17,752 adds
+- Raheim Sanders (RB-CLE) — 318,368 adds
+- Tommy Tremble (TE-CAR) — 219,764 adds
+- Emanuel Wilson (RB-SEA) — 147,177 adds
+- Josh Williams (RB-TB) — 86,202 adds
+- Washington Commanders (DEF-WAS) — 82,285 adds
+- Jason Sanders (K-NYJ) — 76,115 adds
+- Sean Tucker (RB-TB) — 62,226 adds
+- Quinn Ewers (QB-JAX) — 59,616 adds
+- Ted Hurst III (WR-TB) — 53,400 adds
+- Shedeur Sanders (QB-CLE) — 52,288 adds
+- Cade Otton (TE-TB) — 49,272 adds
+- Brandon McManus (K-LAR) — 44,216 adds
+- Seth McGowan (RB-IND) — 33,816 adds
+- Konata Mumpfield (WR-LAR) — 30,609 adds
+- Caleb Douglas (WR-MIA) — 28,296 adds
+- Tyler Higbee (TE-LAR) — 27,621 adds
+- Houston Texans (DEF-HOU) — 27,505 adds
+- Pat Bryant (WR-DEN) — 24,904 adds
+- Tampa Bay Buccaneers (DEF-TB) — 23,020 adds
+- Spencer Rattler (QB-NO) — 22,888 adds
+- Matthew Stafford (QB-LAR) — 22,329 adds
+- Khalil Shakir (WR-BUF) — 20,970 adds
+- Tyler Allgeier (RB-ARI) — 19,230 adds
+- Cleveland Browns (DEF-CLE) — 19,180 adds
+- Anthony Gould (WR-IND) — 18,382 adds
 
 ## League transactions this week
 - free_agent (complete) Umojan Protectorate: +[Harrison Wallace III (WR-ARI)] -[Mike Evans (WR-SF) [Out]]
