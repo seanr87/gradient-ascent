@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-20 16:12 UTC · NFL week 15 (regular)
+Pulled: 2026-12-20 17:20 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,36 +51,36 @@ Pulled: 2026-12-20 16:12 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Raheim Sanders (RB-CLE) — 318,368 adds
-- Tommy Tremble (TE-CAR) — 219,764 adds
-- Emanuel Wilson (RB-SEA) — 147,177 adds
-- Josh Williams (RB-TB) — 86,202 adds
-- Washington Commanders (DEF-WAS) — 82,285 adds
-- Jason Sanders (K-NYJ) — 76,115 adds
-- Sean Tucker (RB-TB) — 62,226 adds
-- Quinn Ewers (QB-JAX) — 59,616 adds
-- Ted Hurst III (WR-TB) — 53,400 adds
-- Shedeur Sanders (QB-CLE) — 52,288 adds
-- Cade Otton (TE-TB) — 49,272 adds
-- Brandon McManus (K-LAR) — 44,216 adds
-- Seth McGowan (RB-IND) — 33,816 adds
-- Konata Mumpfield (WR-LAR) — 30,609 adds
-- Caleb Douglas (WR-MIA) — 28,296 adds
-- Tyler Higbee (TE-LAR) — 27,621 adds
-- Houston Texans (DEF-HOU) — 27,505 adds
-- Pat Bryant (WR-DEN) — 24,904 adds
-- Tampa Bay Buccaneers (DEF-TB) — 23,020 adds
-- Spencer Rattler (QB-NO) — 22,888 adds
-- Matthew Stafford (QB-LAR) — 22,329 adds
-- Khalil Shakir (WR-BUF) — 20,970 adds
-- Tyler Allgeier (RB-ARI) — 19,230 adds
-- Cleveland Browns (DEF-CLE) — 19,180 adds
-- Anthony Gould (WR-IND) — 18,382 adds
+- Raheim Sanders (RB-CLE) — 348,688 adds
+- Tommy Tremble (TE-CAR) — 241,272 adds
+- Emanuel Wilson (RB-SEA) — 152,793 adds
+- Jason Sanders (K-NYJ) — 111,545 adds
+- Josh Williams (RB-TB) — 97,227 adds
+- Washington Commanders (DEF-WAS) — 89,838 adds
+- Brandon McManus (K-LAR) — 83,400 adds
+- Sean Tucker (RB-TB) — 68,184 adds
+- Quinn Ewers (QB-JAX) — 66,240 adds
+- Shedeur Sanders (QB-CLE) — 60,936 adds
+- Ted Hurst III (WR-TB) — 59,574 adds
+- Cade Otton (TE-TB) — 55,122 adds
+- Seth McGowan (RB-IND) — 37,720 adds
+- Trey Smack (K-GB) — 36,204 adds
+- Konata Mumpfield (WR-LAR) — 33,615 adds
+- Caleb Douglas (WR-MIA) — 32,976 adds
+- Tyler Higbee (TE-LAR) — 31,410 adds
+- Houston Texans (DEF-HOU) — 30,225 adds
+- Pat Bryant (WR-DEN) — 26,640 adds
+- Spencer Rattler (QB-NO) — 25,712 adds
+- Matt Gay (K-LV) — 25,170 adds
+- Matthew Stafford (QB-LAR) — 24,993 adds
+- Tampa Bay Buccaneers (DEF-TB) — 24,645 adds
+- Tyler Allgeier (RB-ARI) — 22,230 adds
+- Khalil Shakir (WR-BUF) — 21,861 adds
 
 ## League transactions this week
 - free_agent (complete) Umojan Protectorate: +[Harrison Wallace III (WR-ARI)] -[Mike Evans (WR-SF) [Out]]
 - free_agent (complete) Lost in the Land of Love: +[Emanuel Wilson (RB-SEA)] -[Pat Freiermuth (TE-PIT)]
 - free_agent (complete) Gradient Ascent: +[Kaytron Allen (RB-MIA)] -[Jerry Jeudy (WR-CLE)]
-- free_agent (complete) Gradient Ascent: +[Josh Williams (RB-TB)] -[Darren Waller (TE-CAR) [Doubtful]]
-- free_agent (complete) Gradient Ascent: +[Ted Hurst III (WR-TB)] -[Ollie Gordon II (RB-MIA) [Questionable]]
+- free_agent (complete) Gradient Ascent: +[Josh Williams (RB-TB)] -[Darren Waller (TE-CAR) [Out]]
+- free_agent (complete) Gradient Ascent: +[Ted Hurst III (WR-TB)] -[Ollie Gordon II (RB-MIA) [Out]]
 - free_agent (complete) The Wizard’s Apprentice: +[Geno Smith (QB-NYJ)] -[Matt Gay (K-LV)]
