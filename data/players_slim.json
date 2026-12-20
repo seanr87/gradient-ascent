@@ -164,8 +164,8 @@
   "pos": "RB",
   "team": "CHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "6137": {
   "name": "Tommy Sweeney",
@@ -394,7 +394,7 @@
  "11439": {
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": null,
+  "team": "LAC",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -491,7 +491,7 @@
   "name": "Devontez Walker",
   "pos": "WR",
   "team": "BAL",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "IR",
   "injury_note": "Knee"
  },
@@ -1724,8 +1724,8 @@
   "pos": "QB",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "5052": {
   "name": "Ronald Jones",
@@ -7188,8 +7188,8 @@
   "pos": "QB",
   "team": "CHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "6469": {
   "name": "Davis Koppenhaver",
@@ -11980,8 +11980,8 @@
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Oblique"
  },
  "12540": {
   "name": "Chimere Dike",
@@ -12372,8 +12372,8 @@
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Shoulder"
  },
  "8778": {
   "name": "Justin Rigg",
@@ -15916,8 +15916,8 @@
   "pos": "WR",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Back"
  },
  "2918": {
   "name": "Demetrius Wilson",
@@ -24228,8 +24228,8 @@
   "pos": "QB",
   "team": "MIA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Groin"
  },
  "5201": {
   "name": "Terry Swanson",
@@ -26892,8 +26892,8 @@
   "pos": "TE",
   "team": "CHI",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Abdomen"
+  "injury_status": null,
+  "injury_note": null
  },
  "1397": {
   "name": "Brandon Bogotay",
@@ -27748,8 +27748,8 @@
   "pos": "WR",
   "team": "BUF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "8127": {
   "name": "Charlie Kolar",
@@ -28068,8 +28068,8 @@
   "pos": "K",
   "team": "BAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Groin"
  },
  "7319": {
   "name": "Jeff Cotton",
@@ -31148,8 +31148,8 @@
   "pos": "RB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Concussion"
  },
  "2838": {
   "name": "Trevor Harman",
