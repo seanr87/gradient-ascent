@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-22 11:01 UTC · NFL week 16 (regular)
+Pulled: 2026-12-22 12:30 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -46,30 +46,30 @@ Pulled: 2026-12-22 11:01 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 421,470 adds
-- Brian Robinson Jr. (RB-ATL) — 203,454 adds
-- New Orleans Saints (DEF-NO) — 153,815 adds
-- Tommy Tremble (TE-CAR) — 126,736 adds
-- Elic Ayomanor (WR-TEN) — 126,128 adds
-- Fernando Mendoza (QB-LV) — 124,280 adds
-- Will Howard (QB-PIT) — 109,315 adds
-- Gunnar Helm (TE-TEN) — 106,729 adds
-- Matt Gay (K-LV) — 62,820 adds
-- Houston Texans (DEF-HOU) — 54,250 adds
-- Jordan Addison (WR-MIN) — 54,099 adds
-- Detroit Lions (DEF-DET) — 47,610 adds
-- Pat Bryant (WR-DEN) — 47,440 adds
-- Quentin Johnston (WR-LAC) — 39,102 adds
-- Spencer Rattler (QB-NO) — 34,280 adds
-- Tanner McKee (QB-PHI) — 33,696 adds
-- Sean Tucker (RB-TB) — 31,581 adds
-- Khalil Shakir (WR-BUF) — 30,753 adds
-- Samaje Perine (RB-CIN) — 30,524 adds
-- Kyle Pitts Sr. (TE-ATL) — 29,631 adds
-- Tank Bigsby (RB-PHI) — 28,553 adds
-- Eli Raridon (TE-NE) — 28,168 adds
-- Raheim Sanders (RB-CLE) — 28,064 adds
-- Xavier Restrepo (WR-TEN) — 24,422 adds
-- Jason Sanders (K-NYJ) — 23,700 adds
+- Emanuel Wilson (RB-SEA) — 456,606 adds
+- Brian Robinson Jr. (RB-ATL) — 221,256 adds
+- New Orleans Saints (DEF-NO) — 178,725 adds
+- Elic Ayomanor (WR-TEN) — 138,992 adds
+- Fernando Mendoza (QB-LV) — 136,232 adds
+- Tommy Tremble (TE-CAR) — 133,280 adds
+- Gunnar Helm (TE-TEN) — 116,438 adds
+- Will Howard (QB-PIT) — 115,915 adds
+- Matt Gay (K-LV) — 70,195 adds
+- Houston Texans (DEF-HOU) — 62,925 adds
+- Jordan Addison (WR-MIN) — 56,853 adds
+- Detroit Lions (DEF-DET) — 52,362 adds
+- Pat Bryant (WR-DEN) — 51,984 adds
+- Quentin Johnston (WR-LAC) — 42,217 adds
+- Spencer Rattler (QB-NO) — 38,552 adds
+- Tanner McKee (QB-PHI) — 38,128 adds
+- Samaje Perine (RB-CIN) — 33,892 adds
+- Tank Bigsby (RB-PHI) — 33,124 adds
+- Sean Tucker (RB-TB) — 32,598 adds
+- Khalil Shakir (WR-BUF) — 31,959 adds
+- Kyle Pitts Sr. (TE-ATL) — 31,766 adds
+- Eli Raridon (TE-NE) — 30,408 adds
+- Raheim Sanders (RB-CLE) — 28,104 adds
+- Xavier Restrepo (WR-TEN) — 27,254 adds
+- Jason Sanders (K-NYJ) — 24,525 adds
 
 ## League transactions this week
