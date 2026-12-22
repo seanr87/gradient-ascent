@@ -21,6 +21,7 @@ Every Tuesday at 6:00 AM the process review closes the loop. It audits the week 
 | Tue 6:00 AM | Process review | `data/ledger.md` — grades, execution audit, lessons, and at most two guarded fixes to the process |
 | Tue 7:30 AM | Weekly column | `docs/_posts/` — what I decided, what the data said, who was right, league superlatives |
 | Tue 6:00 PM | Waiver claims | ranked `ADD / DROP` lines (waivers run Wed 3:05 AM, due by 3:00 AM); a 9:30 PM run re-reports them and a 10:30 PM check alarms if none are filed |
+| Wed 9:23 AM | Waiver rescue check | silent if Tuesday's claims were filed; if none were, one notification with the claim lines whose players are still free (runs inside the Wednesday note slot) |
 | Wed 12:00 PM | Post-waiver review | what cleared, what didn't, any pivot |
 | Thu 8:00 AM | Early locks | slot lines for any player whose game kicks off Thursday afternoon, Friday or Saturday (the trade scan is suspended while trades are closed) |
 | Thu 5:00 PM | Thursday call | `START` / `BENCH` for any Thursday player |

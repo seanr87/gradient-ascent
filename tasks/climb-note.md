@@ -26,10 +26,12 @@ The line goes here.
 
 Nothing else in the file. Never edit or delete an existing note.
 
-## Extra duties on two slots (added 2026-12-08)
+## Extra duties on three slots (added 2026-12-08 and 2026-12-22)
 The **Monday 8:12 AM** slot (`trig_01JysbKd4yNFPadzQyYs5cus`) also carries out `tasks/climb-mon-league-chat.md` in full after writing its note, in the same run: it writes the week's chat decision file, updates the ledger's `## State` as that task says, commits per that task (`Week NN league chat: <target>`, a separate commit from the note), and sends that task's push notification. If the chat file for the week already exists, it does not write a second one. The note itself is unchanged by this.
 
-The **Sunday 11:11 AM** slot (`trig_01XcGx7hFbKeZ1ygN7iD5kC2`) also carries out `tasks/climb-sun-lineup-check.md` after writing its note, in the same run: it compares the nine in this week's Sunday lineup file to the starters in the digest it just refreshed and notifies only if they differ. The note itself is unchanged by this; write it first, then do the check, then commit once with the check's finding appended to the commit message as that file says. Every other slot ignores this section; the eight remaining slots write a note and nothing else.
+The **Sunday 11:11 AM** slot (`trig_01XcGx7hFbKeZ1ygN7iD5kC2`) also carries out `tasks/climb-sun-lineup-check.md` after writing its note, in the same run: it compares the nine in this week's Sunday lineup file to the starters in the digest it just refreshed and notifies only if they differ. The note itself is unchanged by this; write it first, then do the check, then commit once with the check's finding appended to the commit message as that file says. The **Wednesday 9:23 AM** slot (`trig_01J6B316LXhQzTYTY9iuNRUe`) also carries out `tasks/climb-wed-waiver-rescue.md` after writing its note, in the same run (added 2026-12-22): if the week's Tuesday claims file has claims and the leg log shows none filed from roster 8, it notifies with the claim lines whose players are still free; otherwise it stays silent. Write the note first, then do the check, then commit once with the check's finding appended to the commit message as that file says.
+
+Every other slot ignores this section; the seven remaining slots write a note and nothing else.
 
 ## Committing and reporting
 Commit message: `Note: <the line, truncated to 60 characters>`. Push per COMMON.md. This task writes no decision file and does not touch `data/ledger.md`. There is no deadline and no clipboard, so the run's final output is exactly two things and nothing else: the line in a code fence, and the link https://seanr87.github.io/gradient-ascent/notes/. The push notification is the line itself.
