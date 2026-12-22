@@ -1248,7 +1248,7 @@
   "injury_note": null
  },
  "8116": {
-  "name": "Pierre Strong Jr.",
+  "name": "Pierre Strong",
   "pos": "RB",
   "team": "PIT",
   "status": "Active",
@@ -3060,8 +3060,8 @@
   "pos": "K",
   "team": "KC",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "6402": {
   "name": "Steven Sims",
@@ -7140,8 +7140,8 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "7539": {
   "name": "Gerrid Doaks",
@@ -7436,8 +7436,8 @@
   "pos": "TE",
   "team": "PHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "11618": {
   "name": "Jalen McMillan",
@@ -9364,8 +9364,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Doubtful",
+  "injury_note": "Undisclosed"
  },
  "7694": {
   "name": "Tommy Tremble",
@@ -11515,9 +11515,9 @@
   "name": "Drew Stevens",
   "pos": "K",
   "team": "WAS",
-  "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "status": "Inactive",
+  "injury_status": "IR",
+  "injury_note": "Hamstring"
  },
  "10226": {
   "name": "Andrei Iosivas",
@@ -15948,8 +15948,8 @@
   "pos": "QB",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ribs"
+  "injury_status": null,
+  "injury_note": null
  },
  "8433": {
   "name": "Cade Brewer",
@@ -16716,8 +16716,8 @@
   "pos": "WR",
   "team": "TB",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Leg"
+  "injury_status": "Out",
+  "injury_note": "Ankle"
  },
  "1105": {
   "name": "Dwayne Allen",
@@ -20354,7 +20354,7 @@
  "13962": {
   "name": "Cameron Dorner",
   "pos": "WR",
-  "team": null,
+  "team": "TEN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -23204,8 +23204,8 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hip"
  },
  "8019": {
   "name": "Devontres Dukes",
@@ -25028,8 +25028,8 @@
   "pos": "QB",
   "team": "KC",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "2593": {
   "name": "Antwan Goodley",
@@ -29540,7 +29540,7 @@
   "pos": "QB",
   "team": "PIT",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Hamstring"
  },
  "12026": {
@@ -29980,8 +29980,8 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Abdomen"
  },
  "110": {
   "name": "Stephen Gostkowski",
@@ -33842,7 +33842,7 @@
  "7922": {
   "name": "Riley Patterson",
   "pos": "K",
-  "team": null,
+  "team": "WAS",
   "status": "Active",
   "injury_status": null,
   "injury_note": null

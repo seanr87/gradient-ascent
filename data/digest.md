@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-21 13:12 UTC · NFL week 15 (regular)
+Pulled: 2026-12-22 01:08 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-21 13:12 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Tommy Tremble (TE-CAR) — 204,516 adds
-- Raheim Sanders (RB-CLE) — 183,128 adds
-- Emanuel Wilson (RB-SEA) — 165,834 adds
-- Jason Sanders (K-NYJ) — 93,050 adds
-- Brandon McManus (K-LAR) — 83,176 adds
-- Fernando Mendoza (QB-LV) — 71,912 adds
-- Brian Robinson Jr. (RB-ATL) — 66,012 adds
-- Gunnar Helm (TE-TEN) — 61,859 adds
-- Elic Ayomanor (WR-TEN) — 61,604 adds
-- Sean Tucker (RB-TB) — 59,616 adds
-- New Orleans Saints (DEF-NO) — 58,360 adds
-- Josh Williams (RB-TB) — 48,501 adds
-- Pat Bryant (WR-DEN) — 41,888 adds
-- Jordan Addison (WR-MIN) — 41,400 adds
-- Matt Gay (K-LV) — 38,860 adds
-- Washington Commanders (DEF-WAS) — 37,940 adds
-- Khalil Shakir (WR-BUF) — 37,647 adds
-- Tyler Higbee (TE-LAR) — 35,307 adds
-- Konata Mumpfield (WR-LAR) — 34,947 adds
-- Detroit Lions (DEF-DET) — 34,515 adds
-- Trey Smack (K-GB) — 34,208 adds
-- Houston Texans (DEF-HOU) — 34,110 adds
-- Ted Hurst III (WR-TB) — 33,012 adds
-- Shedeur Sanders (QB-CLE) — 30,352 adds
-- Seth McGowan (RB-IND) — 29,112 adds
+- Emanuel Wilson (RB-SEA) — 256,878 adds
+- Brian Robinson Jr. (RB-ATL) — 113,760 adds
+- Tommy Tremble (TE-CAR) — 112,876 adds
+- Fernando Mendoza (QB-LV) — 85,216 adds
+- Elic Ayomanor (WR-TEN) — 80,760 adds
+- New Orleans Saints (DEF-NO) — 80,130 adds
+- Gunnar Helm (TE-TEN) — 76,230 adds
+- Will Howard (QB-PIT) — 69,735 adds
+- Jordan Addison (WR-MIN) — 49,689 adds
+- Raheim Sanders (RB-CLE) — 37,960 adds
+- Matt Gay (K-LV) — 37,865 adds
+- Detroit Lions (DEF-DET) — 37,674 adds
+- Pat Bryant (WR-DEN) — 34,624 adds
+- Sean Tucker (RB-TB) — 30,807 adds
+- Khalil Shakir (WR-BUF) — 30,393 adds
+- Houston Texans (DEF-HOU) — 29,080 adds
+- Quentin Johnston (WR-LAC) — 26,509 adds
+- Kyle Pitts Sr. (TE-ATL) — 21,756 adds
+- Jason Sanders (K-NYJ) — 20,655 adds
+- Spencer Rattler (QB-NO) — 20,272 adds
+- Braelon Allen (RB-NYJ) — 20,076 adds
+- Tanner McKee (QB-PHI) — 16,576 adds
+- Isaac TeSlaa (WR-DET) — 15,392 adds
+- Colby Parkinson (TE-LAR) — 14,946 adds
+- Samaje Perine (RB-CIN) — 14,892 adds
 
 ## League transactions this week
 - free_agent (complete) Playful Secrets: +[Wil Lutz (K-DEN)] -[Chris Boswell (K-PIT) [Out]]
