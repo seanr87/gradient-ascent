@@ -1572,8 +1572,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "7274": {
   "name": "Tyler Simmons",
@@ -3692,8 +3692,8 @@
   "pos": "TE",
   "team": "MIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Chest"
  },
  "3920": {
   "name": "Harvey Binford",
@@ -8036,8 +8036,8 @@
   "pos": "WR",
   "team": "GB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Quadriceps"
  },
  "8211": {
   "name": "Tyrion Davis-Price",
@@ -13587,8 +13587,8 @@
   "name": "Teagan Quitoriano",
   "pos": "TE",
   "team": "ARI",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Hamstring"
  },
  "9223": {
@@ -21148,8 +21148,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "7522": {
   "name": "Hunter Thedford",
@@ -23004,8 +23004,8 @@
   "pos": "RB",
   "team": "MIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "4515": {
   "name": "B.J. Johnson",
@@ -26508,8 +26508,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Lower Body"
  },
  "2928": {
   "name": "John Peters",
@@ -30068,8 +30068,8 @@
   "pos": "WR",
   "team": null,
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Quadriceps"
+  "injury_status": null,
+  "injury_note": null
  },
  "1466": {
   "name": "Travis Kelce",
