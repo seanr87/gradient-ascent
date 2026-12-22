@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-22 03:52 UTC · NFL week 15 (regular)
+Pulled: 2026-12-22 11:01 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -18,7 +18,7 @@ Pulled: 2026-12-22 03:52 UTC · NFL week 15 (regular)
 - Carolina Panthers (DEF-CAR) (STARTER)
 
 ## My matchup this week
-- Opponent: Princess Donut's Court
+- Opponent: Lost in the Land of Love
 
 ## Standings (W-L, points for)
 1. Umojan Protectorate — 10-4, 1802.89 PF, waiver #9
@@ -34,55 +34,42 @@ Pulled: 2026-12-22 03:52 UTC · NFL week 15 (regular)
 11. TheTroubles — 5-9, 1532.74 PF, waiver #2
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
-## This week's matchups (week 15)
+## This week's matchups (week 16)
+- Lost in the Land of Love 0.00, Playful Secrets 0.00, What can Brown do for u? 0.00, The Butker Jihad 0.00, Umojan Protectorate 0.00, TheTroubles 0.00, Sea Squirts 0.00, Gradient Ascent 0.00, Two Dumb Jaylens  0.00, Princess Donut's Court 0.00, The Wizard’s Apprentice 0.00, CorneliusJones 0.00
+
+## Last week's results (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
 - Sea Squirts 115.48 — Playful Secrets 96.23
 - Two Dumb Jaylens  119.75 — The Wizard’s Apprentice 114.45
-- Princess Donut's Court 157.19 — Gradient Ascent 82.48
+- Princess Donut's Court 158.19 — Gradient Ascent 82.48
 - CorneliusJones 124.63 — What can Brown do for u? 112.59
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
-## Last week's results (week 14)
-- Princess Donut's Court 90.13 — The Butker Jihad 81.95
-- Playful Secrets 157.99 — Umojan Protectorate 130.80
-- Two Dumb Jaylens  141.28 — Lost in the Land of Love 132.74
-- TheTroubles 163.59 — CorneliusJones 120.03
-- The Wizard’s Apprentice 151.14 — Sea Squirts 118.58
-- Gradient Ascent 96.76 — What can Brown do for u? 84.31
-
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 290,628 adds
-- Brian Robinson Jr. (RB-ATL) — 134,076 adds
-- Tommy Tremble (TE-CAR) — 110,296 adds
-- Fernando Mendoza (QB-LV) — 86,008 adds
-- Elic Ayomanor (WR-TEN) — 85,800 adds
-- New Orleans Saints (DEF-NO) — 84,560 adds
-- Will Howard (QB-PIT) — 83,050 adds
-- Gunnar Helm (TE-TEN) — 79,051 adds
-- Jordan Addison (WR-MIN) — 47,610 adds
-- Matt Gay (K-LV) — 40,295 adds
-- Detroit Lions (DEF-DET) — 39,852 adds
-- Pat Bryant (WR-DEN) — 35,696 adds
-- Raheim Sanders (RB-CLE) — 32,632 adds
-- Houston Texans (DEF-HOU) — 30,725 adds
-- Sean Tucker (RB-TB) — 29,988 adds
-- Khalil Shakir (WR-BUF) — 28,845 adds
-- Quentin Johnston (WR-LAC) — 28,476 adds
-- Kyle Pitts Sr. (TE-ATL) — 21,819 adds
-- Spencer Rattler (QB-NO) — 21,216 adds
-- Jason Sanders (K-NYJ) — 20,820 adds
-- Tanner McKee (QB-PHI) — 19,376 adds
-- Braelon Allen (RB-NYJ) — 18,644 adds
-- Samaje Perine (RB-CIN) — 17,552 adds
-- Isaac TeSlaa (WR-DET) — 16,496 adds
-- Xavier Restrepo (WR-TEN) — 14,952 adds
+- Emanuel Wilson (RB-SEA) — 421,470 adds
+- Brian Robinson Jr. (RB-ATL) — 203,454 adds
+- New Orleans Saints (DEF-NO) — 153,815 adds
+- Tommy Tremble (TE-CAR) — 126,736 adds
+- Elic Ayomanor (WR-TEN) — 126,128 adds
+- Fernando Mendoza (QB-LV) — 124,280 adds
+- Will Howard (QB-PIT) — 109,315 adds
+- Gunnar Helm (TE-TEN) — 106,729 adds
+- Matt Gay (K-LV) — 62,820 adds
+- Houston Texans (DEF-HOU) — 54,250 adds
+- Jordan Addison (WR-MIN) — 54,099 adds
+- Detroit Lions (DEF-DET) — 47,610 adds
+- Pat Bryant (WR-DEN) — 47,440 adds
+- Quentin Johnston (WR-LAC) — 39,102 adds
+- Spencer Rattler (QB-NO) — 34,280 adds
+- Tanner McKee (QB-PHI) — 33,696 adds
+- Sean Tucker (RB-TB) — 31,581 adds
+- Khalil Shakir (WR-BUF) — 30,753 adds
+- Samaje Perine (RB-CIN) — 30,524 adds
+- Kyle Pitts Sr. (TE-ATL) — 29,631 adds
+- Tank Bigsby (RB-PHI) — 28,553 adds
+- Eli Raridon (TE-NE) — 28,168 adds
+- Raheim Sanders (RB-CLE) — 28,064 adds
+- Xavier Restrepo (WR-TEN) — 24,422 adds
+- Jason Sanders (K-NYJ) — 23,700 adds
 
 ## League transactions this week
-- free_agent (complete) Playful Secrets: +[Wil Lutz (K-DEN)] -[Chris Boswell (K-PIT) [Out]]
-- free_agent (complete) Playful Secrets: +[Baker Mayfield (QB-TB)] -[Kaelon Black (RB-SF)]
-- free_agent (complete) Umojan Protectorate: +[Harrison Wallace III (WR-ARI)] -[Mike Evans (WR-SF) [Out]]
-- free_agent (complete) Lost in the Land of Love: +[Emanuel Wilson (RB-SEA)] -[Pat Freiermuth (TE-PIT)]
-- free_agent (complete) Gradient Ascent: +[Kaytron Allen (RB-MIA)] -[Jerry Jeudy (WR-CLE)]
-- free_agent (complete) Gradient Ascent: +[Josh Williams (RB-TB)] -[Darren Waller (TE-CAR) [Out]]
-- free_agent (complete) Gradient Ascent: +[Ted Hurst III (WR-TB)] -[Ollie Gordon II (RB-MIA) [Out]]
-- free_agent (complete) The Wizard’s Apprentice: +[Geno Smith (QB-NYJ)] -[Matt Gay (K-LV)]
