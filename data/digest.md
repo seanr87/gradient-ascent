@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-22 01:09 UTC · NFL week 15 (regular)
+Pulled: 2026-12-22 03:52 UTC · NFL week 15 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -36,11 +36,11 @@ Pulled: 2026-12-22 01:09 UTC · NFL week 15 (regular)
 
 ## This week's matchups (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
-- Sea Squirts 115.48 — Playful Secrets 86.03
+- Sea Squirts 115.48 — Playful Secrets 96.23
 - Two Dumb Jaylens  119.75 — The Wizard’s Apprentice 114.45
-- Princess Donut's Court 129.39 — Gradient Ascent 82.48
+- Princess Donut's Court 157.19 — Gradient Ascent 82.48
 - CorneliusJones 124.63 — What can Brown do for u? 112.59
-- TheTroubles 156.24 — The Butker Jihad 77.75
+- TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Last week's results (week 14)
 - Princess Donut's Court 90.13 — The Butker Jihad 81.95
@@ -51,31 +51,31 @@ Pulled: 2026-12-22 01:09 UTC · NFL week 15 (regular)
 - Gradient Ascent 96.76 — What can Brown do for u? 84.31
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 256,878 adds
-- Brian Robinson Jr. (RB-ATL) — 113,760 adds
-- Tommy Tremble (TE-CAR) — 112,876 adds
-- Fernando Mendoza (QB-LV) — 85,216 adds
-- Elic Ayomanor (WR-TEN) — 80,760 adds
-- New Orleans Saints (DEF-NO) — 80,130 adds
-- Gunnar Helm (TE-TEN) — 76,230 adds
-- Will Howard (QB-PIT) — 69,735 adds
-- Jordan Addison (WR-MIN) — 49,689 adds
-- Raheim Sanders (RB-CLE) — 37,960 adds
-- Matt Gay (K-LV) — 37,865 adds
-- Detroit Lions (DEF-DET) — 37,674 adds
-- Pat Bryant (WR-DEN) — 34,624 adds
-- Sean Tucker (RB-TB) — 30,807 adds
-- Khalil Shakir (WR-BUF) — 30,393 adds
-- Houston Texans (DEF-HOU) — 29,080 adds
-- Quentin Johnston (WR-LAC) — 26,509 adds
-- Kyle Pitts Sr. (TE-ATL) — 21,756 adds
-- Jason Sanders (K-NYJ) — 20,655 adds
-- Spencer Rattler (QB-NO) — 20,272 adds
-- Braelon Allen (RB-NYJ) — 20,076 adds
-- Tanner McKee (QB-PHI) — 16,576 adds
-- Isaac TeSlaa (WR-DET) — 15,392 adds
-- Colby Parkinson (TE-LAR) — 14,946 adds
-- Samaje Perine (RB-CIN) — 14,892 adds
+- Emanuel Wilson (RB-SEA) — 290,628 adds
+- Brian Robinson Jr. (RB-ATL) — 134,076 adds
+- Tommy Tremble (TE-CAR) — 110,296 adds
+- Fernando Mendoza (QB-LV) — 86,008 adds
+- Elic Ayomanor (WR-TEN) — 85,800 adds
+- New Orleans Saints (DEF-NO) — 84,560 adds
+- Will Howard (QB-PIT) — 83,050 adds
+- Gunnar Helm (TE-TEN) — 79,051 adds
+- Jordan Addison (WR-MIN) — 47,610 adds
+- Matt Gay (K-LV) — 40,295 adds
+- Detroit Lions (DEF-DET) — 39,852 adds
+- Pat Bryant (WR-DEN) — 35,696 adds
+- Raheim Sanders (RB-CLE) — 32,632 adds
+- Houston Texans (DEF-HOU) — 30,725 adds
+- Sean Tucker (RB-TB) — 29,988 adds
+- Khalil Shakir (WR-BUF) — 28,845 adds
+- Quentin Johnston (WR-LAC) — 28,476 adds
+- Kyle Pitts Sr. (TE-ATL) — 21,819 adds
+- Spencer Rattler (QB-NO) — 21,216 adds
+- Jason Sanders (K-NYJ) — 20,820 adds
+- Tanner McKee (QB-PHI) — 19,376 adds
+- Braelon Allen (RB-NYJ) — 18,644 adds
+- Samaje Perine (RB-CIN) — 17,552 adds
+- Isaac TeSlaa (WR-DET) — 16,496 adds
+- Xavier Restrepo (WR-TEN) — 14,952 adds
 
 ## League transactions this week
 - free_agent (complete) Playful Secrets: +[Wil Lutz (K-DEN)] -[Chris Boswell (K-PIT) [Out]]
