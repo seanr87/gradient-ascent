@@ -44,9 +44,9 @@
 | DEF | Carolina | Wk 13 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
 | BN | Audric Estime | Wk 14 (free agent) |
-| BN | Bucky Irving | Draft (R3, pick 31) |
-| BN | Caleb Douglas | Wk 12 (free agent) |
-| BN | Ted Hurst III | Wk 15 (free agent) |
+| BN | Braelon Allen | Wk 15 (waiver claim) |
+| BN | Brian Robinson Jr. | Wk 15 (waiver claim) |
+| BN | Jordan Addison | Wk 15 (waiver claim) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*
