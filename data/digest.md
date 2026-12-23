@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-23 02:32 UTC · NFL week 16 (regular)
+Pulled: 2026-12-23 03:34 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) [Questionable] (STARTER)
@@ -46,30 +46,30 @@ Pulled: 2026-12-23 02:32 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 1,072,980 adds
-- New Orleans Saints (DEF-NO) — 603,685 adds
-- Brian Robinson Jr. (RB-ATL) — 514,188 adds
-- Elic Ayomanor (WR-TEN) — 380,440 adds
-- Fernando Mendoza (QB-LV) — 345,208 adds
-- Gunnar Helm (TE-TEN) — 315,980 adds
-- Tommy Tremble (TE-CAR) — 220,332 adds
-- Houston Texans (DEF-HOU) — 211,015 adds
-- Samaje Perine (RB-CIN) [Questionable] — 198,380 adds
-- Matt Gay (K-LV) — 176,635 adds
-- Will Howard (QB-PIT) — 175,425 adds
-- Detroit Lions (DEF-DET) — 166,716 adds
-- Tank Bigsby (RB-PHI) — 158,641 adds
-- Tanner McKee (QB-PHI) — 131,704 adds
-- Pat Bryant (WR-DEN) — 131,312 adds
-- Spencer Rattler (QB-NO) — 105,360 adds
-- Jordan Addison (WR-MIN) — 96,615 adds
-- Quentin Johnston (WR-LAC) — 92,141 adds
-- Xavier Restrepo (WR-TEN) — 78,290 adds
-- Kyle Pitts Sr. (TE-ATL) — 67,424 adds
-- Eli Raridon (TE-NE) — 66,983 adds
-- Isaac TeSlaa (WR-DET) — 59,088 adds
-- Jake Bates (K-DET) — 56,456 adds
-- Justice Hill (RB-BAL) [Questionable] — 52,533 adds
-- Baltimore Ravens (DEF-BAL) — 52,032 adds
+- Emanuel Wilson (RB-SEA) — 1,122,696 adds
+- New Orleans Saints (DEF-NO) — 636,425 adds
+- Brian Robinson Jr. (RB-ATL) — 539,814 adds
+- Elic Ayomanor (WR-TEN) — 400,188 adds
+- Fernando Mendoza (QB-LV) — 359,856 adds
+- Gunnar Helm (TE-TEN) — 334,943 adds
+- Tommy Tremble (TE-CAR) — 226,324 adds
+- Houston Texans (DEF-HOU) — 221,510 adds
+- Samaje Perine (RB-CIN) [Questionable] — 208,592 adds
+- Matt Gay (K-LV) — 183,975 adds
+- Will Howard (QB-PIT) — 181,705 adds
+- Detroit Lions (DEF-DET) — 178,092 adds
+- Tank Bigsby (RB-PHI) — 172,053 adds
+- Tanner McKee (QB-PHI) — 139,616 adds
+- Pat Bryant (WR-DEN) — 135,448 adds
+- Spencer Rattler (QB-NO) — 110,720 adds
+- Jordan Addison (WR-MIN) — 98,901 adds
+- Quentin Johnston (WR-LAC) — 96,782 adds
+- Xavier Restrepo (WR-TEN) — 83,880 adds
+- Kyle Pitts Sr. (TE-ATL) — 69,657 adds
+- Eli Raridon (TE-NE) — 64,386 adds
+- Isaac TeSlaa (WR-DET) — 62,760 adds
+- Jake Bates (K-DET) — 59,040 adds
+- Justice Hill (RB-BAL) [Questionable] — 57,033 adds
+- Baltimore Ravens (DEF-BAL) — 54,963 adds
 
 ## League transactions this week
