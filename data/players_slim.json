@@ -7450,8 +7450,8 @@
  "13430": {
   "name": "RJ Maryland",
   "pos": "TE",
-  "team": null,
-  "status": "Inactive",
+  "team": "PIT",
+  "status": "Active",
   "injury_status": null,
   "injury_note": null
  },
@@ -16716,7 +16716,7 @@
   "pos": "WR",
   "team": "TB",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "1105": {
