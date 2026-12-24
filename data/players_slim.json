@@ -9364,8 +9364,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": "Doubtful",
-  "injury_note": "Undisclosed"
+  "injury_status": "Out",
+  "injury_note": "Quadriceps"
  },
  "7694": {
   "name": "Tommy Tremble",
@@ -13796,8 +13796,8 @@
   "pos": "WR",
   "team": "ATL",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "4879": {
   "name": "Francis Owusu",
