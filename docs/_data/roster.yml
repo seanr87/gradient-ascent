@@ -43,13 +43,13 @@
   acquired_via: "waiver claim"
   acquired_week: 13
 - slot: "FLEX"
-  player: "Konata Mumpfield"
+  player: "Jordan Addison"
   pos: "WR"
-  team: "LAR"
+  team: "MIN"
   status: ""
-  acquired: "Wk 11"
+  acquired: "Wk 15"
   acquired_via: "waiver claim"
-  acquired_week: 11
+  acquired_week: 15
 - slot: "TE"
   player: "Cade Otton"
   pos: "TE"
@@ -107,10 +107,10 @@
   acquired_via: "free agent"
   acquired_week: 16
 - slot: "BN5"
-  player: "Jordan Addison"
+  player: "Konata Mumpfield"
   pos: "WR"
-  team: "MIN"
+  team: "LAR"
   status: ""
-  acquired: "Wk 15"
+  acquired: "Wk 11"
   acquired_via: "waiver claim"
-  acquired_week: 15
+  acquired_week: 11

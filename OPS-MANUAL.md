@@ -38,7 +38,7 @@
 | RB | Braelon Allen | Wk 15 (waiver claim) |
 | WR | CeeDee Lamb | Draft (R2, pick 18) |
 | WR | Pat Bryant | Wk 13 (waiver claim) |
-| FLEX | Konata Mumpfield | Wk 11 (waiver claim) |
+| FLEX | Jordan Addison | Wk 15 (waiver claim) |
 | TE | Cade Otton | Wk 14 (free agent) |
 | K | Tyler Bass | Wk 7 (waiver claim) |
 | DEF | Carolina | Wk 13 (waiver claim) |
@@ -46,7 +46,7 @@
 | BN | Brian Robinson Jr. | Wk 15 (waiver claim) |
 | BN | Kaytron Allen | Wk 15 (free agent) |
 | BN | Tank Bigsby | Wk 16 (free agent) |
-| BN | Jordan Addison | Wk 15 (waiver claim) |
+| BN | Konata Mumpfield | Wk 11 (waiver claim) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*
