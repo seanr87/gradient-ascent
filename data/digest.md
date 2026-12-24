@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-23 20:36 UTC · NFL week 16 (regular)
+Pulled: 2026-12-24 13:01 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,36 @@ Pulled: 2026-12-23 20:36 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Emanuel Wilson (RB-SEA) — 1,043,136 adds
-- New Orleans Saints (DEF-NO) — 861,950 adds
-- Brian Robinson Jr. (RB-ATL) — 602,796 adds
-- Gunnar Helm (TE-TEN) — 441,301 adds
-- Fernando Mendoza (QB-LV) — 439,408 adds
-- Elic Ayomanor (WR-TEN) — 405,420 adds
-- Detroit Lions (DEF-DET) — 277,668 adds
-- Houston Texans (DEF-HOU) — 270,380 adds
-- Matt Gay (K-LV) — 239,470 adds
-- Tank Bigsby (RB-PHI) — 236,376 adds
-- Tommy Tremble (TE-CAR) — 225,400 adds
-- Samaje Perine (RB-CIN) [Questionable] — 185,048 adds
-- Will Howard (QB-PIT) — 163,880 adds
-- Spencer Rattler (QB-NO) — 155,392 adds
-- Tanner McKee (QB-PHI) — 155,128 adds
-- Pat Bryant (WR-DEN) — 145,680 adds
-- Justice Hill (RB-BAL) — 137,466 adds
-- Quentin Johnston (WR-LAC) — 120,750 adds
-- Baltimore Ravens (DEF-BAL) — 109,416 adds
-- Charlie Smyth (K-NO) — 109,152 adds
-- Xavier Restrepo (WR-TEN) — 103,654 adds
-- Jake Bates (K-DET) — 100,032 adds
-- Jordan Addison (WR-MIN) — 96,561 adds
-- Isaac TeSlaa (WR-DET) — 85,040 adds
-- Brenton Strange (TE-JAX) — 84,411 adds
+- Tank Bigsby (RB-PHI) — 844,445 adds
+- New Orleans Saints (DEF-NO) — 548,575 adds
+- Emanuel Wilson (RB-SEA) — 430,641 adds
+- Brian Robinson Jr. (RB-ATL) — 334,302 adds
+- Fernando Mendoza (QB-LV) — 305,600 adds
+- Gunnar Helm (TE-TEN) — 269,969 adds
+- Detroit Lions (DEF-DET) — 199,044 adds
+- Sean Tucker (RB-TB) — 191,025 adds
+- Elic Ayomanor (WR-TEN) — 179,368 adds
+- Matt Gay (K-LV) — 173,800 adds
+- Houston Texans (DEF-HOU) — 168,890 adds
+- Justice Hill (RB-BAL) — 143,019 adds
+- Spencer Rattler (QB-NO) — 140,088 adds
+- Charlie Smyth (K-NO) — 132,824 adds
+- Tommy Tremble (TE-CAR) — 131,988 adds
+- Pat Bryant (WR-DEN) — 113,056 adds
+- Baltimore Ravens (DEF-BAL) — 98,493 adds
+- Brenton Strange (TE-JAX) — 86,787 adds
+- Jake Bates (K-DET) — 85,048 adds
+- Tanner McKee (QB-PHI) — 82,344 adds
+- Quentin Johnston (WR-LAC) — 81,592 adds
+- Will Howard (QB-PIT) — 74,925 adds
+- Caleb Douglas (WR-MIA) — 65,664 adds
+- Samaje Perine (RB-CIN) [Questionable] — 64,968 adds
+- Jason Myers (K-SEA) — 63,060 adds
 
 ## League transactions this week
+- free_agent (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Baltimore Ravens (DEF-BAL)]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Questionable]]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Keenan Allen (WR-SF)]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Anthony Richardson Sr. (QB-IND)]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Geno Smith (QB-NYJ)]
 - free_agent (complete) Gradient Ascent: +[Tank Bigsby (RB-PHI)] -[Josh Williams (RB-TB)]

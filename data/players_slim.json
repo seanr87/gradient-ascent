@@ -1723,8 +1723,8 @@
   "name": "Joe Milton",
   "pos": "QB",
   "team": "PHI",
-  "status": "Active",
-  "injury_status": "Doubtful",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "5052": {
@@ -2932,7 +2932,7 @@
   "pos": "RB",
   "team": "LAC",
   "status": "Active",
-  "injury_status": "Doubtful",
+  "injury_status": "Questionable",
   "injury_note": "Knee - MCL"
  },
  "6045": {
@@ -2956,8 +2956,8 @@
   "pos": "TE",
   "team": "BAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Concussion"
  },
  "177": {
   "name": "Wes Welker",
@@ -3692,8 +3692,8 @@
   "pos": "TE",
   "team": "MIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Chest"
+  "injury_status": null,
+  "injury_note": null
  },
  "3920": {
   "name": "Harvey Binford",
@@ -5114,7 +5114,7 @@
  "8500": {
   "name": "John FitzPatrick",
   "pos": "TE",
-  "team": null,
+  "team": "KC",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -7140,8 +7140,8 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Achilles"
  },
  "7539": {
   "name": "Gerrid Doaks",
@@ -7436,8 +7436,8 @@
   "pos": "TE",
   "team": "PHI",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "11618": {
   "name": "Jalen McMillan",
@@ -7788,8 +7788,8 @@
   "pos": "TE",
   "team": "NYJ",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Elbow"
  },
  "12068": {
   "name": "Mason Pline",
@@ -8355,7 +8355,7 @@
   "name": "Isaac Guerendo",
   "pos": "RB",
   "team": "SF",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "PUP",
   "injury_note": "Pectoral"
  },
@@ -8754,7 +8754,7 @@
  "13292": {
   "name": "Lake McRee",
   "pos": "TE",
-  "team": "PIT",
+  "team": "ARI",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -8963,7 +8963,7 @@
   "name": "Josh Oliver",
   "pos": "TE",
   "team": "MIN",
-  "status": "Inactive",
+  "status": "Active",
   "injury_status": "IR",
   "injury_note": "Biceps"
  },
@@ -11004,8 +11004,8 @@
   "pos": "WR",
   "team": "SEA",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ribs"
  },
  "13258": {
   "name": "Phil Lutz",
@@ -11708,8 +11708,8 @@
   "pos": "WR",
   "team": "CLE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Quadriceps"
  },
  "723": {
   "name": "Michael Robinson",
@@ -11980,7 +11980,7 @@
   "pos": "RB",
   "team": "PHI",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Oblique"
  },
  "12540": {
@@ -12012,7 +12012,7 @@
   "pos": "TE",
   "team": "HOU",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Concussion"
  },
  "3978": {
@@ -12371,8 +12371,8 @@
   "name": "Saquon Barkley",
   "pos": "RB",
   "team": "PHI",
-  "status": "Active",
-  "injury_status": "Questionable",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Neck"
  },
  "8778": {
@@ -13796,8 +13796,8 @@
   "pos": "WR",
   "team": "ATL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "4879": {
   "name": "Francis Owusu",
@@ -14092,8 +14092,8 @@
   "pos": "RB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Neck"
  },
  "4051": {
   "name": "Chad Kelly",
@@ -15948,8 +15948,8 @@
   "pos": "QB",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Chest"
  },
  "8433": {
   "name": "Cade Brewer",
@@ -16156,8 +16156,8 @@
   "pos": "RB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "1945": {
   "name": "Chris Boswell",
@@ -17300,8 +17300,8 @@
   "pos": "WR",
   "team": "LV",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "6223": {
   "name": "Juwann Winfree",
@@ -20252,8 +20252,8 @@
   "pos": "WR",
   "team": "NO",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "8437": {
   "name": "Thomas Hennigan",
@@ -20532,8 +20532,8 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Collarbone"
  },
  "6973": {
   "name": "J.J. Taylor",
@@ -22228,7 +22228,7 @@
   "pos": "WR",
   "team": "PHI",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Knee"
  },
  "2773": {
@@ -23708,8 +23708,8 @@
   "pos": "RB",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "1330": {
   "name": "Junior Hemingway",
@@ -23956,8 +23956,8 @@
   "pos": "QB",
   "team": "MIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Back"
+  "injury_status": null,
+  "injury_note": null
  },
  "188": {
   "name": "Eli Manning",
@@ -23996,8 +23996,8 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "8527": {
   "name": "Dareke Young",
@@ -24748,8 +24748,8 @@
   "pos": "QB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hip"
  },
  "6730": {
   "name": "Jordan Ta'amu",
@@ -26380,8 +26380,8 @@
   "pos": "WR",
   "team": "IND",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "7602": {
   "name": "Kylen Granson",
@@ -26996,8 +26996,8 @@
   "pos": "TE",
   "team": "IND",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "5239": {
   "name": "Lamar Jordan",
@@ -28116,8 +28116,8 @@
   "pos": "TE",
   "team": "LV",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "264": {
   "name": "Greg Jennings",
@@ -31428,8 +31428,8 @@
   "pos": "TE",
   "team": "LV",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "12826": {
   "name": "Ulysses Bentley IV",
@@ -32092,8 +32092,8 @@
   "pos": "TE",
   "team": "LAC",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Foot"
  },
  "13621": {
   "name": "Dillon Bell",
@@ -32188,8 +32188,8 @@
   "pos": "WR",
   "team": "CLE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "300": {
   "name": "Willis McGahee",
