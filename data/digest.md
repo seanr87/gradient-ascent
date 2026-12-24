@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-24 18:36 UTC · NFL week 16 (regular)
+Pulled: 2026-12-24 22:08 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,33 +51,35 @@ Pulled: 2026-12-24 18:36 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Tank Bigsby (RB-PHI) — 1,021,531 adds
-- New Orleans Saints (DEF-NO) — 353,495 adds
-- Emanuel Wilson (RB-SEA) — 286,515 adds
-- Brian Robinson Jr. (RB-ATL) — 250,338 adds
-- Fernando Mendoza (QB-LV) — 228,840 adds
-- Sean Tucker (RB-TB) — 208,017 adds
-- Gunnar Helm (TE-TEN) — 201,278 adds
-- Detroit Lions (DEF-DET) — 143,658 adds
-- Elic Ayomanor (WR-TEN) — 126,304 adds
-- Matt Gay (K-LV) — 121,365 adds
-- Spencer Rattler (QB-NO) — 119,184 adds
-- Justice Hill (RB-BAL) — 109,845 adds
-- Charlie Smyth (K-NO) — 109,504 adds
-- Houston Texans (DEF-HOU) — 107,735 adds
-- Tommy Tremble (TE-CAR) — 97,968 adds
-- Pat Bryant (WR-DEN) — 89,616 adds
-- Baltimore Ravens (DEF-BAL) — 69,762 adds
-- Brenton Strange (TE-JAX) — 68,706 adds
-- Quentin Johnston (WR-LAC) — 63,672 adds
-- Isaac TeSlaa (WR-DET) — 60,184 adds
-- Tanner McKee (QB-PHI) — 60,096 adds
-- Jake Bates (K-DET) — 59,344 adds
-- Caleb Douglas (WR-MIA) — 55,312 adds
-- Will Howard (QB-PIT) — 53,985 adds
-- Jason Myers (K-SEA) — 45,620 adds
+- Tank Bigsby (RB-PHI) — 932,750 adds
+- New Orleans Saints (DEF-NO) — 328,830 adds
+- Emanuel Wilson (RB-SEA) — 293,499 adds
+- Fernando Mendoza (QB-LV) — 218,256 adds
+- Brian Robinson Jr. (RB-ATL) — 216,264 adds
+- Sean Tucker (RB-TB) — 199,476 adds
+- Gunnar Helm (TE-TEN) — 193,732 adds
+- Detroit Lions (DEF-DET) — 136,701 adds
+- Elic Ayomanor (WR-TEN) — 121,936 adds
+- Spencer Rattler (QB-NO) — 121,432 adds
+- Matt Gay (K-LV) — 115,885 adds
+- Charlie Smyth (K-NO) — 111,584 adds
+- Justice Hill (RB-BAL) — 99,648 adds
+- Houston Texans (DEF-HOU) — 98,055 adds
+- Tommy Tremble (TE-CAR) — 95,852 adds
+- Pat Bryant (WR-DEN) — 88,144 adds
+- Isaac TeSlaa (WR-DET) — 75,488 adds
+- Brenton Strange (TE-JAX) — 69,723 adds
+- Baltimore Ravens (DEF-BAL) — 67,902 adds
+- Quentin Johnston (WR-LAC) — 61,817 adds
+- Jake Bates (K-DET) — 59,152 adds
+- Caleb Douglas (WR-MIA) — 57,712 adds
+- Tanner McKee (QB-PHI) — 54,256 adds
+- Tampa Bay Buccaneers (DEF-TB) — 49,140 adds
+- Will Howard (QB-PIT) — 48,785 adds
 
 ## League transactions this week
+- free_agent (complete) Lost in the Land of Love: +[Tre Tucker (WR-LV)] -[Xavier Restrepo (WR-TEN)]
+- free_agent (complete) Lost in the Land of Love: +[Xavier Restrepo (WR-TEN)] -[Patrick Mahomes (QB-KC)]
 - free_agent (complete) Lost in the Land of Love: +[Matt Gay (K-LV)] -[Ka'imi Fairbairn (K-HOU)]
 - free_agent (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Baltimore Ravens (DEF-BAL)]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Questionable]]

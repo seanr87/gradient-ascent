@@ -1572,8 +1572,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "7274": {
   "name": "Tyler Simmons",
@@ -7140,8 +7140,8 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Achilles"
+  "injury_status": null,
+  "injury_note": null
  },
  "7539": {
   "name": "Gerrid Doaks",
@@ -8036,8 +8036,8 @@
   "pos": "WR",
   "team": "GB",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Quadriceps"
+  "injury_status": null,
+  "injury_note": null
  },
  "8211": {
   "name": "Tyrion Davis-Price",
@@ -11692,7 +11692,7 @@
   "pos": "TE",
   "team": "BUF",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Thumb"
  },
  "12095": {
@@ -13228,8 +13228,8 @@
   "pos": "QB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Concussion"
+  "injury_status": null,
+  "injury_note": null
  },
  "8164": {
   "name": "Matt Corral",
@@ -13420,8 +13420,8 @@
   "pos": "TE",
   "team": "NYG",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "3164": {
   "name": "Ezekiel Elliott",
@@ -14092,8 +14092,8 @@
   "pos": "RB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Neck"
+  "injury_status": null,
+  "injury_note": null
  },
  "4051": {
   "name": "Chad Kelly",
@@ -15699,8 +15699,8 @@
   "name": "Jeremiyah Love",
   "pos": "RB",
   "team": "ARI",
-  "status": "Inactive",
-  "injury_status": "IR",
+  "status": "Active",
+  "injury_status": "Questionable",
   "injury_note": "Ankle"
  },
  "13946": {
@@ -16164,8 +16164,8 @@
   "pos": "K",
   "team": "PIT",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Back"
+  "injury_status": null,
+  "injury_note": null
  },
  "13211": {
   "name": "John Hoyland",
@@ -16692,8 +16692,8 @@
   "pos": "QB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Undisclosed"
+  "injury_status": null,
+  "injury_note": null
  },
  "1274": {
   "name": "Gerell Robinson",
@@ -20252,8 +20252,8 @@
   "pos": "WR",
   "team": "NO",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "8437": {
   "name": "Thomas Hennigan",
@@ -20380,8 +20380,8 @@
   "pos": "RB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Hip"
+  "injury_status": null,
+  "injury_note": null
  },
  "5837": {
   "name": "Redford Jones",
@@ -21148,8 +21148,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "7522": {
   "name": "Hunter Thedford",
@@ -23004,8 +23004,8 @@
   "pos": "RB",
   "team": "MIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "4515": {
   "name": "B.J. Johnson",
@@ -23100,8 +23100,8 @@
   "pos": "WR",
   "team": "CAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Quadriceps"
  },
  "13316": {
   "name": "Eric Rivers Jr.",
@@ -26380,8 +26380,8 @@
   "pos": "WR",
   "team": "IND",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "7602": {
   "name": "Kylen Granson",
@@ -31108,8 +31108,8 @@
   "pos": "RB",
   "team": "GB",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "5804": {
   "name": "Julian Williams",
@@ -31148,7 +31148,7 @@
   "pos": "RB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Concussion"
  },
  "2838": {
@@ -31428,8 +31428,8 @@
   "pos": "TE",
   "team": "LV",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "12826": {
   "name": "Ulysses Bentley IV",
@@ -32092,8 +32092,8 @@
   "pos": "TE",
   "team": "LAC",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Foot"
+  "injury_status": null,
+  "injury_note": null
  },
  "13621": {
   "name": "Dillon Bell",
