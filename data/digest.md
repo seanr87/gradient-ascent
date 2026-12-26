@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-25 15:19 UTC · NFL week 16 (regular)
+Pulled: 2026-12-26 17:28 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -36,11 +36,11 @@ Pulled: 2026-12-25 15:19 UTC · NFL week 16 (regular)
 
 ## This week's matchups (week 16)
 - Sea Squirts 16.80 — Lost in the Land of Love 0.00
-- Two Dumb Jaylens  0.00 — Princess Donut's Court 0.00
-- Playful Secrets 0.00 — Umojan Protectorate 0.00
-- Gradient Ascent 0.00 — The Wizard’s Apprentice 0.00
-- CorneliusJones 6.90 — TheTroubles 0.00
-- What can Brown do for u? 0.00 — The Butker Jihad 0.00
+- Two Dumb Jaylens  24.60 — Princess Donut's Court 7.40
+- Umojan Protectorate 63.70 — Playful Secrets 51.06
+- The Wizard’s Apprentice 47.05 — Gradient Ascent 32.40
+- CorneliusJones 48.65 — TheTroubles 45.24
+- What can Brown do for u? 18.44 — The Butker Jihad 12.70
 
 ## Last week's results (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
@@ -51,33 +51,34 @@ Pulled: 2026-12-25 15:19 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Tank Bigsby (RB-PHI) — 511,077 adds
-- Emanuel Wilson (RB-SEA) — 384,327 adds
-- New Orleans Saints (DEF-NO) — 250,785 adds
-- Brian Robinson Jr. (RB-ATL) — 167,304 adds
-- Fernando Mendoza (QB-LV) — 160,544 adds
-- Gunnar Helm (TE-TEN) — 150,794 adds
-- Sean Tucker (RB-TB) — 140,265 adds
-- Charlie Smyth (K-NO) — 110,904 adds
-- Detroit Lions (DEF-DET) — 110,025 adds
-- Spencer Rattler (QB-NO) — 102,080 adds
-- Isaac TeSlaa (WR-DET) — 95,104 adds
-- Elic Ayomanor (WR-TEN) — 88,448 adds
-- Matt Gay (K-LV) — 84,025 adds
-- Tommy Tremble (TE-CAR) — 69,672 adds
-- Pat Bryant (WR-DEN) — 67,648 adds
-- Justice Hill (RB-BAL) — 66,510 adds
-- Baltimore Ravens (DEF-BAL) — 57,225 adds
-- Houston Texans (DEF-HOU) — 55,135 adds
-- Brenton Strange (TE-JAX) — 54,171 adds
-- Tampa Bay Buccaneers (DEF-TB) — 51,380 adds
-- Jake Bates (K-DET) — 49,552 adds
-- Caleb Douglas (WR-MIA) — 47,880 adds
-- Quentin Johnston (WR-LAC) — 46,060 adds
-- Jason Myers (K-SEA) — 41,660 adds
-- Samaje Perine (RB-CIN) — 39,844 adds
+- Brian Robinson Jr. (RB-ATL) — 746,382 adds
+- Elic Ayomanor (WR-TEN) — 233,340 adds
+- Isaac TeSlaa (WR-DET) — 141,632 adds
+- Emanuel Wilson (RB-SEA) — 120,078 adds
+- Gunnar Helm (TE-TEN) — 106,764 adds
+- New Orleans Saints (DEF-NO) — 100,860 adds
+- Jahan Dotson (WR-ATL) — 93,246 adds
+- Sean Tucker (RB-TB) — 89,514 adds
+- Fernando Mendoza (QB-LV) — 71,480 adds
+- Charlie Smyth (K-NO) — 70,656 adds
+- Xavier Restrepo (WR-TEN) — 70,454 adds
+- Justice Hill (RB-BAL) — 69,453 adds
+- Caleb Douglas (WR-MIA) — 65,776 adds
+- Joe Mixon (RB-SEA) — 62,325 adds
+- Quentin Johnston (WR-LAC) — 57,925 adds
+- Keenan Allen (WR-SF) — 56,212 adds
+- Detroit Lions (DEF-DET) — 54,270 adds
+- Savion Williams (WR-GB) — 51,751 adds
+- Pat Bryant (WR-DEN) — 49,128 adds
+- Spencer Rattler (QB-NO) — 46,168 adds
+- Samaje Perine (RB-CIN) — 39,216 adds
+- Tommy Tremble (TE-CAR) — 37,504 adds
+- Jordan Addison (WR-MIN) — 36,648 adds
+- Tampa Bay Buccaneers (DEF-TB) — 35,985 adds
+- Kyle Pitts Sr. (TE-ATL) — 32,865 adds
 
 ## League transactions this week
+- free_agent (complete) Lost in the Land of Love: +[Fernando Mendoza (QB-LV)] -[Emanuel Wilson (RB-SEA)]
 - free_agent (complete) Lost in the Land of Love: +[Tre Tucker (WR-LV)] -[Xavier Restrepo (WR-TEN)]
 - free_agent (complete) Lost in the Land of Love: +[Xavier Restrepo (WR-TEN)] -[Patrick Mahomes (QB-KC)]
 - free_agent (complete) Lost in the Land of Love: +[Matt Gay (K-LV)] -[Ka'imi Fairbairn (K-HOU)]
