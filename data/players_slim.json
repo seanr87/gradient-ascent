@@ -13420,8 +13420,8 @@
   "pos": "TE",
   "team": "NYG",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "3164": {
   "name": "Ezekiel Elliott",
@@ -16004,8 +16004,8 @@
   "pos": "QB",
   "team": "IND",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "11554": {
   "name": "Chase Cota",
@@ -16116,7 +16116,7 @@
   "pos": "RB",
   "team": "DAL",
   "status": "Inactive",
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "injury_note": "Knee - ACL + MCL"
  },
  "247": {
@@ -16164,8 +16164,8 @@
   "pos": "K",
   "team": "PIT",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Back"
+  "injury_status": null,
+  "injury_note": null
  },
  "13211": {
   "name": "John Hoyland",
@@ -17836,7 +17836,7 @@
   "pos": "WR",
   "team": "NYG",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Knee"
  },
  "2200": {
@@ -18307,8 +18307,8 @@
   "name": "Reggie Gilliam",
   "pos": "RB",
   "team": "NE",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Wrist"
  },
  "5117": {
@@ -20532,7 +20532,7 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Collarbone"
  },
  "6973": {
@@ -23996,7 +23996,7 @@
   "pos": "TE",
   "team": "PIT",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Knee"
  },
  "8527": {
@@ -24836,7 +24836,7 @@
   "pos": "RB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Ankle"
  },
  "5352": {
@@ -24900,7 +24900,7 @@
   "pos": "WR",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Ribs"
  },
  "12521": {
