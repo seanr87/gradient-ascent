@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-26 21:48 UTC · NFL week 16 (regular)
+Pulled: 2026-12-27 14:01 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-26 21:48 UTC · NFL week 16 (regular)
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
 ## This week's matchups (week 16)
-- Sea Squirts 22.36 — Lost in the Land of Love 0.00
-- Two Dumb Jaylens  24.60 — Princess Donut's Court 16.50
+- Sea Squirts 59.78 — Lost in the Land of Love 0.00
+- Princess Donut's Court 60.30 — Two Dumb Jaylens  37.10
 - Umojan Protectorate 63.70 — Playful Secrets 51.06
-- The Wizard’s Apprentice 47.05 — Gradient Ascent 32.40
-- CorneliusJones 49.75 — TheTroubles 45.24
-- What can Brown do for u? 18.44 — The Butker Jihad 12.70
+- Gradient Ascent 52.52 — The Wizard’s Apprentice 47.05
+- CorneliusJones 72.65 — TheTroubles 46.94
+- The Butker Jihad 41.85 — What can Brown do for u? 28.24
 
 ## Last week's results (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
@@ -51,31 +51,31 @@ Pulled: 2026-12-26 21:48 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Brian Robinson Jr. (RB-ATL) — 579,750 adds
-- Elic Ayomanor (WR-TEN) — 189,060 adds
-- Samaje Perine (RB-CIN) — 139,700 adds
-- Isaac TeSlaa (WR-DET) — 126,072 adds
-- Gunnar Helm (TE-TEN) — 122,353 adds
-- Jahan Dotson (WR-ATL) — 78,009 adds
-- Sean Tucker (RB-TB) — 63,342 adds
-- Justice Hill (RB-BAL) — 61,236 adds
-- Xavier Restrepo (WR-TEN) — 57,910 adds
-- New Orleans Saints (DEF-NO) — 55,290 adds
-- Quentin Johnston (WR-LAC) — 55,013 adds
-- Keenan Allen (WR-SF) — 53,324 adds
-- Emanuel Wilson (RB-SEA) — 52,911 adds
-- Fernando Mendoza (QB-LV) — 49,616 adds
-- Charlie Smyth (K-NO) — 45,992 adds
-- Caleb Douglas (WR-MIA) — 45,120 adds
-- Kyle Pitts Sr. (TE-ATL) — 41,160 adds
-- Brenton Strange (TE-JAX) — 36,333 adds
-- Tommy Tremble (TE-CAR) — 35,908 adds
-- Spencer Rattler (QB-NO) — 33,936 adds
-- Savion Williams (WR-GB) — 33,453 adds
-- Detroit Lions (DEF-DET) — 30,987 adds
-- Khalil Herbert (RB-ATL) — 28,998 adds
-- Rico Dowdle (RB-PIT) — 28,485 adds
-- Jordan Addison (WR-MIN) — 22,941 adds
+- Brian Robinson Jr. (RB-ATL) — 280,050 adds
+- Samaje Perine (RB-CIN) — 155,292 adds
+- Isaac TeSlaa (WR-DET) — 145,320 adds
+- Gunnar Helm (TE-TEN) — 128,002 adds
+- Elic Ayomanor (WR-TEN) — 94,644 adds
+- Quentin Johnston (WR-LAC) — 64,323 adds
+- Justice Hill (RB-BAL) — 51,480 adds
+- Keenan Allen (WR-SF) — 47,012 adds
+- Charlie Smyth (K-NO) — 41,560 adds
+- Kyle Pitts Sr. (TE-ATL) — 39,921 adds
+- New Orleans Saints (DEF-NO) — 39,305 adds
+- Sean Tucker (RB-TB) — 39,168 adds
+- Fernando Mendoza (QB-LV) — 38,376 adds
+- Brenton Strange (TE-JAX) — 37,647 adds
+- Xavier Restrepo (WR-TEN) — 37,410 adds
+- Jahan Dotson (WR-ATL) — 31,818 adds
+- Tommy Tremble (TE-CAR) — 31,784 adds
+- Spencer Rattler (QB-NO) — 28,800 adds
+- Caleb Douglas (WR-MIA) — 27,528 adds
+- Detroit Lions (DEF-DET) — 25,353 adds
+- Savion Williams (WR-GB) — 23,723 adds
+- Rico Dowdle (RB-PIT) — 23,010 adds
+- Darnell Washington (TE-PIT) — 21,650 adds
+- Khalil Herbert (RB-ATL) — 21,285 adds
+- Zachariah Branch (WR-ATL) — 20,904 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]
@@ -86,6 +86,6 @@ Pulled: 2026-12-26 21:48 UTC · NFL week 16 (regular)
 - free_agent (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Baltimore Ravens (DEF-BAL)]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Questionable]]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Keenan Allen (WR-SF)]
-- free_agent (complete) The Wizard’s Apprentice: +[] -[Anthony Richardson Sr. (QB-IND)]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Anthony Richardson Sr. (QB-IND) [Questionable]]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Geno Smith (QB-NYJ)]
 - free_agent (complete) Gradient Ascent: +[Tank Bigsby (RB-PHI)] -[Josh Williams (RB-TB)]
