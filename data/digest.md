@@ -1,10 +1,10 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-27 14:06 UTC · NFL week 16 (regular)
+Pulled: 2026-12-27 16:11 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
 - Braelon Allen (RB-NYJ) (STARTER)
-- Audric Estime (RB-NO) (STARTER)
+- Audric Estime (RB-NO)
 - Pat Bryant (WR-DEN) (STARTER)
 - Konata Mumpfield (WR-LAR)
 - Kaytron Allen (RB-MIA)
@@ -12,7 +12,7 @@ Pulled: 2026-12-27 14:06 UTC · NFL week 16 (regular)
 - CeeDee Lamb (WR-DAL) (STARTER)
 - Tyler Bass (K-BUF) (STARTER)
 - Cade Otton (TE-TB) (STARTER)
-- Brian Robinson Jr. (RB-ATL)
+- Brian Robinson Jr. (RB-ATL) (STARTER)
 - Tank Bigsby (RB-PHI)
 - Jordan Addison (WR-MIN) (STARTER)
 - Carolina Panthers (DEF-CAR) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-27 14:06 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Brian Robinson Jr. (RB-ATL) — 280,050 adds
-- Samaje Perine (RB-CIN) — 155,292 adds
-- Isaac TeSlaa (WR-DET) — 145,320 adds
-- Gunnar Helm (TE-TEN) — 128,002 adds
-- Elic Ayomanor (WR-TEN) — 94,644 adds
-- Quentin Johnston (WR-LAC) — 64,323 adds
-- Justice Hill (RB-BAL) — 51,480 adds
-- Keenan Allen (WR-SF) — 47,012 adds
-- Charlie Smyth (K-NO) — 41,560 adds
-- Kyle Pitts Sr. (TE-ATL) — 39,921 adds
-- New Orleans Saints (DEF-NO) — 39,305 adds
-- Sean Tucker (RB-TB) — 39,168 adds
-- Fernando Mendoza (QB-LV) — 38,376 adds
-- Brenton Strange (TE-JAX) — 37,647 adds
-- Xavier Restrepo (WR-TEN) — 37,410 adds
-- Jahan Dotson (WR-ATL) — 31,818 adds
-- Tommy Tremble (TE-CAR) — 31,784 adds
-- Spencer Rattler (QB-NO) — 28,800 adds
-- Caleb Douglas (WR-MIA) — 27,528 adds
-- Detroit Lions (DEF-DET) — 25,353 adds
-- Savion Williams (WR-GB) — 23,723 adds
-- Rico Dowdle (RB-PIT) — 23,010 adds
-- Darnell Washington (TE-PIT) — 21,650 adds
-- Khalil Herbert (RB-ATL) — 21,285 adds
-- Zachariah Branch (WR-ATL) — 20,904 adds
+- Brian Robinson Jr. (RB-ATL) — 275,262 adds
+- Isaac TeSlaa (WR-DET) — 166,296 adds
+- Samaje Perine (RB-CIN) — 156,264 adds
+- Gunnar Helm (TE-TEN) — 132,818 adds
+- Elic Ayomanor (WR-TEN) — 94,716 adds
+- Quentin Johnston (WR-LAC) — 68,173 adds
+- Justice Hill (RB-BAL) — 53,118 adds
+- Keenan Allen (WR-SF) — 48,736 adds
+- Kyle Pitts Sr. (TE-ATL) — 41,601 adds
+- Charlie Smyth (K-NO) — 40,728 adds
+- New Orleans Saints (DEF-NO) — 40,595 adds
+- Fernando Mendoza (QB-LV) — 40,152 adds
+- Sean Tucker (RB-TB) — 39,384 adds
+- Brenton Strange (TE-JAX) — 38,835 adds
+- Xavier Restrepo (WR-TEN) — 38,744 adds
+- Tommy Tremble (TE-CAR) — 32,276 adds
+- Jahan Dotson (WR-ATL) — 31,554 adds
+- Spencer Rattler (QB-NO) — 30,192 adds
+- Caleb Douglas (WR-MIA) — 28,176 adds
+- Detroit Lions (DEF-DET) — 26,811 adds
+- Rico Dowdle (RB-PIT) — 23,540 adds
+- Darnell Washington (TE-PIT) — 23,380 adds
+- Savion Williams (WR-GB) — 23,254 adds
+- Khalil Herbert (RB-ATL) — 21,447 adds
+- Josh Williams (RB-TB) — 21,096 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]

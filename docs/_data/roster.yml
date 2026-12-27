@@ -11,13 +11,13 @@
   acquired_via: "R5, pick 55"
   acquired_week: 0
 - slot: "RB"
-  player: "Audric Estime"
+  player: "Brian Robinson Jr."
   pos: "RB"
-  team: "NO"
+  team: "ATL"
   status: ""
-  acquired: "Wk 14"
-  acquired_via: "free agent"
-  acquired_week: 14
+  acquired: "Wk 15"
+  acquired_via: "waiver claim"
+  acquired_week: 15
 - slot: "RB"
   player: "Braelon Allen"
   pos: "RB"
@@ -83,13 +83,13 @@
   acquired_via: "waiver claim"
   acquired_week: 13
 - slot: "BN2"
-  player: "Brian Robinson Jr."
+  player: "Audric Estime"
   pos: "RB"
-  team: "ATL"
+  team: "NO"
   status: ""
-  acquired: "Wk 15"
-  acquired_via: "waiver claim"
-  acquired_week: 15
+  acquired: "Wk 14"
+  acquired_via: "free agent"
+  acquired_week: 14
 - slot: "BN3"
   player: "Kaytron Allen"
   pos: "RB"
