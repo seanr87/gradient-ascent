@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-27 18:03 UTC · NFL week 16 (regular)
+Pulled: 2026-12-28 13:13 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -9,7 +9,7 @@ Pulled: 2026-12-27 18:03 UTC · NFL week 16 (regular)
 - Konata Mumpfield (WR-LAR)
 - Kaytron Allen (RB-MIA)
 - Marcus Mariota (QB-WAS)
-- CeeDee Lamb (WR-DAL) (STARTER)
+- CeeDee Lamb (WR-DAL) [Questionable] (STARTER)
 - Tyler Bass (K-BUF) (STARTER)
 - Cade Otton (TE-TB) (STARTER)
 - Brian Robinson Jr. (RB-ATL) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-27 18:03 UTC · NFL week 16 (regular)
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
 ## This week's matchups (week 16)
-- Sea Squirts 59.78 — Lost in the Land of Love 0.00
-- Princess Donut's Court 60.30 — Two Dumb Jaylens  37.10
-- Umojan Protectorate 63.70 — Playful Secrets 51.06
-- Gradient Ascent 52.52 — The Wizard’s Apprentice 47.05
-- CorneliusJones 72.15 — TheTroubles 46.94
-- The Butker Jihad 41.85 — What can Brown do for u? 28.24
+- Sea Squirts 93.68 — Lost in the Land of Love 79.75
+- Princess Donut's Court 173.20 — Two Dumb Jaylens  77.15
+- Umojan Protectorate 116.33 — Playful Secrets 68.46
+- The Wizard’s Apprentice 112.33 — Gradient Ascent 111.77
+- TheTroubles 97.04 — CorneliusJones 78.99
+- The Butker Jihad 72.89 — What can Brown do for u? 59.44
 
 ## Last week's results (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
@@ -51,31 +51,31 @@ Pulled: 2026-12-27 18:03 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Brian Robinson Jr. (RB-ATL) — 292,080 adds
-- Isaac TeSlaa (WR-DET) — 234,440 adds
-- Samaje Perine (RB-CIN) — 158,168 adds
-- Gunnar Helm (TE-TEN) — 143,920 adds
-- Elic Ayomanor (WR-TEN) — 103,124 adds
-- Quentin Johnston (WR-LAC) — 82,719 adds
-- Justice Hill (RB-BAL) — 60,777 adds
-- Keenan Allen (WR-SF) — 54,852 adds
-- New Orleans Saints (DEF-NO) — 48,680 adds
-- Fernando Mendoza (QB-LV) — 45,976 adds
-- Kyle Pitts Sr. (TE-ATL) — 45,878 adds
-- Xavier Restrepo (WR-TEN) — 44,482 adds
-- Sean Tucker (RB-TB) — 44,190 adds
-- Charlie Smyth (K-NO) — 42,128 adds
-- Brenton Strange (TE-JAX) — 41,643 adds
-- Tommy Tremble (TE-CAR) — 35,680 adds
-- Spencer Rattler (QB-NO) — 35,648 adds
-- Jahan Dotson (WR-ATL) — 33,813 adds
-- Caleb Douglas (WR-MIA) — 33,184 adds
-- Detroit Lions (DEF-DET) — 32,688 adds
-- Darnell Washington (TE-PIT) — 29,355 adds
-- Rico Dowdle (RB-PIT) — 26,650 adds
-- Josh Williams (RB-TB) — 26,325 adds
-- Khalil Herbert (RB-ATL) — 24,453 adds
-- Zachariah Branch (WR-ATL) — 22,904 adds
+- Isaac TeSlaa (WR-DET) — 333,512 adds
+- Cade Klubnik (QB-NYJ) — 119,709 adds
+- Brian Robinson Jr. (RB-ATL) — 74,322 adds
+- Justice Hill (RB-BAL) — 66,924 adds
+- Drew Allar (QB-PIT) — 64,899 adds
+- Gunnar Helm (TE-TEN) — 62,209 adds
+- Spencer Rattler (QB-NO) — 58,264 adds
+- Audric Estime (RB-NO) — 52,329 adds
+- Quentin Johnston (WR-LAC) — 51,044 adds
+- Elic Ayomanor (WR-TEN) — 46,520 adds
+- Malachi Fields (WR-NYG) — 45,905 adds
+- Savion Williams (WR-GB) — 38,318 adds
+- Detroit Lions (DEF-DET) — 37,557 adds
+- Samaje Perine (RB-CIN) — 37,232 adds
+- Keenan Allen (WR-SF) — 35,324 adds
+- Cleveland Browns (DEF-CLE) — 33,600 adds
+- Caleb Douglas (WR-MIA) — 33,160 adds
+- Fernando Mendoza (QB-LV) — 32,592 adds
+- Brenton Strange (TE-JAX) — 27,612 adds
+- Xavier Restrepo (WR-TEN) — 24,970 adds
+- Tyrone Tracy Jr. (RB-NYG) — 22,322 adds
+- Jacory Croskey-Merritt (RB-WAS) — 21,267 adds
+- Las Vegas Raiders (DEF-LV) — 21,180 adds
+- New Orleans Saints (DEF-NO) — 20,560 adds
+- Tay Martin (WR-DET) — 18,920 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]
@@ -87,5 +87,5 @@ Pulled: 2026-12-27 18:03 UTC · NFL week 16 (regular)
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Questionable]]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Keenan Allen (WR-SF)]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Anthony Richardson Sr. (QB-IND) [Questionable]]
-- free_agent (complete) The Wizard’s Apprentice: +[] -[Geno Smith (QB-NYJ)]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Geno Smith (QB-NYJ) [Out]]
 - free_agent (complete) Gradient Ascent: +[Tank Bigsby (RB-PHI)] -[Josh Williams (RB-TB)]
