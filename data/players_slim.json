@@ -13684,8 +13684,8 @@
   "pos": "QB",
   "team": "NYG",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hand"
  },
  "11859": {
   "name": "John Rhys Plumlee",
@@ -17044,8 +17044,8 @@
   "pos": "RB",
   "team": "DET",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hip"
  },
  "3486": {
   "name": "Chris Brown",
