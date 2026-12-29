@@ -2178,7 +2178,7 @@
  "7049": {
   "name": "Jauan Jennings",
   "pos": "WR",
-  "team": null,
+  "team": "WAS",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -3940,8 +3940,8 @@
   "pos": "WR",
   "team": "DET",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "5170": {
   "name": "Phillip Lindsay",
@@ -5060,8 +5060,8 @@
   "pos": "K",
   "team": "NYG",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "4574": {
   "name": "Cooper Rush",
@@ -5692,7 +5692,7 @@
   "pos": "RB",
   "team": "DET",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Ankle"
  },
  "2713": {
@@ -16496,9 +16496,9 @@
   "injury_note": null
  },
  "13850": {
-  "name": "Octavian Smith",
+  "name": "Octavian Smith Jr.",
   "pos": "WR",
-  "team": null,
+  "team": "BAL",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -16636,8 +16636,8 @@
   "pos": "TE",
   "team": "NYG",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Coach's Decision"
  },
  "4650": {
   "name": "Billy Brown",
@@ -19788,8 +19788,8 @@
   "pos": "WR",
   "team": "DET",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ribs"
+  "injury_status": null,
+  "injury_note": null
  },
  "11900": {
   "name": "Jacob Kibodi",
@@ -20380,8 +20380,8 @@
   "pos": "RB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "5837": {
   "name": "Redford Jones",
@@ -24227,9 +24227,9 @@
   "name": "Malik Willis",
   "pos": "QB",
   "team": "MIA",
-  "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "status": "Inactive",
+  "injury_status": "Out",
+  "injury_note": "Abdomen"
  },
  "5201": {
   "name": "Terry Swanson",
@@ -29283,7 +29283,7 @@
   "name": "Luke Schoonmaker",
   "pos": "TE",
   "team": "DAL",
-  "status": "Active",
+  "status": "Inactive",
   "injury_status": "Out",
   "injury_note": "Ankle"
  },
@@ -30666,7 +30666,7 @@
  "7943": {
   "name": "Zach Davidson",
   "pos": "TE",
-  "team": null,
+  "team": "BUF",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -33748,8 +33748,8 @@
   "pos": "TE",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hip"
  },
  "3957": {
   "name": "Blake Sims",

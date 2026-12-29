@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-28 13:13 UTC · NFL week 16 (regular)
+Pulled: 2026-12-29 01:08 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-28 13:13 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Isaac TeSlaa (WR-DET) — 333,512 adds
-- Cade Klubnik (QB-NYJ) — 119,709 adds
-- Brian Robinson Jr. (RB-ATL) — 74,322 adds
-- Justice Hill (RB-BAL) — 66,924 adds
-- Drew Allar (QB-PIT) — 64,899 adds
-- Gunnar Helm (TE-TEN) — 62,209 adds
-- Spencer Rattler (QB-NO) — 58,264 adds
-- Audric Estime (RB-NO) — 52,329 adds
-- Quentin Johnston (WR-LAC) — 51,044 adds
-- Elic Ayomanor (WR-TEN) — 46,520 adds
-- Malachi Fields (WR-NYG) — 45,905 adds
-- Savion Williams (WR-GB) — 38,318 adds
-- Detroit Lions (DEF-DET) — 37,557 adds
-- Samaje Perine (RB-CIN) — 37,232 adds
-- Keenan Allen (WR-SF) — 35,324 adds
-- Cleveland Browns (DEF-CLE) — 33,600 adds
-- Caleb Douglas (WR-MIA) — 33,160 adds
-- Fernando Mendoza (QB-LV) — 32,592 adds
-- Brenton Strange (TE-JAX) — 27,612 adds
-- Xavier Restrepo (WR-TEN) — 24,970 adds
-- Tyrone Tracy Jr. (RB-NYG) — 22,322 adds
-- Jacory Croskey-Merritt (RB-WAS) — 21,267 adds
-- Las Vegas Raiders (DEF-LV) — 21,180 adds
-- New Orleans Saints (DEF-NO) — 20,560 adds
-- Tay Martin (WR-DET) — 18,920 adds
+- Isaac TeSlaa (WR-DET) [Out] — 136,616 adds
+- Cade Klubnik (QB-NYJ) — 135,936 adds
+- Audric Estime (RB-NO) — 59,703 adds
+- Drew Allar (QB-PIT) — 55,422 adds
+- Spencer Rattler (QB-NO) — 53,592 adds
+- Justice Hill (RB-BAL) — 51,669 adds
+- Savion Williams (WR-GB) — 50,071 adds
+- Malachi Fields (WR-NYG) — 41,525 adds
+- Cleveland Browns (DEF-CLE) — 32,060 adds
+- Samaje Perine (RB-CIN) [Questionable] — 29,888 adds
+- Las Vegas Raiders (DEF-LV) — 26,910 adds
+- Caleb Douglas (WR-MIA) — 26,776 adds
+- Sione Vaki (RB-DET) — 20,923 adds
+- Tay Martin (WR-DET) — 18,896 adds
+- Jacory Croskey-Merritt (RB-WAS) — 15,741 adds
+- Quentin Johnston (WR-LAC) — 15,736 adds
+- Khalil Shakir (WR-BUF) — 15,507 adds
+- Tyrone Tracy Jr. (RB-NYG) — 15,362 adds
+- Fernando Mendoza (QB-LV) — 14,296 adds
+- Emanuel Wilson (RB-SEA) — 13,572 adds
+- Jalin Hyatt (WR-NYG) — 13,545 adds
+- San Francisco 49ers (DEF-SF) — 13,002 adds
+- Tank Bigsby (RB-PHI) — 12,670 adds
+- Pat Bryant (WR-DEN) — 11,840 adds
+- Antonio Williams (WR-WAS) — 11,251 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]
@@ -84,7 +84,7 @@ Pulled: 2026-12-28 13:13 UTC · NFL week 16 (regular)
 - free_agent (complete) Lost in the Land of Love: +[Xavier Restrepo (WR-TEN)] -[Patrick Mahomes (QB-KC)]
 - free_agent (complete) Lost in the Land of Love: +[Matt Gay (K-LV)] -[Ka'imi Fairbairn (K-HOU)]
 - free_agent (complete) Two Dumb Jaylens : +[New England Patriots (DEF-NE)] -[Baltimore Ravens (DEF-BAL)]
-- free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Questionable]]
+- free_agent (complete) The Wizard’s Apprentice: +[] -[Isiah Pacheco (RB-DET) [Out]]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Keenan Allen (WR-SF)]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Anthony Richardson Sr. (QB-IND) [Questionable]]
 - free_agent (complete) The Wizard’s Apprentice: +[] -[Geno Smith (QB-NYJ) [Out]]
