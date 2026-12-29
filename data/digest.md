@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-29 18:16 UTC · NFL week 17 (regular)
+Pulled: 2026-12-29 19:33 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -46,30 +46,30 @@ Pulled: 2026-12-29 18:16 UTC · NFL week 17 (regular)
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Audric Estime (RB-NO) — 242,004 adds
-- Cade Klubnik (QB-NYJ) — 206,955 adds
-- Spencer Rattler (QB-NO) — 189,992 adds
-- Savion Williams (WR-GB) — 172,487 adds
-- Cleveland Browns (DEF-CLE) — 167,027 adds
-- Las Vegas Raiders (DEF-LV) — 133,800 adds
-- Drew Allar (QB-PIT) — 110,844 adds
-- Konata Mumpfield (WR-LAR) — 105,507 adds
-- Justice Hill (RB-BAL) — 100,053 adds
-- Sione Vaki (RB-DET) — 75,768 adds
-- San Francisco 49ers (DEF-SF) — 66,615 adds
-- Fernando Mendoza (QB-LV) — 65,920 adds
-- Buffalo Bills (DEF-BUF) — 65,491 adds
-- Caleb Douglas (WR-MIA) — 53,296 adds
-- Antonio Williams (WR-WAS) — 48,659 adds
-- Ryan Flournoy (WR-DAL) — 46,928 adds
-- Jacksonville Jaguars (DEF-JAX) — 42,822 adds
-- Khalil Shakir (WR-BUF) — 42,444 adds
-- Isaac TeSlaa (WR-DET) [Out] — 38,272 adds
-- Justin Tucker (K-KC) — 38,052 adds
-- Samaje Perine (RB-CIN) [Questionable] — 36,304 adds
-- Emanuel Wilson (RB-SEA) — 32,994 adds
-- Jacory Croskey-Merritt (RB-WAS) — 31,788 adds
-- Tyrone Tracy Jr. (RB-NYG) — 30,086 adds
-- Chase McLaughlin (K-TB) — 29,280 adds
+- Audric Estime (RB-NO) — 262,260 adds
+- Cade Klubnik (QB-NYJ) — 208,287 adds
+- Spencer Rattler (QB-NO) — 206,320 adds
+- Savion Williams (WR-GB) — 189,567 adds
+- Cleveland Browns (DEF-CLE) — 186,354 adds
+- Las Vegas Raiders (DEF-LV) — 143,502 adds
+- Konata Mumpfield (WR-LAR) — 123,840 adds
+- Drew Allar (QB-PIT) — 114,291 adds
+- Justice Hill (RB-BAL) — 102,357 adds
+- Sione Vaki (RB-DET) — 86,359 adds
+- Fernando Mendoza (QB-LV) — 71,784 adds
+- San Francisco 49ers (DEF-SF) — 71,757 adds
+- Buffalo Bills (DEF-BUF) — 70,651 adds
+- Caleb Douglas (WR-MIA) — 54,480 adds
+- Ryan Flournoy (WR-DAL) — 53,016 adds
+- Antonio Williams (WR-WAS) — 52,508 adds
+- Jacksonville Jaguars (DEF-JAX) — 45,858 adds
+- Khalil Shakir (WR-BUF) — 44,802 adds
+- Justin Tucker (K-KC) — 41,292 adds
+- Tyrone Tracy Jr. (RB-NYG) — 35,324 adds
+- Samaje Perine (RB-CIN) [Questionable] — 34,844 adds
+- Emanuel Wilson (RB-SEA) — 34,425 adds
+- Jacory Croskey-Merritt (RB-WAS) — 32,967 adds
+- Chase McLaughlin (K-TB) — 30,880 adds
+- Pat Bryant (WR-DEN) — 30,368 adds
 
 ## League transactions this week
