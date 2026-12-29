@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-29 01:08 UTC · NFL week 16 (regular)
+Pulled: 2026-12-29 01:09 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -51,31 +51,31 @@ Pulled: 2026-12-29 01:08 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Isaac TeSlaa (WR-DET) [Out] — 136,616 adds
-- Cade Klubnik (QB-NYJ) — 135,936 adds
-- Audric Estime (RB-NO) — 59,703 adds
-- Drew Allar (QB-PIT) — 55,422 adds
-- Spencer Rattler (QB-NO) — 53,592 adds
-- Justice Hill (RB-BAL) — 51,669 adds
-- Savion Williams (WR-GB) — 50,071 adds
-- Malachi Fields (WR-NYG) — 41,525 adds
-- Cleveland Browns (DEF-CLE) — 32,060 adds
-- Samaje Perine (RB-CIN) [Questionable] — 29,888 adds
-- Las Vegas Raiders (DEF-LV) — 26,910 adds
-- Caleb Douglas (WR-MIA) — 26,776 adds
-- Sione Vaki (RB-DET) — 20,923 adds
-- Tay Martin (WR-DET) — 18,896 adds
-- Jacory Croskey-Merritt (RB-WAS) — 15,741 adds
-- Quentin Johnston (WR-LAC) — 15,736 adds
-- Khalil Shakir (WR-BUF) — 15,507 adds
-- Tyrone Tracy Jr. (RB-NYG) — 15,362 adds
-- Fernando Mendoza (QB-LV) — 14,296 adds
-- Emanuel Wilson (RB-SEA) — 13,572 adds
-- Jalin Hyatt (WR-NYG) — 13,545 adds
-- San Francisco 49ers (DEF-SF) — 13,002 adds
-- Tank Bigsby (RB-PHI) — 12,670 adds
-- Pat Bryant (WR-DEN) — 11,840 adds
-- Antonio Williams (WR-WAS) — 11,251 adds
+- Cade Klubnik (QB-NYJ) — 136,773 adds
+- Isaac TeSlaa (WR-DET) [Out] — 136,720 adds
+- Audric Estime (RB-NO) — 60,165 adds
+- Drew Allar (QB-PIT) — 55,719 adds
+- Spencer Rattler (QB-NO) — 53,888 adds
+- Justice Hill (RB-BAL) — 52,164 adds
+- Savion Williams (WR-GB) — 50,484 adds
+- Malachi Fields (WR-NYG) — 42,080 adds
+- Cleveland Browns (DEF-CLE) — 32,263 adds
+- Samaje Perine (RB-CIN) [Questionable] — 30,016 adds
+- Las Vegas Raiders (DEF-LV) — 27,036 adds
+- Caleb Douglas (WR-MIA) — 26,968 adds
+- Sione Vaki (RB-DET) — 21,483 adds
+- Tay Martin (WR-DET) — 19,304 adds
+- Jacory Croskey-Merritt (RB-WAS) — 15,849 adds
+- Quentin Johnston (WR-LAC) — 15,813 adds
+- Tyrone Tracy Jr. (RB-NYG) — 15,604 adds
+- Khalil Shakir (WR-BUF) — 15,588 adds
+- Fernando Mendoza (QB-LV) — 14,408 adds
+- Emanuel Wilson (RB-SEA) — 13,698 adds
+- Jalin Hyatt (WR-NYG) — 13,626 adds
+- San Francisco 49ers (DEF-SF) — 13,083 adds
+- Tank Bigsby (RB-PHI) — 12,712 adds
+- Pat Bryant (WR-DEN) — 11,928 adds
+- Antonio Williams (WR-WAS) — 11,350 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]
