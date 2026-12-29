@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-29 01:09 UTC · NFL week 16 (regular)
+Pulled: 2026-12-29 04:37 UTC · NFL week 16 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -35,12 +35,12 @@ Pulled: 2026-12-29 01:09 UTC · NFL week 16 (regular)
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
 ## This week's matchups (week 16)
-- Sea Squirts 93.68 — Lost in the Land of Love 79.75
-- Princess Donut's Court 173.20 — Two Dumb Jaylens  77.15
-- Umojan Protectorate 116.33 — Playful Secrets 68.46
+- Sea Squirts 118.08 — Lost in the Land of Love 98.05
+- Princess Donut's Court 173.20 — Two Dumb Jaylens  82.85
+- Umojan Protectorate 136.43 — Playful Secrets 96.86
 - The Wizard’s Apprentice 112.33 — Gradient Ascent 111.77
 - TheTroubles 97.04 — CorneliusJones 78.99
-- The Butker Jihad 72.89 — What can Brown do for u? 59.44
+- What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Last week's results (week 15)
 - Lost in the Land of Love 149.46 — Umojan Protectorate 106.52
@@ -51,31 +51,31 @@ Pulled: 2026-12-29 01:09 UTC · NFL week 16 (regular)
 - TheTroubles 156.24 — The Butker Jihad 78.85
 
 ## Trending adds (24h, all Sleeper)
-- Cade Klubnik (QB-NYJ) — 136,773 adds
-- Isaac TeSlaa (WR-DET) [Out] — 136,720 adds
-- Audric Estime (RB-NO) — 60,165 adds
-- Drew Allar (QB-PIT) — 55,719 adds
-- Spencer Rattler (QB-NO) — 53,888 adds
-- Justice Hill (RB-BAL) — 52,164 adds
-- Savion Williams (WR-GB) — 50,484 adds
-- Malachi Fields (WR-NYG) — 42,080 adds
-- Cleveland Browns (DEF-CLE) — 32,263 adds
-- Samaje Perine (RB-CIN) [Questionable] — 30,016 adds
-- Las Vegas Raiders (DEF-LV) — 27,036 adds
-- Caleb Douglas (WR-MIA) — 26,968 adds
-- Sione Vaki (RB-DET) — 21,483 adds
-- Tay Martin (WR-DET) — 19,304 adds
-- Jacory Croskey-Merritt (RB-WAS) — 15,849 adds
-- Quentin Johnston (WR-LAC) — 15,813 adds
-- Tyrone Tracy Jr. (RB-NYG) — 15,604 adds
-- Khalil Shakir (WR-BUF) — 15,588 adds
-- Fernando Mendoza (QB-LV) — 14,408 adds
-- Emanuel Wilson (RB-SEA) — 13,698 adds
-- Jalin Hyatt (WR-NYG) — 13,626 adds
-- San Francisco 49ers (DEF-SF) — 13,083 adds
-- Tank Bigsby (RB-PHI) — 12,712 adds
-- Pat Bryant (WR-DEN) — 11,928 adds
-- Antonio Williams (WR-WAS) — 11,350 adds
+- Cade Klubnik (QB-NYJ) — 141,318 adds
+- Isaac TeSlaa (WR-DET) [Out] — 99,216 adds
+- Audric Estime (RB-NO) — 74,796 adds
+- Spencer Rattler (QB-NO) — 65,496 adds
+- Savion Williams (WR-GB) — 59,759 adds
+- Justice Hill (RB-BAL) — 56,889 adds
+- Drew Allar (QB-PIT) — 54,351 adds
+- Cleveland Browns (DEF-CLE) — 39,025 adds
+- Malachi Fields (WR-NYG) — 35,165 adds
+- Las Vegas Raiders (DEF-LV) — 34,626 adds
+- Samaje Perine (RB-CIN) [Questionable] — 31,696 adds
+- Caleb Douglas (WR-MIA) — 30,424 adds
+- Sione Vaki (RB-DET) — 23,240 adds
+- Fernando Mendoza (QB-LV) — 18,744 adds
+- Khalil Shakir (WR-BUF) — 18,504 adds
+- San Francisco 49ers (DEF-SF) — 17,445 adds
+- Jacory Croskey-Merritt (RB-WAS) — 17,055 adds
+- Quentin Johnston (WR-LAC) — 16,569 adds
+- Tay Martin (WR-DET) — 16,272 adds
+- Emanuel Wilson (RB-SEA) — 16,254 adds
+- Tyrone Tracy Jr. (RB-NYG) — 14,528 adds
+- Buffalo Bills (DEF-BUF) — 14,514 adds
+- Antonio Williams (WR-WAS) — 14,262 adds
+- Pat Bryant (WR-DEN) — 14,184 adds
+- Tank Bigsby (RB-PHI) — 14,007 adds
 
 ## League transactions this week
 - free_agent (complete) Princess Donut's Court: +[New Orleans Saints (DEF-NO)] -[Washington Commanders (DEF-WAS)]
