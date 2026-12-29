@@ -3426,7 +3426,7 @@
  "13400": {
   "name": "Justin Joly",
   "pos": "TE",
-  "team": "MIA",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -16708,8 +16708,8 @@
   "pos": "WR",
   "team": "KC",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Shoulder"
  },
  "11994": {
   "name": "Kameron Johnson",
@@ -17546,7 +17546,7 @@
  "13904": {
   "name": "Jacob De Jesus",
   "pos": "WR",
-  "team": "SEA",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -22250,10 +22250,10 @@
  "11186": {
   "name": "Carlos Washington Jr.",
   "pos": "RB",
-  "team": "MIA",
+  "team": null,
   "status": "Active",
-  "injury_status": "Out",
-  "injury_note": "Coach's Decision"
+  "injury_status": null,
+  "injury_note": null
  },
  "11583": {
   "name": "Jonathon Brooks",
