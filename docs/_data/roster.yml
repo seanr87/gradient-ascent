@@ -67,13 +67,13 @@
   acquired_via: "waiver claim"
   acquired_week: 7
 - slot: "DEF"
-  player: "Carolina"
-  pos: "DEF"
-  team: "CAR"
+  player: "—"
+  pos: ""
+  team: ""
   status: ""
-  acquired: "Wk 13"
-  acquired_via: "waiver claim"
-  acquired_week: 13
+  acquired: ""
+  acquired_via: ""
+  acquired_week: -1
 - slot: "BN1"
   player: "Marcus Mariota"
   pos: "QB"
@@ -91,14 +91,6 @@
   acquired_via: "free agent"
   acquired_week: 14
 - slot: "BN3"
-  player: "Kaytron Allen"
-  pos: "RB"
-  team: "MIA"
-  status: ""
-  acquired: "Wk 15"
-  acquired_via: "free agent"
-  acquired_week: 15
-- slot: "BN4"
   player: "Tank Bigsby"
   pos: "RB"
   team: "PHI"
@@ -106,7 +98,7 @@
   acquired: "Wk 16"
   acquired_via: "free agent"
   acquired_week: 16
-- slot: "BN5"
+- slot: "BN4"
   player: "Konata Mumpfield"
   pos: "WR"
   team: "LAR"
@@ -114,3 +106,19 @@
   acquired: "Wk 11"
   acquired_via: "waiver claim"
   acquired_week: 11
+- slot: "BN5"
+  player: "Juwan Johnson"
+  pos: "TE"
+  team: "NO"
+  status: ""
+  acquired: "Wk 16"
+  acquired_via: "waiver claim"
+  acquired_week: 16
+- slot: "BN6"
+  player: "Las Vegas"
+  pos: "DEF"
+  team: "LV"
+  status: ""
+  acquired: "Wk 16"
+  acquired_via: "waiver claim"
+  acquired_week: 16

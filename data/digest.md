@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-30 07:16 UTC · NFL week 17 (regular)
+Pulled: 2026-12-30 14:23 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -7,35 +7,39 @@ Pulled: 2026-12-30 07:16 UTC · NFL week 17 (regular)
 - Audric Estime (RB-NO)
 - Pat Bryant (WR-DEN) (STARTER)
 - Konata Mumpfield (WR-LAR)
-- Kaytron Allen (RB-MIA)
 - Marcus Mariota (QB-WAS)
 - CeeDee Lamb (WR-DAL) [Questionable] (STARTER)
+- Juwan Johnson (TE-NO)
 - Tyler Bass (K-BUF) (STARTER)
 - Cade Otton (TE-TB) (STARTER)
 - Brian Robinson Jr. (RB-ATL) (STARTER)
 - Tank Bigsby (RB-PHI)
 - Jordan Addison (WR-MIN) (STARTER)
-- Carolina Panthers (DEF-CAR) (STARTER)
+- Las Vegas Raiders (DEF-LV)
 
 ## My matchup this week
-- Opponent: Lost in the Land of Love
+- Opponent: Playful Secrets
 
 ## Standings (W-L, points for)
 1. Umojan Protectorate — 10-4, 1802.89 PF, waiver #7
 2. Princess Donut's Court — 10-4, 1648.55 PF, waiver #6
 3. Two Dumb Jaylens  — 9-5, 1652.89 PF, waiver #5
-4. Sea Squirts — 8-6, 1861.64 PF, waiver #11
+4. Sea Squirts — 8-6, 1861.64 PF, waiver #10
 5. Playful Secrets — 8-6, 1771.02 PF, waiver #8
 6. The Wizard’s Apprentice — 7-7, 1810.07 PF, waiver #9
 7. Gradient Ascent — 7-7, 1636.02 PF, waiver #12
-8. Lost in the Land of Love — 6-8, 1650.37 PF, waiver #10
+8. Lost in the Land of Love — 6-8, 1650.37 PF, waiver #11
 9. CorneliusJones — 6-8, 1566.35 PF, waiver #4
 10. The Butker Jihad — 5-9, 1619.85 PF, waiver #3
 11. TheTroubles — 5-9, 1532.74 PF, waiver #2
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
 ## This week's matchups (week 17)
-- Lost in the Land of Love 0.00, Playful Secrets 0.00, What can Brown do for u? 0.00, The Butker Jihad 0.00, Umojan Protectorate 0.00, TheTroubles 0.00, Sea Squirts 0.00, Gradient Ascent 0.00, Two Dumb Jaylens  0.00, Princess Donut's Court 0.00, The Wizard’s Apprentice 0.00, CorneliusJones 0.00
+- Sea Squirts 0.00 — Princess Donut's Court 0.00
+- Lost in the Land of Love 0.00 — Two Dumb Jaylens  0.00
+- Umojan Protectorate 0.00 — The Wizard’s Apprentice 0.00
+- Playful Secrets 0.00 — Gradient Ascent 0.00
+- What can Brown do for u? 0.00, The Butker Jihad 0.00, TheTroubles 0.00, CorneliusJones 0.00
 
 ## Last week's results (week 16)
 - Sea Squirts 118.08 — Lost in the Land of Love 98.05
@@ -46,30 +50,30 @@ Pulled: 2026-12-30 07:16 UTC · NFL week 17 (regular)
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Audric Estime (RB-NO) — 403,602 adds
-- Savion Williams (WR-GB) — 382,984 adds
-- Spencer Rattler (QB-NO) — 346,480 adds
-- Cleveland Browns (DEF-CLE) — 337,736 adds
-- Konata Mumpfield (WR-LAR) — 255,258 adds
-- Justice Hill (RB-BAL) — 247,995 adds
-- Cade Klubnik (QB-NYJ) — 247,761 adds
-- Las Vegas Raiders (DEF-LV) — 217,764 adds
-- Sione Vaki (RB-DET) — 173,166 adds
-- Drew Allar (QB-PIT) — 159,246 adds
-- Fernando Mendoza (QB-LV) — 113,144 adds
-- Ryan Flournoy (WR-DAL) — 109,816 adds
-- Buffalo Bills (DEF-BUF) — 103,122 adds
-- San Francisco 49ers (DEF-SF) — 101,337 adds
-- Antonio Williams (WR-WAS) — 84,522 adds
-- Tyrone Tracy Jr. (RB-NYG) — 82,178 adds
-- Jameis Winston (QB-NYG) — 73,204 adds
-- Justin Tucker (K-KC) — 65,034 adds
-- Khalil Shakir (WR-BUF) — 63,549 adds
-- Caleb Douglas (WR-MIA) — 60,416 adds
-- Jacksonville Jaguars (DEF-JAX) — 60,174 adds
-- Jordyn Tyson (WR-NO) — 51,976 adds
-- Shedeur Sanders (QB-CLE) — 49,744 adds
-- Emanuel Wilson (RB-SEA) — 45,333 adds
-- Jeremiyah Love (RB-ARI) — 42,630 adds
+- Savion Williams (WR-GB) — 480,060 adds
+- Cleveland Browns (DEF-CLE) — 428,547 adds
+- Audric Estime (RB-NO) — 410,166 adds
+- Spencer Rattler (QB-NO) — 409,056 adds
+- Justice Hill (RB-BAL) — 349,434 adds
+- Konata Mumpfield (WR-LAR) — 310,986 adds
+- Las Vegas Raiders (DEF-LV) — 266,892 adds
+- Cade Klubnik (QB-NYJ) — 245,484 adds
+- Sione Vaki (RB-DET) — 212,156 adds
+- Drew Allar (QB-PIT) — 169,371 adds
+- Fernando Mendoza (QB-LV) — 147,072 adds
+- Ryan Flournoy (WR-DAL) — 131,936 adds
+- Buffalo Bills (DEF-BUF) — 113,561 adds
+- Tyrone Tracy Jr. (RB-NYG) — 112,802 adds
+- San Francisco 49ers (DEF-SF) — 109,242 adds
+- Jameis Winston (QB-NYG) — 91,906 adds
+- Justin Tucker (K-KC) — 90,030 adds
+- Antonio Williams (WR-WAS) — 86,738 adds
+- Khalil Shakir (WR-BUF) — 72,333 adds
+- Jacksonville Jaguars (DEF-JAX) — 67,020 adds
+- Shedeur Sanders (QB-CLE) — 66,448 adds
+- Caleb Douglas (WR-MIA) — 60,104 adds
+- Jordyn Tyson (WR-NO) — 58,536 adds
+- Jason Myers (K-SEA) — 57,000 adds
+- Tyler Bass (K-BUF) — 53,135 adds
 
 ## League transactions this week
