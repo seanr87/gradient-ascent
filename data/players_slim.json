@@ -652,8 +652,8 @@
   "pos": "TE",
   "team": "ATL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Foot"
  },
  "5143": {
   "name": "Demario Richard",
@@ -7628,7 +7628,7 @@
   "pos": "QB",
   "team": "NO",
   "status": "Active",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Shoulder - AC Joint"
  },
  "8536": {
@@ -11346,7 +11346,7 @@
  "8143": {
   "name": "Jerome Ford",
   "pos": "RB",
-  "team": "ARI",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -12546,7 +12546,7 @@
  "12036": {
   "name": "Ian Wheeler",
   "pos": "RB",
-  "team": "LAC",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -13996,8 +13996,8 @@
   "pos": "WR",
   "team": "DAL",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Ankle"
  },
  "3516": {
   "name": "Mitch Mathews",
@@ -15908,8 +15908,8 @@
   "pos": "RB",
   "team": "ATL",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "7525": {
   "name": "DeVonta Smith",
@@ -16660,8 +16660,8 @@
   "pos": "QB",
   "team": "LAR",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Sus",
+  "injury_note": "Suspension"
  },
  "2733": {
   "name": "Kasey Closs",
@@ -20380,8 +20380,8 @@
   "pos": "RB",
   "team": "CIN",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Knee"
+  "injury_status": null,
+  "injury_note": null
  },
  "5837": {
   "name": "Redford Jones",
@@ -20874,7 +20874,7 @@
  "11210": {
   "name": "Malik Heath",
   "pos": "WR",
-  "team": "WAS",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -23708,8 +23708,8 @@
   "pos": "RB",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "1330": {
   "name": "Junior Hemingway",
@@ -26508,8 +26508,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Lower Body"
+  "injury_status": null,
+  "injury_note": null
  },
  "2928": {
   "name": "John Peters",
@@ -29402,7 +29402,7 @@
  "5230": {
   "name": "Michael Badgley",
   "pos": "K",
-  "team": "PIT",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -31516,8 +31516,8 @@
   "pos": "TE",
   "team": "CHI",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Abdomen"
  },
  "366": {
   "name": "Kenny Britt",

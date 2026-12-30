@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-30 17:03 UTC · NFL week 17 (regular)
+Pulled: 2026-12-30 21:15 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -50,30 +50,30 @@ Pulled: 2026-12-30 17:03 UTC · NFL week 17 (regular)
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Savion Williams (WR-GB) — 506,310 adds
-- Cleveland Browns (DEF-CLE) — 457,345 adds
-- Spencer Rattler (QB-NO) — 422,584 adds
-- Justice Hill (RB-BAL) — 398,034 adds
-- Audric Estime (RB-NO) — 375,918 adds
-- Konata Mumpfield (WR-LAR) — 325,341 adds
-- Las Vegas Raiders (DEF-LV) — 277,530 adds
-- Sione Vaki (RB-DET) — 218,918 adds
-- Cade Klubnik (QB-NYJ) — 217,935 adds
-- Drew Allar (QB-PIT) — 161,136 adds
-- Fernando Mendoza (QB-LV) — 160,376 adds
-- Ryan Flournoy (WR-DAL) — 135,072 adds
-- Tyrone Tracy Jr. (RB-NYG) — 126,484 adds
-- Buffalo Bills (DEF-BUF) — 109,672 adds
-- San Francisco 49ers (DEF-SF) — 105,897 adds
-- Justin Tucker (K-KC) — 100,440 adds
-- Jameis Winston (QB-NYG) — 99,413 adds
-- Antonio Williams (WR-WAS) — 81,240 adds
-- Khalil Shakir (WR-BUF) — 73,755 adds
-- Shedeur Sanders (QB-CLE) — 73,512 adds
-- Jacksonville Jaguars (DEF-JAX) — 64,278 adds
-- Jason Myers (K-SEA) — 64,030 adds
-- Jordyn Tyson (WR-NO) — 58,544 adds
-- Tyler Bass (K-BUF) — 56,850 adds
-- Caleb Douglas (WR-MIA) — 56,144 adds
+- Savion Williams (WR-GB) — 515,529 adds
+- Cleveland Browns (DEF-CLE) — 462,483 adds
+- Justice Hill (RB-BAL) — 441,927 adds
+- Spencer Rattler (QB-NO) — 418,936 adds
+- Audric Estime (RB-NO) — 324,849 adds
+- Konata Mumpfield (WR-LAR) — 323,208 adds
+- Las Vegas Raiders (DEF-LV) — 285,618 adds
+- Sione Vaki (RB-DET) — 216,027 adds
+- Cade Klubnik (QB-NYJ) — 183,546 adds
+- Fernando Mendoza (QB-LV) — 170,808 adds
+- Drew Allar (QB-PIT) — 149,202 adds
+- Ryan Flournoy (WR-DAL) — 138,504 adds
+- Tyrone Tracy Jr. (RB-NYG) — 121,802 adds
+- Justin Tucker (K-KC) — 114,306 adds
+- Buffalo Bills (DEF-BUF) — 104,350 adds
+- San Francisco 49ers (DEF-SF) — 102,897 adds
+- Jameis Winston (QB-NYG) — 86,319 adds
+- Shedeur Sanders (QB-CLE) — 78,056 adds
+- Khalil Shakir (WR-BUF) — 74,385 adds
+- Antonio Williams (WR-WAS) — 73,195 adds
+- Jason Myers (K-SEA) — 70,360 adds
+- Jacksonville Jaguars (DEF-JAX) — 62,976 adds
+- Tyler Bass (K-BUF) — 59,100 adds
+- Jordyn Tyson (WR-NO) — 56,144 adds
+- Matt Gay (K-LV) — 55,310 adds
 
 ## League transactions this week
