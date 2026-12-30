@@ -14092,8 +14092,8 @@
   "pos": "RB",
   "team": "JAX",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Neck"
  },
  "4051": {
   "name": "Chad Kelly",
@@ -21148,8 +21148,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Illness"
  },
  "7522": {
   "name": "Hunter Thedford",
@@ -28115,8 +28115,8 @@
   "name": "Michael Mayer",
   "pos": "TE",
   "team": "LV",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Knee"
  },
  "264": {
