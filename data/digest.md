@@ -1,10 +1,10 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-30 21:15 UTC · NFL week 17 (regular)
+Pulled: 2026-12-31 13:01 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
 - Braelon Allen (RB-NYJ) (STARTER)
-- Audric Estime (RB-NO)
+- Audric Estime (RB-NO) [Questionable]
 - Pat Bryant (WR-DEN) (STARTER)
 - Konata Mumpfield (WR-LAR)
 - Marcus Mariota (QB-WAS)
@@ -44,36 +44,36 @@ Pulled: 2026-12-30 21:15 UTC · NFL week 17 (regular)
 ## Last week's results (week 16)
 - Sea Squirts 118.08 — Lost in the Land of Love 98.05
 - Princess Donut's Court 173.20 — Two Dumb Jaylens  82.85
-- Umojan Protectorate 136.43 — Playful Secrets 96.86
+- Umojan Protectorate 136.68 — Playful Secrets 96.86
 - The Wizard’s Apprentice 112.33 — Gradient Ascent 111.77
 - TheTroubles 97.04 — CorneliusJones 78.99
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Savion Williams (WR-GB) — 515,529 adds
-- Cleveland Browns (DEF-CLE) — 462,483 adds
-- Justice Hill (RB-BAL) — 441,927 adds
-- Spencer Rattler (QB-NO) — 418,936 adds
-- Audric Estime (RB-NO) — 324,849 adds
-- Konata Mumpfield (WR-LAR) — 323,208 adds
-- Las Vegas Raiders (DEF-LV) — 285,618 adds
-- Sione Vaki (RB-DET) — 216,027 adds
-- Cade Klubnik (QB-NYJ) — 183,546 adds
-- Fernando Mendoza (QB-LV) — 170,808 adds
-- Drew Allar (QB-PIT) — 149,202 adds
-- Ryan Flournoy (WR-DAL) — 138,504 adds
-- Tyrone Tracy Jr. (RB-NYG) — 121,802 adds
-- Justin Tucker (K-KC) — 114,306 adds
-- Buffalo Bills (DEF-BUF) — 104,350 adds
-- San Francisco 49ers (DEF-SF) — 102,897 adds
-- Jameis Winston (QB-NYG) — 86,319 adds
-- Shedeur Sanders (QB-CLE) — 78,056 adds
-- Khalil Shakir (WR-BUF) — 74,385 adds
-- Antonio Williams (WR-WAS) — 73,195 adds
-- Jason Myers (K-SEA) — 70,360 adds
-- Jacksonville Jaguars (DEF-JAX) — 62,976 adds
-- Tyler Bass (K-BUF) — 59,100 adds
-- Jordyn Tyson (WR-NO) — 56,144 adds
-- Matt Gay (K-LV) — 55,310 adds
+- Savion Williams (WR-GB) — 327,572 adds
+- Cleveland Browns (DEF-CLE) — 309,449 adds
+- Justice Hill (RB-BAL) — 271,035 adds
+- Spencer Rattler (QB-NO) — 252,104 adds
+- Konata Mumpfield (WR-LAR) — 232,956 adds
+- Las Vegas Raiders (DEF-LV) — 198,084 adds
+- Fernando Mendoza (QB-LV) — 129,224 adds
+- Audric Estime (RB-NO) [Questionable] — 113,109 adds
+- Justin Tucker (K-KC) — 103,842 adds
+- Sione Vaki (RB-DET) [Questionable] — 93,835 adds
+- Ryan Flournoy (WR-DAL) — 88,792 adds
+- Drew Allar (QB-PIT) — 85,266 adds
+- San Francisco 49ers (DEF-SF) — 70,458 adds
+- Cade Klubnik (QB-NYJ) — 64,503 adds
+- Tyrone Tracy Jr. (RB-NYG) — 61,474 adds
+- Jason Myers (K-SEA) — 59,475 adds
+- Buffalo Bills (DEF-BUF) — 58,414 adds
+- Shedeur Sanders (QB-CLE) — 56,368 adds
+- Khalil Shakir (WR-BUF) — 54,756 adds
+- Matt Gay (K-LV) — 47,975 adds
+- Jameis Winston (QB-NYG) — 45,978 adds
+- Jacksonville Jaguars (DEF-JAX) — 45,012 adds
+- Brenton Strange (TE-JAX) — 43,992 adds
+- Tyler Bass (K-BUF) — 42,910 adds
+- Pat Bryant (WR-DEN) — 41,856 adds
 
 ## League transactions this week
