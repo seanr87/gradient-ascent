@@ -41,13 +41,12 @@
 | FLEX | Jordan Addison | Wk 15 (waiver claim) |
 | TE | Cade Otton | Wk 14 (free agent) |
 | K | Tyler Bass | Wk 7 (waiver claim) |
-| DEF | — | — |
+| DEF | Las Vegas | Wk 16 (waiver claim) |
 | BN | Marcus Mariota | Wk 13 (waiver claim) |
 | BN | Audric Estime | Wk 14 (free agent) |
 | BN | Tank Bigsby | Wk 16 (free agent) |
 | BN | Konata Mumpfield | Wk 11 (waiver claim) |
 | BN | Juwan Johnson | Wk 16 (waiver claim) |
-| BN | Las Vegas | Wk 16 (waiver claim) |
 <!-- ROSTER:END -->
 
 *The digest in the repo is the source of truth if it disagrees with this table — update this table when the roster changes.*

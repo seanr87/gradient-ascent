@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2026-12-31 18:39 UTC · NFL week 17 (regular)
+Pulled: 2026-12-31 22:08 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -15,7 +15,7 @@ Pulled: 2026-12-31 18:39 UTC · NFL week 17 (regular)
 - Brian Robinson Jr. (RB-ATL) (STARTER)
 - Tank Bigsby (RB-PHI)
 - Jordan Addison (WR-MIN) (STARTER)
-- Las Vegas Raiders (DEF-LV)
+- Las Vegas Raiders (DEF-LV) (STARTER)
 
 ## My matchup this week
 - Opponent: Playful Secrets
@@ -50,30 +50,30 @@ Pulled: 2026-12-31 18:39 UTC · NFL week 17 (regular)
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Savion Williams (WR-GB) — 222,495 adds
-- Cleveland Browns (DEF-CLE) — 197,764 adds
-- Konata Mumpfield (WR-LAR) — 178,515 adds
-- Spencer Rattler (QB-NO) — 164,848 adds
-- Justice Hill (RB-BAL) — 161,208 adds
-- Las Vegas Raiders (DEF-LV) — 128,610 adds
-- Fernando Mendoza (QB-LV) — 81,488 adds
-- Justin Tucker (K-KC) — 74,610 adds
-- Ryan Flournoy (WR-DAL) — 72,984 adds
-- Audric Estime (RB-NO) [Questionable] — 65,091 adds
-- Drew Allar (QB-PIT) — 60,120 adds
-- Demarcus Robinson (WR-SF) — 51,882 adds
-- San Francisco 49ers (DEF-SF) — 47,133 adds
-- Khalil Shakir (WR-BUF) — 41,436 adds
-- Jason Myers (K-SEA) — 40,810 adds
-- Sione Vaki (RB-DET) [Questionable] — 37,163 adds
-- Brenton Strange (TE-JAX) — 35,658 adds
-- Shedeur Sanders (QB-CLE) — 35,456 adds
-- Buffalo Bills (DEF-BUF) — 34,854 adds
-- Matt Gay (K-LV) — 34,170 adds
-- Pat Bryant (WR-DEN) — 34,024 adds
-- Cade Klubnik (QB-NYJ) — 33,840 adds
-- Jeremiyah Love (RB-ARI) — 31,385 adds
-- Jameis Winston (QB-NYG) — 30,760 adds
-- Jacksonville Jaguars (DEF-JAX) — 30,090 adds
+- Savion Williams (WR-GB) — 202,062 adds
+- Cleveland Browns (DEF-CLE) — 174,356 adds
+- Konata Mumpfield (WR-LAR) — 157,545 adds
+- Spencer Rattler (QB-NO) — 149,464 adds
+- Justice Hill (RB-BAL) — 145,296 adds
+- Las Vegas Raiders (DEF-LV) — 115,290 adds
+- Ryan Flournoy (WR-DAL) — 74,272 adds
+- Fernando Mendoza (QB-LV) — 72,592 adds
+- Justin Tucker (K-KC) — 68,808 adds
+- Demarcus Robinson (WR-SF) — 57,522 adds
+- Drew Allar (QB-PIT) — 55,368 adds
+- Audric Estime (RB-NO) [Questionable] — 51,267 adds
+- San Francisco 49ers (DEF-SF) — 40,896 adds
+- Khalil Shakir (WR-BUF) — 39,960 adds
+- Sione Vaki (RB-DET) [Questionable] — 38,192 adds
+- Jason Myers (K-SEA) — 37,840 adds
+- Brenton Strange (TE-JAX) — 34,686 adds
+- Shedeur Sanders (QB-CLE) — 33,368 adds
+- Kaelon Black (RB-SF) — 32,865 adds
+- Pat Bryant (WR-DEN) — 31,808 adds
+- Matt Gay (K-LV) — 31,190 adds
+- Keenan Allen (WR-SF) — 31,104 adds
+- Buffalo Bills (DEF-BUF) — 29,511 adds
+- Jeremiyah Love (RB-ARI) — 29,405 adds
+- Jonnu Smith (TE-GB) — 28,259 adds
 
 ## League transactions this week

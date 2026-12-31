@@ -1754,8 +1754,8 @@
  "13898": {
   "name": "Corey Rucker",
   "pos": "WR",
-  "team": null,
-  "status": "Inactive",
+  "team": "PHI",
+  "status": "Active",
   "injury_status": null,
   "injury_note": null
  },
@@ -9668,8 +9668,8 @@
   "pos": "TE",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Illness"
+  "injury_status": null,
+  "injury_note": null
  },
  "736": {
   "name": "Joique Bell",
@@ -9956,8 +9956,8 @@
   "pos": "RB",
   "team": "HOU",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "618": {
   "name": "Arrelious Benn",
@@ -13995,8 +13995,8 @@
   "name": "Jonathan Mingo",
   "pos": "WR",
   "team": "DAL",
-  "status": "Active",
-  "injury_status": "Out",
+  "status": "Inactive",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "3516": {
@@ -16708,7 +16708,7 @@
   "pos": "WR",
   "team": "KC",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Shoulder"
  },
  "11994": {
@@ -17836,8 +17836,8 @@
   "pos": "WR",
   "team": "NYG",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "2200": {
   "name": "Timothy Flanders",
@@ -18388,8 +18388,8 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Head"
+  "injury_status": null,
+  "injury_note": null
  },
  "6167": {
   "name": "Jordan Scarlett",
@@ -22004,7 +22004,7 @@
   "pos": "WR",
   "team": "JAX",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Hamstring"
  },
  "5358": {
@@ -26852,8 +26852,8 @@
   "pos": "WR",
   "team": "CLE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Hamstring"
  },
  "8126": {
   "name": "Wan'Dale Robinson",
@@ -28652,8 +28652,8 @@
   "pos": "WR",
   "team": "MIA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Groin"
+  "injury_status": null,
+  "injury_note": null
  },
  "4861": {
   "name": "Kent Taylor",
@@ -29284,7 +29284,7 @@
   "pos": "TE",
   "team": "DAL",
   "status": "Inactive",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "injury_note": "Ankle"
  },
  "7309": {
