@@ -9364,7 +9364,7 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "injury_note": "Quadriceps"
  },
  "7694": {
@@ -13210,7 +13210,7 @@
  "13356": {
   "name": "Trebor Pe\u00f1a",
   "pos": "WR",
-  "team": "JAX",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -17370,7 +17370,7 @@
  "13313": {
   "name": "Emmanuel Henderson Jr.",
   "pos": "WR",
-  "team": "SEA",
+  "team": "PHI",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -26508,8 +26508,8 @@
   "pos": "WR",
   "team": "WAS",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Out",
+  "injury_note": "Lower Body"
  },
  "2928": {
   "name": "John Peters",
@@ -28802,7 +28802,7 @@
  "8756": {
   "name": "Brandon Johnson",
   "pos": "WR",
-  "team": "PIT",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -32418,7 +32418,7 @@
  "11068": {
   "name": "Mitch Tinsley",
   "pos": "WR",
-  "team": "CIN",
+  "team": null,
   "status": "Active",
   "injury_status": null,
   "injury_note": null
