@@ -1,5 +1,5 @@
 # Sleeper digest — The Climb
-Pulled: 2027-01-01 00:52 UTC · NFL week 17 (regular)
+Pulled: 2027-01-01 01:23 UTC · NFL week 17 (regular)
 
 ## My roster
 - Jayden Daniels (QB-WAS) (STARTER)
@@ -35,11 +35,11 @@ Pulled: 2027-01-01 00:52 UTC · NFL week 17 (regular)
 12. What can Brown do for u? — 3-11, 1465.87 PF, waiver #1
 
 ## This week's matchups (week 17)
-- Sea Squirts 0.00 — Princess Donut's Court 0.00
+- Princess Donut's Court 1.40 — Sea Squirts 0.00
 - Lost in the Land of Love 0.00 — Two Dumb Jaylens  0.00
 - Umojan Protectorate 0.00 — The Wizard’s Apprentice 0.00
 - Playful Secrets 0.00 — Gradient Ascent 0.00
-- What can Brown do for u? 0.00, The Butker Jihad 0.00, TheTroubles 0.00, CorneliusJones 0.00
+- What can Brown do for u? 1.90, The Butker Jihad 0.00, TheTroubles 0.00, CorneliusJones 0.00
 
 ## Last week's results (week 16)
 - Sea Squirts 118.08 — Lost in the Land of Love 98.05
@@ -50,32 +50,33 @@ Pulled: 2027-01-01 00:52 UTC · NFL week 17 (regular)
 - What can Brown do for u? 80.54 — The Butker Jihad 72.89
 
 ## Trending adds (24h, all Sleeper)
-- Kaelon Black (RB-SF) — 745,682 adds
-- Savion Williams (WR-GB) — 195,825 adds
-- Cleveland Browns (DEF-CLE) — 167,195 adds
-- Justice Hill (RB-BAL) — 164,457 adds
-- Spencer Rattler (QB-NO) — 144,032 adds
-- Konata Mumpfield (WR-LAR) — 140,634 adds
-- Sione Vaki (RB-DET) [Questionable] — 110,551 adds
-- Las Vegas Raiders (DEF-LV) — 107,604 adds
-- Isiah Pacheco (RB-DET) — 86,320 adds
-- Ryan Flournoy (WR-DAL) — 77,792 adds
-- Fernando Mendoza (QB-LV) — 69,320 adds
-- Justin Tucker (K-KC) — 67,422 adds
-- Demarcus Robinson (WR-SF) — 66,018 adds
-- Drew Allar (QB-PIT) — 53,271 adds
-- Audric Estime (RB-NO) [Questionable] — 49,599 adds
-- Khalil Shakir (WR-BUF) — 41,283 adds
-- San Francisco 49ers (DEF-SF) — 37,179 adds
-- Jason Myers (K-SEA) — 36,485 adds
-- Brenton Strange (TE-JAX) — 33,903 adds
-- Keenan Allen (WR-SF) — 33,468 adds
-- Jeremiyah Love (RB-ARI) — 33,070 adds
-- Shedeur Sanders (QB-CLE) — 32,400 adds
-- Pat Bryant (WR-DEN) — 31,312 adds
-- Matt Gay (K-LV) — 30,160 adds
-- Jacksonville Jaguars (DEF-JAX) — 29,472 adds
+- Kaelon Black (RB-SF) — 849,877 adds
+- Savion Williams (WR-GB) — 202,538 adds
+- Cleveland Browns (DEF-CLE) — 175,098 adds
+- Justice Hill (RB-BAL) — 171,270 adds
+- Spencer Rattler (QB-NO) — 149,216 adds
+- Konata Mumpfield (WR-LAR) — 144,054 adds
+- Sione Vaki (RB-DET) [Questionable] — 117,187 adds
+- Las Vegas Raiders (DEF-LV) — 110,946 adds
+- Isiah Pacheco (RB-DET) — 93,832 adds
+- Ryan Flournoy (WR-DAL) — 80,880 adds
+- Fernando Mendoza (QB-LV) — 72,000 adds
+- Justin Tucker (K-KC) — 70,470 adds
+- Demarcus Robinson (WR-SF) — 69,474 adds
+- Drew Allar (QB-PIT) — 54,990 adds
+- Audric Estime (RB-NO) [Questionable] — 51,642 adds
+- Khalil Shakir (WR-BUF) — 42,858 adds
+- San Francisco 49ers (DEF-SF) — 38,739 adds
+- Jason Myers (K-SEA) — 37,845 adds
+- Brenton Strange (TE-JAX) — 35,766 adds
+- Keenan Allen (WR-SF) — 34,904 adds
+- Jeremiyah Love (RB-ARI) — 34,420 adds
+- Shedeur Sanders (QB-CLE) — 33,848 adds
+- Pat Bryant (WR-DEN) — 32,464 adds
+- Matt Gay (K-LV) — 31,400 adds
+- Jacksonville Jaguars (DEF-JAX) — 31,308 adds
 
 ## League transactions this week
+- free_agent (complete) Lost in the Land of Love: +[Kaelon Black (RB-SF)] -[Tommy Tremble (TE-CAR)]
 - free_agent (complete) Sea Squirts: +[Sione Vaki (RB-DET) [Questionable]] -[Houston Texans (DEF-HOU)]
 - free_agent (complete) Sea Squirts: +[Isiah Pacheco (RB-DET)] -[Matthew Stafford (QB-LAR)]
