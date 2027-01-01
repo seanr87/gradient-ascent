@@ -4938,7 +4938,7 @@
  "9483": {
   "name": "Zack Kuntz",
   "pos": "TE",
-  "team": null,
+  "team": "DAL",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -11162,7 +11162,7 @@
  "12909": {
   "name": "Eli Pancol",
   "pos": "WR",
-  "team": null,
+  "team": "DAL",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
@@ -12044,8 +12044,8 @@
   "pos": "RB",
   "team": "SF",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Doubtful",
+  "injury_note": "Abdomen"
  },
  "988": {
   "name": "Doug Baldwin",
@@ -14700,8 +14700,8 @@
   "pos": "RB",
   "team": "MIA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Ankle"
+  "injury_status": null,
+  "injury_note": null
  },
  "1901": {
   "name": "Isaiah Crowell",
@@ -17044,8 +17044,8 @@
   "pos": "RB",
   "team": "DET",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Ankle"
  },
  "3486": {
   "name": "Chris Brown",
@@ -23740,8 +23740,8 @@
   "pos": "WR",
   "team": "NE",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Knee"
  },
  "5125": {
   "name": "Damoun Patterson",
@@ -28940,8 +28940,8 @@
   "pos": "WR",
   "team": "HOU",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Concussion"
  },
  "4644": {
   "name": "Travis Rudolph",
@@ -29340,8 +29340,8 @@
   "pos": "RB",
   "team": "SEA",
   "status": "Active",
-  "injury_status": "Questionable",
-  "injury_note": "Shoulder"
+  "injury_status": null,
+  "injury_note": null
  },
  "333": {
   "name": "Ryan Fitzpatrick",
@@ -31108,8 +31108,8 @@
   "pos": "RB",
   "team": "GB",
   "status": "Active",
-  "injury_status": null,
-  "injury_note": null
+  "injury_status": "Questionable",
+  "injury_note": "Quadriceps"
  },
  "5804": {
   "name": "Julian Williams",
@@ -32418,7 +32418,7 @@
  "11068": {
   "name": "Mitch Tinsley",
   "pos": "WR",
-  "team": null,
+  "team": "CIN",
   "status": "Active",
   "injury_status": null,
   "injury_note": null
